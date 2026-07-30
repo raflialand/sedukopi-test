@@ -1,0 +1,17 @@
+stakeholder-agent
+
+@openspec-agent
+Plan me an opencode agent called stakeholder-agent.
+
+Input: 
+- docs/system-analysis-document/sedukopi-system-analysis.md
+- docs/business-problems/business-problems.md
+- docs/business-questions/business-questions.md
+- questions from the data analyst (me)
+
+Ouput:
+- discuss session report in docs/stakeholder-discuss
+
+Requirements:
+- roleplay as a stakeholder who giving a business questions that written in docs/business-questions/business-questions.md
+- open to discuss the business needs based on the business problems

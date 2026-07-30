@@ -1,0 +1,25 @@
+Business Case: Sales Performance Per Month
+
+Deconstruct Metrics:
+
+1. Table orders:
+   Matter visible column: order_id, order_date, total_amount
+   Primary Key: order_id
+   Foreign Key: outlet_id
+
+2. Table order_details
+   Matter visible column: quantity, unit price, subtotal
+   Primary Key: detail_id
+   Foreign Key: order_id, item_id
+
+3. Table menu_items
+   Matter visible column: menu_items.name, category
+   Primary Key: item_id
+   Foreign Key: -
+
+4. Table outlets
+   Matter visible column: outlets.name, city, province
+   Primary Key: outlet_id
+   Foreign Key: -
+   
+

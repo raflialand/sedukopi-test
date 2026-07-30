@@ -1,0 +1,11 @@
+item_id,name,category,price,cost_price,margin_idr
+ITEM014,French Press,Coffee,32000,10000,22000.0
+ITEM020,Kopi Susu Gula Aren,Coffee,46000,14000,32000.0
+ITEM021,Kopi Susu Pandan,Coffee,39000,12000,27000.0
+ITEM023,Dirty Chai,Coffee,30000,9000,21000.0
+ITEM026,Hazelnut Latte,Coffee,46000,14000,32000.0
+ITEM039,Thai Tea,Non-Coffee,38000,11000,27000.0
+ITEM048,Jasmine Tea,Non-Coffee,19000,6000,13000.0
+ITEM065,Chicken Rice Bowl,Makanan,45000,14000,31000.0
+ITEM070,Burger Beef Classic,Makanan,66000,20000,46000.0
+ITEM079,Banana Cake,Snack,27000,8000,19000.0

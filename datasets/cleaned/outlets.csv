@@ -1,0 +1,19 @@
+outlet_id,name,city,province,seating_capacity
+OUT001,"Sedukopi - Sudirman","Jakarta Pusat","DKI Jakarta",60
+OUT002,"Sedukopi - Thamrin","Jakarta Pusat","DKI Jakarta",55
+OUT003,"Sedukopi - Senopati","Jakarta Selatan","DKI Jakarta",50
+OUT004,"Sedukopi - Kemang","Jakarta Selatan","DKI Jakarta",65
+OUT005,"Sedukopi - Blok M","Jakarta Selatan","DKI Jakarta",45
+OUT006,"Sedukopi - Pondok Indah","Jakarta Selatan","DKI Jakarta",70
+OUT007,"Sedukopi - Cipete","Jakarta Selatan","DKI Jakarta",40
+OUT008,"Sedukopi - Dago",Bandung,"Jawa Barat",55
+OUT009,"Sedukopi - Riau",Bandung,"Jawa Barat",50
+OUT010,"Sedukopi - Setiabudi",Bandung,"Jawa Barat",60
+OUT011,"Sedukopi - Tunjungan",Surabaya,"Jawa Timur",65
+OUT012,"Sedukopi - Darmo",Surabaya,"Jawa Timur",55
+OUT013,"Sedukopi - Pakuwon",Surabaya,"Jawa Timur",70
+OUT014,"Sedukopi - Malioboro",Yogyakarta,"DI Yogyakarta",50
+OUT016,"Sedukopi - Polonia",Medan,"Sumatera Utara",55
+OUT017,"Sedukopi - Setia Budi Medan",Medan,"Sumatera Utara",50
+OUT019,"Sedukopi - Pettarani",Makassar,"Sulawesi Selatan",60
+OUT020,"Sedukopi - Margonda",Depok,"Jawa Barat",50

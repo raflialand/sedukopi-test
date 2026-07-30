@@ -1,0 +1,20 @@
+{
+    "sqltools.connections": [
+        {
+            "mysqlOptions": {
+                "authProtocol": "xprotocol",
+                "enableSsl": "Disabled"
+            },
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 33060,
+            "driver": "MySQL",
+            "name": "Local MySQL 8.0",
+            "database": "sedukopi_shop",
+            "username": "root",
+            "password": "#Astiraloverz123",
+            "connectionTimeout": 30
+        }
+    ]
+}

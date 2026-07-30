@@ -1,0 +1,71 @@
+item_id,name,category,price,cost_price
+ITEM001,Espresso,Coffee,29000,9000
+ITEM002,Americano,Coffee,40000,12000
+ITEM003,"Long Black",Coffee,37000,11000
+ITEM004,Latte,Coffee,29000,9000
+ITEM005,Cappuccino,Coffee,28000,8000
+ITEM006,Mocha,Coffee,50000,15000
+ITEM007,Macchiato,Coffee,24000,7000
+ITEM008,"Flat White",Coffee,36000,11000
+ITEM009,Piccolo,Coffee,24000,7000
+ITEM010,Cortado,Coffee,35000,10000
+ITEM011,V60,Coffee,49000,15000
+ITEM012,Tubruk,Coffee,51000,15000
+ITEM013,Aeropress,Coffee,40000,12000
+ITEM015,"Cold Brew",Coffee,50000,15000
+ITEM016,"Iced Americano",Coffee,40000,12000
+ITEM017,"Iced Latte",Coffee,36000,11000
+ITEM018,"Iced Cappuccino",Coffee,29000,9000
+ITEM019,"Iced Mocha",Coffee,47000,14000
+ITEM022,"Kopi Susu Vanilla",Coffee,52000,16000
+ITEM024,Affogato,Coffee,27000,8000
+ITEM025,"Caramel Macchiato",Coffee,41000,12000
+ITEM027,"Vanilla Latte",Coffee,35000,10000
+ITEM028,"Matcha Espresso Fusion",Coffee,27000,8000
+ITEM029,"Es Kopi Kelapa",Coffee,37000,11000
+ITEM030,"Kopi Tubruk Special",Coffee,27000,8000
+ITEM031,"Matcha Latte",Non-Coffee,21000,6000
+ITEM032,"Matcha Latte Iced",Non-Coffee,27000,8000
+ITEM033,"Teh Tarik",Non-Coffee,39000,12000
+ITEM034,"Coklat Panas",Non-Coffee,30000,9000
+ITEM035,"Coklat Es",Non-Coffee,30000,9000
+ITEM036,"Lemon Tea",Non-Coffee,25000,8000
+ITEM037,"Lychee Tea",Non-Coffee,27000,8000
+ITEM038,"Es Teh Manis",Non-Coffee,39000,12000
+ITEM040,"Taro Latte",Non-Coffee,24000,7000
+ITEM041,"Red Velvet Latte",Non-Coffee,26000,8000
+ITEM042,"Strawberry Smoothie",Non-Coffee,33000,10000
+ITEM043,"Mango Smoothie",Non-Coffee,27000,8000
+ITEM044,"Avocado Shake",Non-Coffee,39000,12000
+ITEM045,"Vanilla Milkshake",Non-Coffee,36000,11000
+ITEM046,"Chamomile Tea",Non-Coffee,29000,9000
+ITEM047,"Earl Grey",Non-Coffee,20000,6000
+ITEM049,"Es Jeruk",Non-Coffee,28000,8000
+ITEM050,"Soda Gembira",Non-Coffee,27000,8000
+ITEM051,"Nasi Goreng Kampung",Makanan,49000,15000
+ITEM052,"Nasi Goreng Spesial",Makanan,56000,17000
+ITEM053,"Mie Goreng Jawa",Makanan,68000,20000
+ITEM054,"Sandwich Tuna",Makanan,65000,20000
+ITEM055,"Sandwich Ayam",Makanan,52000,16000
+ITEM056,"Sandwich Beef",Makanan,51000,15000
+ITEM057,"Club Sandwich",Makanan,72000,22000
+ITEM058,"Croissant Butter",Makanan,52000,16000
+ITEM059,"Croissant Almond",Makanan,73000,22000
+ITEM060,"French Toast",Makanan,73000,22000
+ITEM061,"Pancake Maple",Makanan,59000,18000
+ITEM062,"Waffle Belgian",Makanan,44000,13000
+ITEM063,"Spaghetti Carbonara",Makanan,67000,20000
+ITEM064,"Spaghetti Aglio Olio",Makanan,38000,11000
+ITEM066,"Beef Rice Bowl",Makanan,45000,14000
+ITEM067,"Salad Caesar",Makanan,63000,19000
+ITEM068,"Quiche Lorraine",Makanan,39000,12000
+ITEM069,"Roti Bakar Coklat",Makanan,60000,18000
+ITEM071,"Kue Sus Vanilla",Snack,26000,8000
+ITEM072,"Cookies Chocochip",Snack,18000,5000
+ITEM073,"Brownies Fudge",Snack,22000,7000
+ITEM074,"Donut Glazed",Snack,27000,8000
+ITEM075,"Muffin Blueberry",Snack,29000,9000
+ITEM076,"Cheese Cake Slice",Snack,28000,8000
+ITEM077,"Tiramisu Slice",Snack,23000,7000
+ITEM078,"Cinnamon Roll",Snack,18000,5000
+ITEM080,Klepon,Snack,34000,10000

@@ -1,0 +1,16 @@
+docs-agent
+
+@openspec-agent
+Plan me an opencode agent called docs-agent.
+
+Input: 
+- datasets/
+- business-context/
+Ouput:
+- system analysis document in docs/system-analysis-document/
+- ADR report in folder adr/docs-agent/
+Requirement:
+- C4        (mermaid format)
+- Flowchart (mermaid format)
+- Sequence  (mermaid format)
+- ERD       (mermaid format)

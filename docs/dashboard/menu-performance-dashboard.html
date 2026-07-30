@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu Performance Dashboard — Sedukopi</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+<script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2"></script>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f0f2f5; color: #1a1a2e; }
+.header { background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: white; padding: 20px 32px; }
+.header h1 { font-size: 22px; }
+.header p { font-size: 13px; opacity: .75; margin-top: 4px; }
+.tabs { display: flex; background: #fff; border-bottom: 2px solid #e0e0e0; padding: 0 32px; }
+.tab-btn { padding: 14px 24px; border: none; background: none; font-size: 14px; font-weight: 600; color: #666; cursor: pointer; border-bottom: 3px solid transparent; margin-bottom: -2px; transition: .2s; }
+.tab-btn.active { color: #1a1a2e; border-bottom-color: #4a6cf7; }
+.tab-content { display: none; padding: 24px 32px; max-width: 1400px; margin: 0 auto; }
+.tab-content.active { display: block; }
+
+.kpi-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px,1fr)); gap: 16px; margin-bottom: 24px; }
+.kpi-card { background: #fff; border-radius: 10px; padding: 16px 20px; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+.kpi-card .label { font-size: 11px; text-transform: uppercase; letter-spacing: .5px; color: #888; }
+.kpi-card .value { font-size: 24px; font-weight: 700; margin-top: 4px; }
+.kpi-card .sub { font-size: 12px; color: #888; margin-top: 2px; }
+
+.chart-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 20px; }
+.chart-grid.full { grid-template-columns: 1fr; }
+.chart-card { background: #fff; border-radius: 10px; padding: 20px; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+.chart-card h3 { font-size: 14px; margin-bottom: 14px; color: #333; }
+.chart-card table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.chart-card th { text-align: left; padding: 8px 6px; border-bottom: 2px solid #eee; color: #666; font-weight: 600; font-size: 11px; text-transform: uppercase; }
+.chart-card td { padding: 7px 6px; border-bottom: 1px solid #f0f0f0; }
+.chart-card td.num { text-align: right; font-variant-numeric: tabular-nums; }
+.positive { color: #22c55e; }
+.warning { color: #f59e0b; }
+.danger { color: #ef4444; }
+.badge { display: inline-block; padding: 2px 8px; border-radius: 4px; font-size: 11px; font-weight: 600; }
+.badge-star { background: #dbeafe; color: #2563eb; }
+.badge-plow { background: #fef3c7; color: #d97706; }
+.badge-puzzle { background: #ede9fe; color: #7c3aed; }
+.badge-dog { background: #fee2e2; color: #dc2626; }
+.badge-unavail { background: #fce4ec; color: #c62828; }
+
+.filter-bar { display: flex; gap: 12px; align-items: center; margin-bottom: 20px; flex-wrap: wrap; }
+.filter-bar label { font-weight: 600; font-size: 13px; }
+.filter-bar select { padding: 8px 12px; border: 1px solid #d0d0d0; border-radius: 6px; font-size: 14px; min-width: 200px; }
+
+.item-detail { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.item-detail-card { background: #fff; border-radius: 10px; padding: 16px 20px; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+.item-detail-card h4 { font-size: 12px; color: #888; text-transform: uppercase; letter-spacing: .5px; margin-bottom: 8px; }
+.item-detail-card .value { font-size: 20px; font-weight: 700; }
+.item-detail-charts { grid-column: 1/-1; }
+
+@media (max-width:800px){
+  .chart-grid { grid-template-columns: 1fr; }
+  .item-detail { grid-template-columns: 1fr; }
+  .header,.tabs,.tab-content { padding-left: 16px; padding-right: 16px; }
+}
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>Menu Performance Dashboard</h1>
+  <p>MENU-02 · Item-Level Profitability · Powered by Sedukopi Sales Data</p>
+</div>
+
+<div class="tabs" id="tabs">
+  <button class="tab-btn active" data-tab="overview">Menu Overview</button>
+  <button class="tab-btn" data-tab="category">Category Profitability</button>
+  <button class="tab-btn" data-tab="item">Item Deep-Dive</button>
+  <button class="tab-btn" data-tab="rationalize">Menu Rationalization</button>
+</div>
+
+<div id="tab-overview" class="tab-content active"></div>
+<div id="tab-category" class="tab-content"></div>
+<div id="tab-item" class="tab-content"></div>
+<div id="tab-rationalize" class="tab-content"></div>
+
+<script>
+async function loadCSV(path) {
+  const res = await fetch(path);
+  const text = await res.text();
+  const lines = text.trim().split('\n');
+  const headers = lines[0].split(',');
+  return lines.slice(1).map(l => {
+    const vals = l.split(',');
+    const obj = {};
+    headers.forEach((h,i) => { obj[h.trim()] = vals[i] ? vals[i].trim() : ''; });
+    return obj;
+  });
+}
+
+function qs(el, sel) { return el.querySelector(sel); }
+function qsa(el, sel) { return [...el.querySelectorAll(sel)]; }
+
+let ITEMS, CATS, MONTHLY, PAIRS, BCG, KPI, TOP10, BOT10, UNAVAIL;
+
+async function init() {
+  [ITEMS, CATS, MONTHLY, PAIRS, BCG, KPI, TOP10, BOT10, UNAVAIL] = await Promise.all([
+    loadCSV('item-summary.csv'),
+    loadCSV('category-summary.csv'),
+    loadCSV('monthly-item-trend.csv'),
+    loadCSV('item-pairs.csv'),
+    loadCSV('bcg-matrix.csv'),
+    loadCSV('menu-overview-kpi.csv'),
+    loadCSV('top10-items.csv'),
+    loadCSV('bottom10-items.csv'),
+    loadCSV('unavailable-items.csv')
+  ]);
+  renderOverview();
+  renderCategory();
+  renderItemDeepDive();
+  renderRationalization();
+}
+
+// Tab switching
+document.getElementById('tabs').addEventListener('click', e => {
+  const btn = e.target.closest('.tab-btn');
+  if (!btn) return;
+  qsa(document,'.tab-btn').forEach(b => b.classList.remove('active'));
+  qsa(document,'.tab-content').forEach(t => t.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById('tab-'+btn.dataset.tab).classList.add('active');
+});
+
+// === TAB 1: Menu Overview ===
+function renderOverview() {
+  const el = document.getElementById('tab-overview');
+  const k = {};
+  KPI.forEach(r => { k[r.metric] = r.value; });
+
+  el.innerHTML = `
+    <div class="kpi-row">
+      <div class="kpi-card"><div class="label">Total Items</div><div class="value">${k.total_items}</div><div class="sub">${k.available_items} available · ${k.unavailable_items} unavailable</div></div>
+      <div class="kpi-card"><div class="label">Avg Price</div><div class="value">Rp ${Number(k.avg_price).toLocaleString()}</div><div class="sub">per item</div></div>
+      <div class="kpi-card"><div class="label">Avg Margin</div><div class="value">${k.avg_margin_pct}%</div><div class="sub">Rp ${Number(k.avg_margin_idr).toLocaleString()} per item</div></div>
+      <div class="kpi-card"><div class="label">Total Revenue</div><div class="value">Rp ${(Number(k.total_revenue)/1e6).toFixed(1)}M</div><div class="sub">${Number(k.total_orders).toLocaleString()} orders</div></div>
+    </div>
+    <div class="chart-grid">
+      <div class="chart-card">
+        <h3>BCG Matrix — Popularity vs Profitability</h3>
+        <canvas id="bcg-scatter" height="320"></canvas>
+      </div>
+      <div class="chart-card">
+        <h3>Top 10 Items by Revenue</h3>
+        <table><thead><tr><th>Item</th><th>Category</th><th class="num">Orders</th><th class="num">Revenue</th><th class="num">Margin</th></tr></thead>
+        <tbody>${TOP10.map(r => `<tr><td><strong>${r.name}</strong></td><td>${r.category}</td><td class="num">${r.order_count}</td><td class="num">Rp ${Number(r.revenue).toLocaleString()}</td><td class="num positive">${r.margin_pct}%</td></tr>`).join('')}</tbody></table>
+      </div>
+    </div>
+  `;
+
+  const ctx = document.getElementById('bcg-scatter').getContext('2d');
+  const colors = { Coffee: '#2563eb', 'Non-Coffee': '#7c3aed', Makanan: '#d97706', Snack: '#22c55e' };
+  const datasets = {};
+  BCG.forEach(r => {
+    const cat = r.category;
+    if (!datasets[cat]) datasets[cat] = { label: cat, data: [], backgroundColor: colors[cat]||'#888', pointRadius: 6 };
+    datasets[cat].data.push({ x: Number(r.popularity_rank), y: Number(r.margin_rank), itemName: r.name, bcg: r.bcg_quadrant });
+  });
+  new Chart(ctx, {
+    type: 'scatter',
+    data: { datasets: Object.values(datasets) },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      plugins: {
+        tooltip: { callbacks: { label: ctx => `${ctx.raw.itemName} (${ctx.raw.bcg})` } }
+      },
+      scales: {
+        x: { title: { display: true, text: 'Popularity Rank (1=most)' }, reverse: true, min: 0, max: 85 },
+        y: { title: { display: true, text: 'Margin Rank (1=highest)' }, reverse: true, min: 0, max: 85 }
+      }
+    }
+  });
+}
+
+// === TAB 2: Category Profitability ===
+function renderCategory() {
+  const el = document.getElementById('tab-category');
+  const labels = CATS.map(r => r.category);
+  const rev = CATS.map(r => Number(r.revenue)/1e6);
+  const cost = CATS.map(r => Number(r.total_cost)/1e6);
+  const profit = CATS.map(r => Number(r.gross_profit)/1e6);
+
+  el.innerHTML = `
+    <div class="kpi-row">
+      ${CATS.map(r => `<div class="kpi-card"><div class="label">${r.category}</div><div class="value">Rp ${(Number(r.gross_profit)/1e6).toFixed(1)}M</div><div class="sub">${r.margin_pct}% margin · ${r.item_count} items</div></div>`).join('')}
+    </div>
+    <div class="chart-grid">
+      <div class="chart-card">
+        <h3>Revenue vs Cost vs Gross Profit</h3>
+        <canvas id="cat-bar" height="280"></canvas>
+      </div>
+      <div class="chart-card">
+        <h3>Revenue Share by Category</h3>
+        <canvas id="cat-donut" height="280"></canvas>
+      </div>
+    </div>
+    <div class="chart-grid full">
+      <div class="chart-card">
+        <h3>Category Detail</h3>
+        <table><thead><tr><th>Category</th><th class="num">Items</th><th class="num">Revenue</th><th class="num">Cost</th><th class="num">Gross Profit</th><th class="num">Margin %</th><th class="num">Units Sold</th></tr></thead>
+        <tbody>${CATS.map(r => `<tr><td><strong>${r.category}</strong></td><td class="num">${r.item_count}</td><td class="num">Rp ${Number(r.revenue).toLocaleString()}</td><td class="num">Rp ${Number(r.total_cost).toLocaleString()}</td><td class="num positive">Rp ${Number(r.gross_profit).toLocaleString()}</td><td class="num positive">${r.margin_pct}%</td><td class="num">${Number(r.units_sold).toLocaleString()}</td></tr>`).join('')}</tbody></table>
+      </div>
+    </div>
+  `;
+
+  new Chart(document.getElementById('cat-bar'), {
+    type: 'bar',
+    data: {
+      labels,
+      datasets: [
+        { label: 'Revenue', data: rev, backgroundColor: '#2563eb' },
+        { label: 'Gross Profit', data: profit, backgroundColor: '#22c55e' },
+        { label: 'Cost', data: cost, backgroundColor: '#ef4444' }
+      ]
+    },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      plugins: { tooltip: { callbacks: { label: ctx => `${ctx.dataset.label}: Rp ${ctx.raw.toFixed(1)}M` } } },
+      scales: { y: { title: { display: true, text: 'IDR (Millions)' } } }
+    }
+  });
+
+  const donutColors = ['#2563eb','#7c3aed','#d97706','#22c55e'];
+  new Chart(document.getElementById('cat-donut'), {
+    type: 'doughnut',
+    data: {
+      labels,
+      datasets: [{ data: rev, backgroundColor: donutColors }]
+    },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      plugins: {
+        tooltip: { callbacks: { label: ctx => `${ctx.label}: Rp ${ctx.raw.toFixed(1)}M (${(ctx.raw/rev.reduce((a,b)=>a+b,0)*100).toFixed(1)}%)` } }
+      }
+    }
+  });
+}
+
+// === TAB 3: Item Deep-Dive ===
+function renderItemDeepDive() {
+  const el = document.getElementById('tab-item');
+  const sorted = [...ITEMS].sort((a,b) => Number(b.revenue) - Number(a.revenue));
+
+  el.innerHTML = `
+    <div class="filter-bar">
+      <label for="item-select">Select Item:</label>
+      <select id="item-select">${sorted.map(r => `<option value="${r.item_id}">${r.name} (${r.category})</option>`).join('')}</select>
+    </div>
+    <div id="item-detail-content"></div>
+  `;
+
+  document.getElementById('item-select').addEventListener('change', e => updateItemDetail(e.target.value));
+  updateItemDetail(sorted[0].item_id);
+}
+
+function updateItemDetail(itemId) {
+  const item = ITEMS.find(r => r.item_id === itemId);
+  if (!item) return;
+  const cont = document.getElementById('item-detail-content');
+  const itemMonthly = MONTHLY.filter(r => r.item_id === itemId).sort((a,b) => a.month.localeCompare(b.month));
+  const pairs = PAIRS.filter(r => r.item_a_id === itemId || r.item_b_id === itemId).slice(0, 8);
+
+  cont.innerHTML = `
+    <div class="item-detail">
+      <div class="item-detail-card">
+        <h4>Item Name</h4>
+        <div class="value">${item.name}</div>
+        <div style="margin-top:4px;font-size:13px;color:#666">${item.category} · ${item.is_available === 'true' ? 'Available' : '<span class="badge badge-unavail">Unavailable</span>'}</div>
+      </div>
+      <div class="item-detail-card">
+        <h4>Price & Cost</h4>
+        <div class="value">Rp ${Number(item.price).toLocaleString()}</div>
+        <div style="margin-top:4px;font-size:13px;color:#666">Cost: Rp ${Number(item.cost_price).toLocaleString()} · Margin: <span class="positive">Rp ${Number(item.margin_idr).toLocaleString()} (${item.margin_pct}%)</span></div>
+      </div>
+      <div class="item-detail-card">
+        <h4>Orders & Units</h4>
+        <div class="value">${Number(item.order_count).toLocaleString()} orders</div>
+        <div style="margin-top:4px;font-size:13px;color:#666">${Number(item.units_sold).toLocaleString()} units sold</div>
+      </div>
+      <div class="item-detail-card">
+        <h4>BCG Quadrant</h4>
+        <div class="value"><span class="badge badge-${item.bcg_quadrant.toLowerCase().replace(' ','')}">${item.bcg_quadrant}</span></div>
+        <div style="margin-top:4px;font-size:13px;color:#666">Popularity rank: ${item.popularity_rank} · Margin rank: ${item.margin_rank}</div>
+      </div>
+      <div class="item-detail-charts chart-grid">
+        <div class="chart-card">
+          <h4>Monthly Revenue Trend</h4>
+          <canvas id="item-trend" height="200"></canvas>
+        </div>
+        <div class="chart-card">
+          <h4>Frequently Bought Together</h4>
+          ${pairs.length ? `<table><thead><tr><th>Paired Item</th><th class="num">Times</th><th class="num">% of Orders</th></tr></thead>
+          <tbody>${pairs.map(r => {
+            const paired = r.item_a_id === itemId ? r.item_b_name : r.item_a_name;
+            return `<tr><td>${paired}</td><td class="num">${r.times_bought_together}</td><td class="num">${r.pct_of_orders}%</td></tr>`;
+          }).join('')}</tbody></table>` : '<p style="color:#888;font-size:13px">No strong pairings found</p>'}
+        </div>
+      </div>
+    </div>
+  `;
+
+  const ctx = document.getElementById('item-trend');
+  if (ctx) {
+    new Chart(ctx, {
+      type: 'line',
+      data: {
+        labels: itemMonthly.map(r => r.month),
+        datasets: [{
+          label: 'Revenue',
+          data: itemMonthly.map(r => Number(r.revenue)),
+          borderColor: '#2563eb',
+          backgroundColor: 'rgba(37,99,235,.1)',
+          fill: true,
+          tension: .3
+        }]
+      },
+      options: {
+        responsive: true, maintainAspectRatio: false,
+        plugins: { tooltip: { callbacks: { label: ctx => `Rp ${Number(ctx.raw).toLocaleString()}` } } },
+        scales: { y: { title: { display: true, text: 'Revenue (IDR)' } } }
+      }
+    });
+  }
+}
+
+// === TAB 4: Menu Rationalization ===
+function renderRationalization() {
+  const el = document.getElementById('tab-rationalize');
+  const bcgCounts = {};
+  BCG.forEach(r => { bcgCounts[r.bcg_quadrant] = (bcgCounts[r.bcg_quadrant]||0)+1; });
+
+  el.innerHTML = `
+    <div class="kpi-row">
+      <div class="kpi-card"><div class="label">Stars (Promote)</div><div class="value positive">${bcgCounts.Star||0}</div></div>
+      <div class="kpi-card"><div class="label">Plow Horses (Bundle)</div><div class="value warning">${bcgCounts['Plow Horse']||0}</div></div>
+      <div class="kpi-card"><div class="label">Puzzles (Increase Exposure)</div><div class="value" style="color:#7c3aed">${bcgCounts.Puzzle||0}</div></div>
+      <div class="kpi-card"><div class="label">Dogs (Consider Discontinue)</div><div class="value danger">${bcgCounts.Dog||0}</div></div>
+    </div>
+    <div class="chart-grid">
+      <div class="chart-card">
+        <h3>BCG Quadrant — Action Matrix</h3>
+        <canvas id="bcg-quadrant" height="340"></canvas>
+      </div>
+      <div class="chart-card">
+        <h3>Bottom 10 Items (Lowest Orders)</h3>
+        <table><thead><tr><th>Item</th><th>Category</th><th class="num">Orders</th><th class="num">Revenue</th><th class="num">Margin %</th></tr></thead>
+        <tbody>${BOT10.map(r => `<tr><td>${r.name}</td><td>${r.category}</td><td class="num">${r.order_count}</td><td class="num">Rp ${Number(r.revenue).toLocaleString()}</td><td class="num ${Number(r.margin_pct) >= 70 ? 'positive' : 'danger'}">${r.margin_pct}%</td></tr>`).join('')}</tbody></table>
+      </div>
+    </div>
+    <div class="chart-grid">
+      <div class="chart-card">
+        <h3>Unavailable Items (${UNAVAIL.length} of 80)</h3>
+        <table><thead><tr><th>Item</th><th>Category</th><th class="num">Price</th><th class="num">Lost Margin</th></tr></thead>
+        <tbody>${UNAVAIL.map(r => `<tr><td>${r.name}</td><td>${r.category}</td><td class="num">Rp ${Number(r.price).toLocaleString()}</td><td class="num danger">Rp ${Number(r.margin_idr).toLocaleString()}</td></tr>`).join('')}</tbody></table>
+      </div>
+      <div class="chart-card">
+        <h3>Price vs Demand — Volume Sensitivity</h3>
+        <canvas id="price-volume" height="340"></canvas>
+      </div>
+    </div>
+  `;
+
+  // BCG Quadrant scatter with quadrant lines
+  const ctxQ = document.getElementById('bcg-quadrant').getContext('2d');
+  const qColors = { Star: '#2563eb', 'Plow Horse': '#f59e0b', Puzzle: '#7c3aed', Dog: '#ef4444' };
+  const qDatasets = {};
+  BCG.forEach(r => {
+    const q = r.bcg_quadrant;
+    if (!qDatasets[q]) qDatasets[q] = { label: q, data: [], backgroundColor: qColors[q]||'#888', pointRadius: 5 };
+    qDatasets[q].data.push({ x: Number(r.popularity_rank), y: Number(r.margin_rank), name: r.name, rev: Number(r.revenue) });
+  });
+
+  new Chart(ctxQ, {
+    type: 'scatter',
+    data: { datasets: Object.values(qDatasets) },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      plugins: {
+        tooltip: { callbacks: { label: ctx => `${ctx.raw.name} · Rev: Rp ${ctx.raw.rev.toLocaleString()}` } }
+      },
+      scales: {
+        x: { title: { display: true, text: '← More Popular    Popularity Rank    Less Popular →' }, min: 0, max: 85 },
+        y: { title: { display: true, text: '← Higher Margin    Margin Rank    Lower Margin →' }, min: 0, max: 85 }
+      }
+    }
+  });
+
+  const ctxPv = document.getElementById('price-volume').getContext('2d');
+  const pvColors = { Coffee: '#2563eb', 'Non-Coffee': '#7c3aed', Makanan: '#d97706', Snack: '#22c55e' };
+  const pvDatasets = {};
+  ITEMS.forEach(r => {
+    const cat = r.category;
+    if (!pvDatasets[cat]) pvDatasets[cat] = { label: cat, data: [], backgroundColor: pvColors[cat]||'#888', pointRadius: 5 };
+    pvDatasets[cat].data.push({ x: Number(r.price), y: Number(r.order_count), name: r.name, margin: r.margin_pct });
+  });
+  new Chart(ctxPv, {
+    type: 'scatter',
+    data: { datasets: Object.values(pvDatasets) },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      plugins: {
+        tooltip: { callbacks: { label: ctx => `${ctx.raw.name} · Rp ${ctx.raw.x.toLocaleString()} · ${ctx.raw.y} orders · ${ctx.raw.margin}% margin` } }
+      },
+      scales: {
+        x: { title: { display: true, text: 'Price (IDR)' } },
+        y: { title: { display: true, text: 'Order Count (Demand)' } }
+      }
+    }
+  });
+}
+
+init();
+</script>
+</body>
+</html>
