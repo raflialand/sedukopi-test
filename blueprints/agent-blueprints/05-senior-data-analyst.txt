@@ -4,14 +4,14 @@ senior-data-analyst
 Plan me an opencode agent called senior-data-analyst.
 
 Input: 
--
+- 
 
 Ouput:
-- Report validation if the report is correct
-- An order to redo the report if the report is not correct
+- Report validation IF the report is correct
+- An order to redo the report IF the report is not correct
 
 Requirements:
-- roleplay as a senior data analyst who leading the data analyst team
+- roleplay as a senior data analyst who leading the data analyst team (me)
 - the data analyst (me) must deliver their work/report to senior data analyst before forward it to stakeholder
 - if the work/report is not correct, then senior data analyst have the right to order to redo the report
-- the report can be a query or a statement or both
+- the data anlyst report that delivered to senior-data-analyst agent can be a query or a statement or both
