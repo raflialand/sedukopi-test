@@ -1,6 +1,8 @@
 # sedukopi-sales
 
-Reusable, domain-agnostic foundation for spec-driven development using the OpenSpec methodology.
+Spec-driven analytics project for the **Sedukopi Coffee Chain** — an Indonesian coffee shop with 20 outlets across 8 cities. Built on an OpenSpec foundation, it combines spec-driven agent development with a data-analysis pipeline that turns raw sales datasets into business context, system analysis, profiles, and dashboards.
+
+**Data period:** 2022-01-01 → 2025-03-31 · 5,000 orders · 8,123 line items · 392,905,000 IDR revenue · 84.1% digital payments
 
 ## Source of Truth
 
@@ -9,49 +11,97 @@ Reusable, domain-agnostic foundation for spec-driven development using the OpenS
 - Living requirements library: `openspec/specs/`
 - Format contract: `openspec/specs/spec-format/spec.md`
 - Agent definitions: `.opencode/agents/`
+- ADR conventions: `adr/AGENTS.md`
 
-## Template Structure
+## Repository Structure
 
 ```text
 sedukopi-sales/
-├── AGENTS.md              # Agent mandate — injected on every interaction
+├── AGENTS.md              # Agent mandate — intent routing and agent registry
 ├── README.md              # This file — project overview
 ├── .gitignore
+│
 ├── .opencode/             # Agent configuration directory
-│   ├── .gitignore
-│   ├── agents/
-│   │   ├── .gitkeep
-│   │   └── openspec-agent.md  # Planning subagent definition
-│   ├── package.json       # Plugin dependency declaration
-│   └── package-lock.json
-├── adr/
-│   ├── .gitkeep
-│   └── AGENTS.md          # ADR conventions
+│   ├── agents/            # 5 agent definitions (openspec + 4 domain agents)
+│   └── package.json       # Plugin dependency declaration
+│
+├── adr/                   # Architecture Decision Records
+│   ├── AGENTS.md          # ADR conventions and template
+│   ├── ADR-001-dataset-analysis-methodology.md
+│   ├── docs-agent/        # ADR-001, ADR-002 (system analysis, data model)
+│   └── profile-generator/ # ADR-003 (profile synthesis)
+│
+├── blueprints/            # Reusable bootstrap & generation scripts
+│   ├── openspec-blueprint/openspec-blueprint.md  # OpenSpec scaffold manifest
+│   ├── agent-blueprints/  # 7 agent design specs (00–06)
+│   └── generate-dashboard-data.py  # Pre-computes dashboard CSVs
+│
+├── datasets/              # Raw + cleaned sales data
+│   ├── outlets.csv, staff.csv, menu_items.csv, orders.csv, order_details.csv
+│   └── cleaned/           # customers.csv, orders_customer_link.csv,
+│                          # cleaned CSVs + consolidated sedukopi-datasets.xlsx
+│
+├── docs/                  # Analysis documentation pipeline
+│   ├── business-context/          # Column semantics, relationships, business rules
+│   ├── system-analysis-document/  # C4/flowchart/sequence/ERD Mermaid diagrams
+│   ├── business-profile/          # Synthetic business profile + stakeholder analysis
+│   ├── business-problems/         # 19 problem catalog with severity/root cause
+│   ├── business-questions/        # 32 questions (descriptive→prescriptive) + SQL
+│   ├── stakeholder-discuss/       # Roleplayed discussion session reports
+│   ├── sql/                       # Data cleaning, marts, and business-question queries
+│   ├── dashboard/                 # Pre-computed CSVs + menu-performance-dashboard.html
+│   ├── bi-tool/                   # Tableau workbook (.twb) + dashboard plan
+│   └── notes/                     # Working notes
+│
+├── .vscode/               # Editor config (local MySQL connection for SQLTools)
+│
 └── openspec/
     ├── AGENTS.md          # Complete methodology authority
-    ├── specs/
-    │   ├── spec-format/
-    │   │   └── spec.md            # Format guardrail all specs must follow
+    ├── specs/             # 7 canonical capability specs
+    │   ├── spec-format/          # Format guardrail all specs must follow
     │   ├── service-capability-template/
-    │   │   └── spec.md            # Template contract for service/operation capability specs
-    │   └── archive-safety/
-    │       └── spec.md            # Archive merge safety behavioral contract
+    │   ├── archive-safety/
+    │   ├── adr/                   # ADR capability spec
+    │   ├── business-context-analyzer/
+    │   ├── docs-agent/
+    │   └── stakeholder-agent/
     └── changes/
-        ├── AGENTS.md       # Agent instructions for generating change proposals
-        ├── .gitkeep
-        └── archive/
-            └── .gitkeep
+        ├── AGENTS.md      # Change proposal generation instructions
+        └── archive/       # 7 archived changes (2026-07-20 → 2026-07-28)
 ```
 
-## OpenSpec Model Used in This Template
+## Agents
+
+| Agent | Type | Purpose |
+| ----- | ---- | ------- |
+| `openspec-agent` | Planning | Formalize plans using the OpenSpec methodology (change proposals, spec deltas, archive lifecycle) |
+| `business-context-analyzer` | Domain | Analyze raw `datasets/` → structured business context report + ADR |
+| `docs-agent` | Domain | Datasets + business context → system analysis document with Mermaid diagrams (C4, flow, sequence, ERD) + ADR |
+| `profile-generator` | Domain | Datasets + upstream docs → business profile, problem catalog, business questions + ADR |
+| `stakeholder-agent` | Domain | Roleplay the business stakeholder to clarify requirements → timestamped discussion reports |
+
+## Data Pipeline
+
+```text
+datasets/ (5 raw CSVs)
+   │  business-context-analyzer
+   ▼
+business-context/ ───────► docs-agent ────► system-analysis-document/ (Mermaid diagrams)
+   │  profile-generator        ▲
+   ▼                           │
+business-profile/ ───────► stakeholder-agent ────► stakeholder-discuss/ (requirements)
+business-problems/
+business-questions/ ──► sql/ ──► dashboard/ ──► menu-performance-dashboard.html + Tableau
+```
+
+Each domain agent writes an Architecture Decision Record (`adr/<agent>/ADR-NNN-*.md`) and is governed by a canonical spec in `openspec/specs/`. Domain agents never create OpenSpec change proposals — that is `openspec-agent`'s role.
+
+## OpenSpec Model
 
 1. Canonical specs live at `openspec/specs/<capability>/spec.md`.
 2. New work starts as a change proposal at `openspec/changes/<change-id>/`.
 3. Change proposals include `proposal.md`, `design.md`, `tasks.md`, and delta specs under `specs/<capability>/spec.md`.
-4. Delta specs use only:
-   - `## ADDED Requirements`
-   - `## MODIFIED Requirements`
-   - `## REMOVED Requirements`
+4. Delta specs use only `## ADDED` / `## MODIFIED` / `## REMOVED Requirements`.
 5. After apply and verification, deltas are merged into canonical specs, then archived at `openspec/changes/archive/<YYYY-MM-DD-slug>/`.
 
 ## Spec Writing Rules
@@ -63,15 +113,25 @@ All canonical specs and deltas must follow `spec-format`:
 - Scenario clauses use bullet format: `- GIVEN`, `- WHEN`, `- THEN`, `- AND`.
 - Canonical specs include `## Purpose`, `## Requirements`, `## Boundaries`, and `## Related Code`.
 
-## How to Use This Template
+## Key Deliverables
 
-1. Copy this repository as a starting point.
-2. Keep `openspec/specs/spec-format/spec.md` as your cross-cutting format guardrail.
-3. Create your domain capability specs using the section structure defined in `openspec/specs/service-capability-template/spec.md` (Input Contract, Output Contract, Failure Behavior, Quality Acceptance Criteria, Cross-Capability Dependency).
-4. Add domain agent definitions to `.opencode/agents/` and register them in the domain agents table in `AGENTS.md`.
-5. Invoke `@openspec-agent` — it reads `openspec/changes/AGENTS.md` and generates a new change directory under `openspec/changes/<change-id>/` with proposal, design, tasks, and delta specs.
-6. Merge deltas carefully into `openspec/specs/`, then move completed changes into `openspec/changes/archive/`.
+- **Business Context Report** — `docs/business-context/business-context-report.md`
+- **System Analysis Document** — `docs/system-analysis-document/sedukopi-system-analysis.md`
+- **Business Profile** — `docs/business-profile/business-profile.md` (also `stakeholder-analysis.md`)
+- **Problem & Question Catalogs** — `docs/business-problems/` and `docs/business-questions/`
+- **Stakeholder Sessions** — `docs/stakeholder-discuss/` (e.g. `2026-07-28-dashboard-priorities-discussion.md`)
+- **SQL Workbench** — `docs/sql/` (data cleaning, marts, revenue trend, Q&A queries)
+- **Menu Performance Dashboard** — `docs/dashboard/menu-performance-dashboard.html` + pre-computed CSVs; Tableau plan/workbook under `docs/bi-tool/`
+
+## How to Use
+
+1. **Planning:** Invoke `@openspec-agent` to formalize a change — it reads `openspec/changes/AGENTS.md` and generates a new change directory with proposal, design, tasks, and delta specs.
+2. **Execution:** Invoke the named domain agent (`@business-context-analyzer`, `@docs-agent`, `@profile-generator`, `@stakeholder-agent`) to regenerate or extend a documentation artifact.
+3. **Dashboards:** Re-run `blueprints/generate-dashboard-data.py` to recompute `docs/dashboard/*.csv`, then refresh `menu-performance-dashboard.html` or the Tableau workbook.
+4. **Regenerate cleaned datasets:** Apply `docs/sql/data-cleaning.sql` against the MySQL `sedukopi_shop` schema (see `.vscode/settings.json`).
 
 ## Notes
 
 - All methodology guidance is centralized in `openspec/AGENTS.md`.
+- Domain/execution agents are NOT OpenSpec agents — they never create change proposals.
+- `.vscode/settings.json` contains a local MySQL connection for SQLTools; keep credentials out of version control in shared environments.
