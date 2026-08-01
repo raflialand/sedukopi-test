@@ -32,8 +32,8 @@ sedukopi-sales/
 │   └── 03-profile-generator/  # ADR-003 (profile synthesis)
 │
 ├── blueprints/            # Reusable bootstrap & generation scripts
-│   ├── openspec-blueprint/openspec-blueprint.md  # OpenSpec scaffold manifest
-│   ├── agent-blueprints/  # 7 agent design specs (00–06)
+│   ├── 01-agent-blueprints/  # 7 agent design specs (00–06)
+│   ├── 02-openspec-blueprint/openspec-blueprint.md  # OpenSpec scaffold manifest
 │   └── generate-dashboard-data.py  # Pre-computes dashboard CSVs
 │
 ├── data/                  # Raw + cleaned sales data
