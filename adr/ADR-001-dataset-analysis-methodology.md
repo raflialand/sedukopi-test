@@ -60,7 +60,7 @@ Quality was evaluated across five dimensions:
 ### 5. Documentation Outputs
 
 Two artifacts were produced:
-- **Business Context Report** (`business-context/business-context-report.md`): A structured document covering purpose, column semantics, relationships, business rules, and data quality
+- **Business Context Report** (`docs/01-business-context/business-context-report.md`): A structured document covering purpose, column semantics, relationships, business rules, and data quality
 - **Architecture Decision Record** (this file): Documenting the analytical methodology and key decisions
 
 ### 6. Tooling

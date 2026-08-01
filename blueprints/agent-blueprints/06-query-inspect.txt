@@ -4,15 +4,15 @@ Query Inspector
 Plan me an opencode agent called query-inspect.
 
 Input: 
-- system analysis document in docs/system-analysis-document/
-- docs/business-problems/
-- mentioned .sql in sql/
+- system analysis document in docs/02-system-analysis-document/
+- docs/04-business-problems/
+- mentioned .sql in docs/06-sql/
 
 Ouput:
 - query inspection report in docs/inspection-report/ (always replaced with the new inspection report)
 
 Requirement:
-- This agent evaluates whether the written query directly addresses the business-problems/
-- Identify why the query fails to address the actual business-problems/
-- Provide justified solutions that directly address the business-problems/
+- This agent evaluates whether the written query directly addresses the docs/04-business-problems/
+- Identify why the query fails to address the actual docs/04-business-problems/
+- Provide justified solutions that directly address the docs/04-business-problems/
 - delete the previous inspection in docs/inspection-report/

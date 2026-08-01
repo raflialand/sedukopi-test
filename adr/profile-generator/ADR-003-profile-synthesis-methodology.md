@@ -11,8 +11,8 @@ The `profile-generator` agent is responsible for synthesizing business profiles,
 ### Input Sources
 
 1. **Datasets** (`datasets/`): 5 CSV files — outlets (21 rows), staff (121 rows), menu_items (81 rows), orders (5,001 rows), order_details (8,124 rows)
-2. **Business Context Report** (`docs/business-context/business-context-report.md`): 240 lines covering entity semantics, relationships, business rules, data quality
-3. **System Analysis Document** (`docs/system-analysis-document/sedukopi-system-analysis.md`): 610 lines with C4 diagrams, flowcharts, ERD, architecture observations, 10 recommendations
+2. **Business Context Report** (`docs/01-business-context/business-context-report.md`): 240 lines covering entity semantics, relationships, business rules, data quality
+3. **System Analysis Document** (`docs/02-system-analysis-document/sedukopi-system-analysis.md`): 610 lines with C4 diagrams, flowcharts, ERD, architecture observations, 10 recommendations
 
 ### Constraints
 
@@ -109,7 +109,7 @@ We have adopted a **four-document synthesis methodology** with distinct purposes
 
 - [ADR-001: Dataset Analysis Methodology](../ADR-001-dataset-analysis-methodology.md) — Describes initial data profiling approach used as input to this synthesis
 - [ADR-002: System Analysis Approach](../docs-agent/ADR-002-data-model-architecture.md) — Describes system architecture analysis used as input
-- `docs/business-profile/business-profile.md` — Generated output document
-- `docs/business-problems/business-problems.md` — Generated output document
-- `docs/business-questions/business-questions.md` — Generated output document
-- `docs/business-profile/stakeholder-analysis.md` — Generated output document
+- `docs/03-business-profile/business-profile.md` — Generated output document
+- `docs/04-business-problems/business-problems.md` — Generated output document
+- `docs/05-business-questions/business-questions.md` — Generated output document
+- `docs/03-business-profile/stakeholder-analysis.md` — Generated output document

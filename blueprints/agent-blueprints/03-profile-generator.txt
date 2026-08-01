@@ -5,17 +5,17 @@ Plan me an opencode agent called profile-generator.
 
 Input: 
 - data/01-raw/
-- docs/business-context/
-- docs/system-analysis-document/
+- docs/01-business-context/
+- docs/02-system-analysis-document/
 
 Output:
-- business profile in docs/business-profile/
-- business problems in docs/business-problems/
-- business questions in docs/business-questions/
-- stakeholder analysis in docs/business-profile/
+- business profile in docs/03-business-profile/
+- business problems in docs/04-business-problems/
+- business questions in docs/05-business-questions/
+- stakeholder analysis in docs/03-business-profile/
 - ADR report in folder adr/profile-generator/
 
 Requirement:
-- This agent generates a fake business profile based on data/01-raw/, docs/business-context/, and docs/system-analysis-document/ (Indonesian business, written in english). *Just generate one business profile
-- It defines the possible business problems, categorized by complexity level (beginner, intermediate, and advanced) based on data/01-raw/, docs/business-context/, and docs/system-analysis-document/ and matching with the business profile
+- This agent generates a fake business profile based on data/01-raw/, docs/01-business-context/, and docs/02-system-analysis-document/ (Indonesian business, written in english). *Just generate one business profile
+- It defines the possible business problems, categorized by complexity level (beginner, intermediate, and advanced) based on data/01-raw/, docs/01-business-context/, and docs/02-system-analysis-document/ and matching with the business profile
 - It generates possible business questions based on business problems, following their respective complexity levels.

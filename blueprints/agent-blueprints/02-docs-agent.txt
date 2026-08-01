@@ -5,9 +5,9 @@ Plan me an opencode agent called docs-agent.
 
 Input: 
 - data/01-raw/
-- business-context/
+- docs/01-business-context/
 Ouput:
-- system analysis document in docs/system-analysis-document/
+- system analysis document in docs/02-system-analysis-document/
 - ADR report in folder adr/docs-agent/
 Requirement:
 - C4        (mermaid format)

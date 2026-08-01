@@ -8,7 +8,7 @@ Analyze datasets and business context to produce system analysis documentation w
 
 ### Requirement: Read Supported Dataset and Context Files
 
-The system SHALL read `.csv`, `.xlsx`, and `.md` files from `data/01-raw/` and `business-context/` directories for system analysis.
+The system SHALL read `.csv`, `.xlsx`, and `.md` files from `data/01-raw/` and `docs/01-business-context/` directories for system analysis.
 
 #### Scenario: Reading supported files from datasets directory
 
@@ -19,21 +19,21 @@ The system SHALL read `.csv`, `.xlsx`, and `.md` files from `data/01-raw/` and `
 
 #### Scenario: Reading business context reports
 
-- GIVEN a `business-context/` directory exists containing `.md` reports
+- GIVEN a `docs/01-business-context/` directory exists containing `.md` reports
 - WHEN the agent reads the directory
 - THEN all Markdown files SHALL be read for business semantics extraction
 - AND unsupported file types SHALL be silently skipped and logged in observations
 
 #### Scenario: Both directories available
 
-- GIVEN both `data/01-raw/` and `business-context/` directories exist with supported files
+- GIVEN both `data/01-raw/` and `docs/01-business-context/` directories exist with supported files
 - WHEN the agent begins analysis
 - THEN the agent SHALL read and correlate information from both sources
 - AND the system analysis SHALL reflect both raw data schemas and business context semantics
 
 #### Scenario: Empty or missing directories
 
-- GIVEN a `data/01-raw/` or `business-context/` directory does not exist or contains no supported files
+- GIVEN a `data/01-raw/` or `docs/01-business-context/` directory does not exist or contains no supported files
 - WHEN the agent reads the directory
 - THEN the agent SHALL note the missing or empty source in observations
 - AND the agent SHALL produce output based on available sources
@@ -150,20 +150,20 @@ The system SHALL generate ERDs in Mermaid format to represent entity relationshi
 
 ### Requirement: Produce System Analysis Document
 
-The system SHALL generate a structured Markdown document under `docs/system-analysis-document/` containing all diagrams and supporting explanatory text.
+The system SHALL generate a structured Markdown document under `docs/02-system-analysis-document/` containing all diagrams and supporting explanatory text.
 
 #### Scenario: Generating system analysis document
 
 - GIVEN datasets and business context have been analyzed
 - WHEN the agent produces output
-- THEN a Markdown file SHALL be written to `docs/system-analysis-document/`
+- THEN a Markdown file SHALL be written to `docs/02-system-analysis-document/`
 - AND the file SHALL contain sections for: System Context, Architecture Overview, Process Flows, Interactions, Data Model, and Observations
 - AND each diagram type SHALL appear in its respective section with explanatory text
 - AND the output SHALL be deterministic for the same input files
 
 #### Scenario: Output directory creation
 
-- GIVEN the `docs/` or `docs/system-analysis-document/` directory does not exist
+- GIVEN the `docs/` or `docs/02-system-analysis-document/` directory does not exist
 - WHEN the agent produces output
 - THEN the agent SHALL create the required directory path
 - AND the output files SHALL be written inside it
@@ -229,18 +229,18 @@ The spec SHALL define behavioral outcomes and SHALL NOT include implementation d
 ### In scope
 
 - Reading `.csv` and `.xlsx` files from `data/01-raw/` for schema and relationship analysis
-- Reading `.md` files from `business-context/` for business semantics
+- Reading `.md` files from `docs/01-business-context/` for business semantics
 - Generating C4 (Context, Container, Component) architecture diagrams in Mermaid format
 - Generating flowchart diagrams in Mermaid format for business processes and data flows
 - Generating sequence diagrams in Mermaid format for time-ordered interactions
 - Generating entity relationship diagrams (ERDs) in Mermaid format
-- Producing structured system analysis documentation in `docs/system-analysis-document/`
+- Producing structured system analysis documentation in `docs/02-system-analysis-document/`
 - Generating Architecture Decision Records in `adr/docs-agent/` per `adr/AGENTS.md` conventions
 
 ### Out of scope
 
 - Modifying source data in `data/01-raw/`
-- Modifying existing `business-context/` reports
+- Modifying existing `docs/01-business-context/` reports
 - Connecting to external databases or APIs
 - Producing business context analysis (governed by `business-context-analyzer` spec)
 - Executing OpenSpec planning or methodology tasks

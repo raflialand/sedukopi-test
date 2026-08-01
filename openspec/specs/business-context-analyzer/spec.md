@@ -70,21 +70,21 @@ The system SHALL identify relationships between datasets by matching columns acr
 
 ### Requirement: Produce Business Context Output
 
-The system SHALL generate structured Markdown documentation under `docs/business-context/` summarizing the analysis.
+The system SHALL generate structured Markdown documentation under `docs/01-business-context/` summarizing the analysis.
 
 #### Scenario: Generating business context file
 
 - GIVEN datasets have been analyzed
 - WHEN the agent produces output
-- THEN a Markdown file SHALL be written to `docs/business-context/`
+- THEN a Markdown file SHALL be written to `docs/01-business-context/`
 - AND the file SHALL contain sections for: Purpose, Columns (with semantics), Relationships, Business Rules, and Data Quality Observations
 - AND the output SHALL be deterministic for the same input files
 
 #### Scenario: Output directory creation
 
-- GIVEN the `docs/business-context/` directory does not exist
+- GIVEN the `docs/01-business-context/` directory does not exist
 - WHEN the agent produces output
-- THEN the agent SHALL create the `docs/business-context/` directory
+- THEN the agent SHALL create the `docs/01-business-context/` directory
 - AND the output files SHALL be written inside it
 
 ### Requirement: Produce Architecture Decision Record
@@ -136,7 +136,7 @@ The spec SHALL define behavioral outcomes and SHALL NOT include implementation d
 - Reading `.csv`, `.xlsx`, and `.md` files from `data/01-raw/`
 - Inferring column semantics and detecting data quality issues
 - Identifying relationships between datasets and inferring cardinality
-- Producing structured business context documentation in `docs/business-context/`
+- Producing structured business context documentation in `docs/01-business-context/`
 - Generating Architecture Decision Records in `adr/`
 
 ### Out of scope

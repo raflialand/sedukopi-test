@@ -3,7 +3,7 @@ from collections import defaultdict, Counter
 import os
 
 DATASETS = r'D:\#MY DATA\AI & DATA\project-dummy\sedukopi-sales\data\01-raw'
-OUTPUT = r'D:\#MY DATA\AI & DATA\project-dummy\sedukopi-sales\docs\dashboard'
+OUTPUT = r'D:\#MY DATA\AI & DATA\project-dummy\sedukopi-sales\docs\05-dashboard'
 
 def read_csv(filename):
     with open(os.path.join(DATASETS, filename), encoding='utf-8') as f:

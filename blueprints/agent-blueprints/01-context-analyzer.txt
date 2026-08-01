@@ -13,5 +13,5 @@ Input:
 - data/01-raw/
 
 Output:
-- Business context report in docs/business-context/
+- Business context report in docs/01-business-context/
 - ADR report in @adr/

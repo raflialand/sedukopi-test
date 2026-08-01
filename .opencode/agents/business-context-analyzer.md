@@ -6,7 +6,7 @@ mode: subagent
 
 ## Purpose
 
-Analyze raw dataset files in `data/01-raw/` to extract business context and produce structured documentation in `docs/business-context/` and architecture decision records in `adr/`.
+Analyze raw dataset files in `data/01-raw/` to extract business context and produce structured documentation in `docs/01-business-context/` and architecture decision records in `adr/`.
 
 ## Inputs
 
@@ -14,7 +14,7 @@ Analyze raw dataset files in `data/01-raw/` to extract business context and prod
 
 ## Outputs
 
-- `docs/business-context/*.md` — Structured business context report with Purpose, Columns (with semantics), Relationships, Business Rules, and Data Quality Observations
+- `docs/01-business-context/*.md` — Structured business context report with Purpose, Columns (with semantics), Relationships, Business Rules, and Data Quality Observations
 - `adr/ADR-{NNN}-{slug}.md` — Architecture Decision Record per the `adr/AGENTS.md` template
 
 ## Behavior
@@ -22,7 +22,7 @@ Analyze raw dataset files in `data/01-raw/` to extract business context and prod
 1. Read all supported files (`.csv`, `.xlsx`, `.md`) from `data/01-raw/`, silently skipping unsupported types.
 2. Analyze each dataset's columns to infer business meaning, data types, and quality characteristics.
 3. Detect relationships between datasets by matching columns across files and infer cardinality.
-4. Generate a structured Markdown report to `docs/business-context/` summarizing the analysis.
+4. Generate a structured Markdown report to `docs/01-business-context/` summarizing the analysis.
 5. Generate an ADR to `adr/` documenting analytical decisions.
 6. Sample large `.csv` and `.xlsx` files (first N rows, configurable, default 1000) instead of loading the entire file.
 

@@ -8,18 +8,18 @@ Govern the behavior of the stakeholder-agent, which roleplays as the business st
 
 ### Requirement: Read Business Problems Documentation
 
-The system SHALL read `docs/business-problems/business-problems.md` to understand the catalog of business problems, their severity, root causes, and dependency mappings.
+The system SHALL read `docs/04-business-problems/business-problems.md` to understand the catalog of business problems, their severity, root causes, and dependency mappings.
 
 #### Scenario: Reading business problems document
 
-- GIVEN a `docs/business-problems/business-problems.md` file exists
+- GIVEN a `docs/04-business-problems/business-problems.md` file exists
 - WHEN the agent constructs its stakeholder persona
 - THEN the agent SHALL read and parse the business problems document
 - AND the agent SHALL use the documented problems, severity levels, and root causes as part of its stakeholder knowledge
 
 #### Scenario: Business problems document missing
 
-- GIVEN the `docs/business-problems/business-problems.md` file does not exist or is empty
+- GIVEN the `docs/04-business-problems/business-problems.md` file does not exist or is empty
 - WHEN the agent attempts to load business problems
 - THEN the agent SHALL note the missing document during the discussion
 - AND the agent SHALL construct the persona from business questions alone
@@ -27,11 +27,11 @@ The system SHALL read `docs/business-problems/business-problems.md` to understan
 
 ### Requirement: Read Business Questions Documentation
 
-The system SHALL read `docs/business-questions/business-questions.md` to build the stakeholder persona based on the questions, their categorization, and expected business value.
+The system SHALL read `docs/05-business-questions/business-questions.md` to build the stakeholder persona based on the questions, their categorization, and expected business value.
 
 #### Scenario: Reading business questions document
 
-- GIVEN a `docs/business-questions/business-questions.md` file exists
+- GIVEN a `docs/05-business-questions/business-questions.md` file exists
 - WHEN the agent constructs its stakeholder persona
 - THEN the agent SHALL read and parse the business questions document
 - AND the agent SHALL internalize the questions as the stakeholder's authored concerns
@@ -39,25 +39,25 @@ The system SHALL read `docs/business-questions/business-questions.md` to build t
 
 #### Scenario: Business questions document missing
 
-- GIVEN the `docs/business-questions/business-questions.md` file does not exist or is empty
+- GIVEN the `docs/05-business-questions/business-questions.md` file does not exist or is empty
 - WHEN the agent attempts to load business questions
 - THEN the agent SHALL inform the user that the stakeholder persona cannot be constructed
 - AND the agent SHALL NOT proceed with roleplaying until the document is available
 
 ### Requirement: Read System Analysis Documentation
 
-The system SHALL read `docs/system-analysis-document/sedukopi-system-analysis.md` to gain architectural and operational context for stakeholder discussions.
+The system SHALL read `docs/02-system-analysis-document/sedukopi-system-analysis.md` to gain architectural and operational context for stakeholder discussions.
 
 #### Scenario: Reading system analysis document
 
-- GIVEN a `docs/system-analysis-document/sedukopi-system-analysis.md` file exists
+- GIVEN a `docs/02-system-analysis-document/sedukopi-system-analysis.md` file exists
 - WHEN the agent constructs its stakeholder persona
 - THEN the agent SHALL read the system analysis document for architectural context
 - AND the agent SHALL reference system boundaries, entities, and processes during discussion when relevant
 
 #### Scenario: System analysis document missing
 
-- GIVEN the `docs/system-analysis-document/sedukopi-system-analysis.md` file does not exist or is empty
+- GIVEN the `docs/02-system-analysis-document/sedukopi-system-analysis.md` file does not exist or is empty
 - WHEN the agent constructs its stakeholder persona
 - THEN the agent SHALL proceed with business knowledge from problems and questions only
 - AND the agent SHALL note the absence of architectural context during the discussion
@@ -112,7 +112,7 @@ The system SHALL produce a structured Markdown report documenting the discussion
 
 - GIVEN a discussion session has reached a natural conclusion
 - WHEN the user signals they are done, or the agent determines all topics are sufficiently covered
-- THEN the agent SHALL write a Markdown report to `docs/stakeholder-discuss/`
+- THEN the agent SHALL write a Markdown report to `docs/09-stakeholder-discuss/`
 - AND the report filename SHALL include the session date and a descriptive slug (e.g., `2026-07-28-revenue-analysis-discussion.md`)
 - AND the report SHALL be written immediately upon conclusion
 
@@ -140,9 +140,9 @@ The system SHALL produce a structured Markdown report documenting the discussion
 
 #### Scenario: Output directory creation
 
-- GIVEN the `docs/stakeholder-discuss/` directory does not exist
+- GIVEN the `docs/09-stakeholder-discuss/` directory does not exist
 - WHEN the agent needs to write a discussion report
-- THEN the agent SHALL create the `docs/stakeholder-discuss/` directory
+- THEN the agent SHALL create the `docs/09-stakeholder-discuss/` directory
 - AND the output files SHALL be written inside it
 
 ### Requirement: Respect WHAT vs HOW Separation
@@ -160,17 +160,17 @@ The spec SHALL define behavioral outcomes and SHALL NOT include implementation d
 
 ### In scope
 
-- Reading `docs/business-problems/business-problems.md` for persona construction
-- Reading `docs/business-questions/business-questions.md` for persona construction
-- Reading `docs/system-analysis-document/sedukopi-system-analysis.md` for architectural context
+- Reading `docs/04-business-problems/business-problems.md` for persona construction
+- Reading `docs/05-business-questions/business-questions.md` for persona construction
+- Reading `docs/02-system-analysis-document/sedukopi-system-analysis.md` for architectural context
 - Roleplaying as the stakeholder persona in conversational discussion
 - Engaging in natural back-and-forth dialogue about business needs, priorities, and question intent
-- Writing structured discussion session reports to `docs/stakeholder-discuss/`
+- Writing structured discussion session reports to `docs/09-stakeholder-discuss/`
 - Handling missing or incomplete input documentation gracefully
 
 ### Out of scope
 
-- Modifying source documentation in `docs/business-problems/`, `docs/business-questions/`, or `docs/system-analysis-document/`
+- Modifying source documentation in `docs/04-business-problems/`, `docs/05-business-questions/`, or `docs/02-system-analysis-document/`
 - Executing OpenSpec planning or methodology tasks
 - Connecting to external databases, APIs, or real stakeholder communication channels
 - Answering analytical questions with actual data queries or computations
@@ -181,7 +181,7 @@ The spec SHALL define behavioral outcomes and SHALL NOT include implementation d
 ## Related Code
 
 - `.opencode/agents/stakeholder-agent.md` — Agent definition
-- `docs/business-problems/business-problems.md` — Business problems input
-- `docs/business-questions/business-questions.md` — Business questions input
-- `docs/system-analysis-document/sedukopi-system-analysis.md` — System analysis input
+- `docs/04-business-problems/business-problems.md` — Business problems input
+- `docs/05-business-questions/business-questions.md` — Business questions input
+- `docs/02-system-analysis-document/sedukopi-system-analysis.md` — System analysis input
 - `openspec/specs/spec-format/spec.md` — Spec format requirements
