@@ -36,9 +36,11 @@ sedukopi-sales/
 │   ├── agent-blueprints/  # 7 agent design specs (00–06)
 │   └── generate-dashboard-data.py  # Pre-computes dashboard CSVs
 │
-├── datasets/              # Raw + cleaned sales data
-│   ├── outlets.csv, staff.csv, menu_items.csv, orders.csv, order_details.csv
-│   └── cleaned/           # customers.csv, orders_customer_link.csv,
+├── data/                  # Raw + cleaned sales data
+│   ├── 01-raw/            # Raw CSVs + customer copies
+│   │   ├── outlets.csv, staff.csv, menu_items.csv, orders.csv, order_details.csv
+│   │   └── customers.csv, orders_customer_link.csv
+│   └── 02-cleaned/        # customers.csv, orders_customer_link.csv,
 │                          # cleaned CSVs + consolidated sedukopi-datasets.xlsx
 │
 ├── docs/                  # Analysis documentation pipeline
@@ -75,7 +77,7 @@ sedukopi-sales/
 | Agent | Type | Purpose |
 | ----- | ---- | ------- |
 | `openspec-agent` | Planning | Formalize plans using the OpenSpec methodology (change proposals, spec deltas, archive lifecycle) |
-| `business-context-analyzer` | Domain | Analyze raw `datasets/` → structured business context report + ADR |
+| `business-context-analyzer` | Domain | Analyze raw `data/01-raw/` → structured business context report + ADR |
 | `docs-agent` | Domain | Datasets + business context → system analysis document with Mermaid diagrams (C4, flow, sequence, ERD) + ADR |
 | `profile-generator` | Domain | Datasets + upstream docs → business profile, problem catalog, business questions + ADR |
 | `stakeholder-agent` | Domain | Roleplay the business stakeholder to clarify requirements → timestamped discussion reports |
@@ -83,7 +85,7 @@ sedukopi-sales/
 ## Data Pipeline
 
 ```text
-datasets/ (5 raw CSVs)
+data/01-raw/ (5 raw CSVs + customer copies)
    │  business-context-analyzer
    ▼
 business-context/ ───────► docs-agent ────► system-analysis-document/ (Mermaid diagrams)

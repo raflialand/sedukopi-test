@@ -8,11 +8,11 @@ Analyze datasets and business context to produce system analysis documentation w
 
 ### Requirement: Read Supported Dataset and Context Files
 
-The system SHALL read `.csv`, `.xlsx`, and `.md` files from `datasets/` and `business-context/` directories for system analysis.
+The system SHALL read `.csv`, `.xlsx`, and `.md` files from `data/01-raw/` and `business-context/` directories for system analysis.
 
 #### Scenario: Reading supported files from datasets directory
 
-- GIVEN a `datasets/` directory exists containing `.csv` and `.xlsx` files
+- GIVEN a `data/01-raw/` directory exists containing `.csv` and `.xlsx` files
 - WHEN the agent reads the directory
 - THEN all supported files SHALL be identified and loaded for schema and relationship analysis
 - AND unsupported file types SHALL be silently skipped and logged in observations
@@ -26,14 +26,14 @@ The system SHALL read `.csv`, `.xlsx`, and `.md` files from `datasets/` and `bus
 
 #### Scenario: Both directories available
 
-- GIVEN both `datasets/` and `business-context/` directories exist with supported files
+- GIVEN both `data/01-raw/` and `business-context/` directories exist with supported files
 - WHEN the agent begins analysis
 - THEN the agent SHALL read and correlate information from both sources
 - AND the system analysis SHALL reflect both raw data schemas and business context semantics
 
 #### Scenario: Empty or missing directories
 
-- GIVEN a `datasets/` or `business-context/` directory does not exist or contains no supported files
+- GIVEN a `data/01-raw/` or `business-context/` directory does not exist or contains no supported files
 - WHEN the agent reads the directory
 - THEN the agent SHALL note the missing or empty source in observations
 - AND the agent SHALL produce output based on available sources
@@ -228,7 +228,7 @@ The spec SHALL define behavioral outcomes and SHALL NOT include implementation d
 
 ### In scope
 
-- Reading `.csv` and `.xlsx` files from `datasets/` for schema and relationship analysis
+- Reading `.csv` and `.xlsx` files from `data/01-raw/` for schema and relationship analysis
 - Reading `.md` files from `business-context/` for business semantics
 - Generating C4 (Context, Container, Component) architecture diagrams in Mermaid format
 - Generating flowchart diagrams in Mermaid format for business processes and data flows
@@ -239,7 +239,7 @@ The spec SHALL define behavioral outcomes and SHALL NOT include implementation d
 
 ### Out of scope
 
-- Modifying source data in `datasets/`
+- Modifying source data in `data/01-raw/`
 - Modifying existing `business-context/` reports
 - Connecting to external databases or APIs
 - Producing business context analysis (governed by `business-context-analyzer` spec)

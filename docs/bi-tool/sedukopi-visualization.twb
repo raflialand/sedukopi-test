@@ -45,7 +45,7 @@
       <connection class='federated'>
         <named-connections>
           <named-connection caption='sedukopi-datasets' name='excel-direct.1cfjl4h0i9045m1df2smm1gf9zpo'>
-            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='D:/#MY DATA/AI &amp; DATA/project-dummy/sedukopi-sales/datasets/cleaned/sedukopi-datasets.xlsx' interpretationMode='0' password='' server='' validate='no' />
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='D:/#MY DATA/AI &amp; DATA/project-dummy/sedukopi-sales/data/02-cleaned/sedukopi-datasets.xlsx' interpretationMode='0' password='' server='' validate='no' />
           </named-connection>
         </named-connections>
         <relation type='collection'>

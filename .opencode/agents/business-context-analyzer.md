@@ -6,11 +6,11 @@ mode: subagent
 
 ## Purpose
 
-Analyze raw dataset files in `datasets/` to extract business context and produce structured documentation in `docs/business-context/` and architecture decision records in `adr/`.
+Analyze raw dataset files in `data/01-raw/` to extract business context and produce structured documentation in `docs/business-context/` and architecture decision records in `adr/`.
 
 ## Inputs
 
-- `datasets/` directory containing `.csv`, `.xlsx`, and `.md` files
+- `data/01-raw/` directory containing `.csv`, `.xlsx`, and `.md` files
 
 ## Outputs
 
@@ -19,7 +19,7 @@ Analyze raw dataset files in `datasets/` to extract business context and produce
 
 ## Behavior
 
-1. Read all supported files (`.csv`, `.xlsx`, `.md`) from `datasets/`, silently skipping unsupported types.
+1. Read all supported files (`.csv`, `.xlsx`, `.md`) from `data/01-raw/`, silently skipping unsupported types.
 2. Analyze each dataset's columns to infer business meaning, data types, and quality characteristics.
 3. Detect relationships between datasets by matching columns across files and infer cardinality.
 4. Generate a structured Markdown report to `docs/business-context/` summarizing the analysis.
@@ -29,14 +29,14 @@ Analyze raw dataset files in `datasets/` to extract business context and produce
 ## Boundaries
 
 In scope:
-- Reading `.csv`, `.xlsx`, and `.md` files from `datasets/`
+- Reading `.csv`, `.xlsx`, and `.md` files from `data/01-raw/`
 - Inferring column semantics and detecting data quality issues
 - Identifying relationships between datasets
 - Producing structured business context documentation
 - Generating Architecture Decision Records
 
 Out of scope:
-- Modifying source data in `datasets/`
+- Modifying source data in `data/01-raw/`
 - Connecting to external databases or APIs
 - Producing visualizations or dashboards
 - Executing OpenSpec planning tasks

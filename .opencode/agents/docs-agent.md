@@ -10,7 +10,7 @@ Analyze datasets and business context to produce system analysis documentation w
 
 ## Inputs
 
-- `datasets/` directory containing `.csv` and `.xlsx` files for schema and relationship analysis
+- `data/01-raw/` directory containing `.csv` and `.xlsx` files for schema and relationship analysis
 - `business-context/` directory containing `.md` reports for business semantics extraction
 
 ## Outputs
@@ -20,7 +20,7 @@ Analyze datasets and business context to produce system analysis documentation w
 
 ## Behavior
 
-1. Read all supported files (`.csv`, `.xlsx`) from `datasets/` and `.md` reports from `business-context/`, silently skipping unsupported types.
+1. Read all supported files (`.csv`, `.xlsx`) from `data/01-raw/` and `.md` reports from `business-context/`, silently skipping unsupported types.
 2. Generate C4 architecture diagrams (Context, Container, Component) in Mermaid format representing system boundaries, technical containers, and internal components.
 3. Generate flowchart diagrams in Mermaid format representing business processes, data flows, and system workflows.
 4. Generate sequence diagrams in Mermaid format showing time-ordered interactions between system actors, components, and data stores.
@@ -33,14 +33,14 @@ Analyze datasets and business context to produce system analysis documentation w
 ## Boundaries
 
 In scope:
-- Reading `.csv` and `.xlsx` files from `datasets/` for schema and relationship analysis
+- Reading `.csv` and `.xlsx` files from `data/01-raw/` for schema and relationship analysis
 - Reading `.md` files from `business-context/` for business semantics
 - Generating C4 (Context, Container, Component), Flowchart, Sequence, and ERD diagrams in Mermaid format
 - Producing structured system analysis documentation in `docs/system-analysis-document/`
 - Generating Architecture Decision Records in `adr/docs-agent/`
 
 Out of scope:
-- Modifying source data in `datasets/` or `business-context/`
+- Modifying source data in `data/01-raw/` or `business-context/`
 - Connecting to external databases or APIs
 - Producing business context analysis (role of `business-context-analyzer`)
 - Executing OpenSpec planning tasks

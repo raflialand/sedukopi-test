@@ -4,7 +4,7 @@ docs-agent
 Plan me an opencode agent called docs-agent.
 
 Input: 
-- datasets/
+- data/01-raw/
 - business-context/
 Ouput:
 - system analysis document in docs/system-analysis-document/

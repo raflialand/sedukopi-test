@@ -5,12 +5,12 @@ Business Context Analyzer
 Plan me an opencode agent called business-context-analyzer.
 
 Requirement:
-- business-context-analyzer is an ai agent that has a role to analyzing files in datasets/
-- datasets/ can contains .csv, .xlsx, and .md files
+- business-context-analyzer is an ai agent that has a role to analyzing files in data/01-raw/
+- data/01-raw/ can contains .csv, .xlsx, and .md files
 - analyze the source datasets to get business context.
 
 Input: 
-- datasets/
+- data/01-raw/
 
 Output:
 - Business context report in docs/business-context/

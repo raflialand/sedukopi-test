@@ -2,7 +2,7 @@ import csv
 from collections import defaultdict, Counter
 import os
 
-DATASETS = r'D:\#MY DATA\AI & DATA\project-dummy\sedukopi-sales\datasets'
+DATASETS = r'D:\#MY DATA\AI & DATA\project-dummy\sedukopi-sales\data\01-raw'
 OUTPUT = r'D:\#MY DATA\AI & DATA\project-dummy\sedukopi-sales\docs\dashboard'
 
 def read_csv(filename):

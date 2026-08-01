@@ -1,0 +1,1801 @@
+customer_id,name,phone,email,city,province,member_tier,registration_date,status
+CUS00001,"Rani Manurung",,rani.manurung@outlook.com,Bandung,"Jawa Barat",Platinum,2024-05-11,active
+CUS00002,"Andi Santoso",0888-2751-3993,andi.santoso@outlook.com,Bandung,"Jawa Barat",Gold,2022-09-20,active
+CUS00003,"Lusi Ramadhan",0871-4436-7671,lusi.ramadhan@yahoo.com,Bandung,"Jawa Barat",Platinum,2023-06-16,inactive
+CUS00004,"Citra Arifin",,citra.arifin@email.com,Bandung,"Jawa Barat",Silver,2025-10-07,active
+CUS00005,"Rani Santoso",,rani.santoso@email.com,Bandung,"Jawa Barat",Silver,2021-11-24,active
+CUS00006,"Lusi Harahap",,,Bandung,"Jawa Barat",Regular,2019-12-24,active
+CUS00007,"Pandu Utami",0819-5090-3504,,Bandung,"Jawa Barat",Regular,2021-05-27,inactive
+CUS00008,"Tika Wulandari",0822-9615-8880,,Bandung,"Jawa Barat",Regular,2023-06-03,active
+CUS00009,"Adit Hidayat",0885-9282-7972,adit.hidayat@gmail.com,Bandung,"Jawa Barat",Regular,2024-03-15,active
+CUS00010,"Cahyo Permata",0857-4824-7313,,Bandung,"Jawa Barat",Gold,2022-12-14,active
+CUS00011,"Putri Fitriani",0863-8730-1226,putri.fitriani@email.com,Bandung,"Jawa Barat",Regular,2022-05-18,active
+CUS00012,"Alfi Novianti",0882-9688-5108,alfi.novianti@gmail.com,Bandung,"Jawa Barat",Gold,2022-01-11,active
+CUS00013,"Anggi Wibowo",,,Bandung,"Jawa Barat",Regular,2023-06-10,active
+CUS00014,"Gita Ramadhan",0851-2278-8701,,Bandung,"Jawa Barat",Regular,2023-02-07,active
+CUS00015,"Weni Napitupulu",0867-8688-6985,,Bandung,"Jawa Barat",Regular,2024-04-13,active
+CUS00016,"Anggi Basuki",,,Bandung,"Jawa Barat",Regular,2021-07-03,active
+CUS00017,"Diah Napitupulu",0813-4141-4423,diah.napitupulu@gmail.com,Bandung,"Jawa Barat",Regular,2022-01-26,active
+CUS00018,"Adi Anggraini",,adi.anggraini@gmail.com,Bandung,"Jawa Barat",Platinum,2024-01-24,active
+CUS00019,"Indah Handayani",,,Bandung,"Jawa Barat",Silver,2025-10-05,active
+CUS00020,"Nisa Irawan",0862-7369-5993,nisa.irawan@yahoo.com,Bandung,"Jawa Barat",Regular,2023-10-15,inactive
+CUS00021,"Firman Fitriani",,firman.fitriani@gmail.com,Bandung,"Jawa Barat",Regular,2024-03-19,active
+CUS00022,"Hendra Gunawan",0835-3280-5992,hendra.gunawan@outlook.com,Bandung,"Jawa Barat",Silver,2022-03-24,active
+CUS00023,"Faisal Setiawan",0882-1369-9687,faisal.setiawan@outlook.com,Bandung,"Jawa Barat",Platinum,2021-02-12,active
+CUS00024,"Alfi Maulana",0857-9558-4487,alfi.maulana@gmail.com,Bandung,"Jawa Barat",Regular,2025-03-03,active
+CUS00025,"Tari Rahmawati",0843-1014-3274,,Bandung,"Jawa Barat",Regular,2023-03-20,active
+CUS00026,"Laras Anggraini",0821-1955-2206,,Bandung,"Jawa Barat",Gold,2024-02-07,active
+CUS00027,"Tari Maulana",0864-8672-8317,,Bandung,"Jawa Barat",Regular,2023-01-23,active
+CUS00028,"Nina Siregar",0839-5530-3981,nina.siregar@outlook.com,Bandung,"Jawa Barat",Platinum,2024-11-24,active
+CUS00029,"Reza Lestari",0887-9336-2144,reza.lestari@yahoo.com,Bandung,"Jawa Barat",Silver,2021-04-11,inactive
+CUS00030,"Fitri Yulianti",0826-4039-9644,,Bandung,"Jawa Barat",Gold,2021-03-23,inactive
+CUS00031,"Tiara Siregar",0830-7763-1007,,Bandung,"Jawa Barat",Regular,2022-06-04,active
+CUS00032,"Prima Basuki",0853-1472-2709,,Bandung,"Jawa Barat",Regular,2019-07-18,active
+CUS00033,"Tiara Saputra",0890-1738-7081,tiara.saputra@gmail.com,Bandung,"Jawa Barat",Silver,2023-12-15,active
+CUS00034,"Evi Wulandari",0819-7123-1547,,Bandung,"Jawa Barat",Regular,2022-09-04,active
+CUS00035,"Bima Suryana",,bima.suryana@gmail.com,Bandung,"Jawa Barat",Silver,2021-08-26,active
+CUS00036,"Fitri Irawan",0857-9380-1723,fitri.irawan@outlook.com,Bandung,"Jawa Barat",Silver,2023-01-21,active
+CUS00037,"Rendra Rahmawati",,rendra.rahmawati@email.com,Bandung,"Jawa Barat",Platinum,2022-09-07,active
+CUS00038,"Kartika Wibowo",0840-3626-2827,kartika.wibowo@yahoo.com,Bandung,"Jawa Barat",Regular,2024-01-05,active
+CUS00039,"Nina Gunawan",0864-2161-6548,nina.gunawan@gmail.com,Bandung,"Jawa Barat",Regular,2021-05-17,active
+CUS00040,"Resty Saputra",0820-8116-9955,resty.saputra@email.com,Bandung,"Jawa Barat",Regular,2021-09-06,active
+CUS00041,"Rama Rahmawati",,rama.rahmawati@outlook.com,Bandung,"Jawa Barat",Regular,2024-12-10,active
+CUS00042,"Yoga Manurung",0874-8676-4034,,Bandung,"Jawa Barat",Silver,2021-12-02,active
+CUS00043,"Sinta Ramadhan",0826-2809-9652,sinta.ramadhan@yahoo.com,Bandung,"Jawa Barat",Regular,2019-10-06,active
+CUS00044,"Dian Kartika",0850-2266-3063,dian.kartika@gmail.com,Bandung,"Jawa Barat",Regular,2021-05-25,active
+CUS00045,"Agus Siregar",0880-5763-2685,agus.siregar@outlook.com,Bandung,"Jawa Barat",Gold,2023-01-27,active
+CUS00046,"Nina Situmorang",0893-6763-8801,nina.situmorang@gmail.com,Bandung,"Jawa Barat",Regular,2020-10-06,active
+CUS00047,"Rudi Manurung",,,Bandung,"Jawa Barat",Regular,2019-08-27,active
+CUS00048,"Sinta Kusuma",0823-7735-5550,sinta.kusuma@gmail.com,Bandung,"Jawa Barat",Regular,2023-02-28,active
+CUS00049,"Rama Wijaya",0893-5310-1438,rama.wijaya@outlook.com,Bandung,"Jawa Barat",Platinum,2021-10-17,active
+CUS00050,"Yogi Simanjuntak",0860-9964-8068,,Bandung,"Jawa Barat",Silver,2023-05-24,inactive
+CUS00051,"Arief Haryanto",0815-1277-9892,arief.haryanto@gmail.com,Bandung,"Jawa Barat",Regular,2025-02-26,active
+CUS00052,"Laras Kusuma",,,Bandung,"Jawa Barat",Platinum,2025-03-11,active
+CUS00053,"Wahyu Wibowo",0867-1782-4076,wahyu.wibowo@outlook.com,Bandung,"Jawa Barat",Silver,2021-03-09,active
+CUS00054,"Tegar Irawan",0838-8907-1041,tegar.irawan@yahoo.com,Bandung,"Jawa Barat",Regular,2021-08-20,active
+CUS00055,"Nadia Situmorang",0851-2650-8961,,Bandung,"Jawa Barat",Platinum,2024-01-21,inactive
+CUS00056,"Bima Anggraini",0828-4371-7457,,Bandung,"Jawa Barat",Regular,2022-05-09,active
+CUS00057,"Hafiz Wijaya",,,Bandung,"Jawa Barat",Silver,2024-10-06,active
+CUS00058,"Shelly Sihombing",,shelly.sihombing@outlook.com,Bandung,"Jawa Barat",Regular,2019-03-05,active
+CUS00059,"Adit Situmorang",0811-7863-8848,,Bandung,"Jawa Barat",Platinum,2021-11-05,active
+CUS00060,"Irfan Suryana",,,Bandung,"Jawa Barat",Regular,2023-01-20,active
+CUS00061,"Rendra Andriani",0836-3790-9025,rendra.andriani@email.com,Bandung,"Jawa Barat",Regular,2021-03-03,active
+CUS00062,"Fahmi Arifin",0881-8043-9762,,Bandung,"Jawa Barat",Regular,2023-02-27,active
+CUS00063,"Hendra Purnomo",0818-1817-6787,hendra.purnomo@outlook.com,Bandung,"Jawa Barat",Silver,2022-07-03,active
+CUS00064,"Hendra Mardiana",0867-1728-5642,hendra.mardiana@email.com,Bandung,"Jawa Barat",Silver,2025-04-21,active
+CUS00065,"Kartika Fitriani",0826-4388-4435,,Bandung,"Jawa Barat",Regular,2021-02-17,inactive
+CUS00066,"Wulan Fauzi",0814-3314-7298,,Bandung,"Jawa Barat",Regular,2022-07-01,active
+CUS00067,"Lina Prasetyo",,,Bandung,"Jawa Barat",Gold,2024-01-20,active
+CUS00068,"Fajar Gunawan",0872-1302-1036,fajar.gunawan@email.com,Bandung,"Jawa Barat",Silver,2024-03-16,active
+CUS00069,"Raka Wijaya",0879-6606-6706,,Bandung,"Jawa Barat",Silver,2022-03-18,active
+CUS00070,"Dian Nugroho",0869-8700-5038,dian.nugroho@gmail.com,Bandung,"Jawa Barat",Silver,2020-12-14,active
+CUS00071,"Oka Manurung",0883-1399-8289,,Bandung,"Jawa Barat",Gold,2023-02-13,active
+CUS00072,"Vina Marlina",0828-5777-4819,,Bandung,"Jawa Barat",Silver,2023-10-21,active
+CUS00073,"Wahyu Setiawan",0891-6369-8681,wahyu.setiawan@email.com,Bandung,"Jawa Barat",Regular,2024-02-04,active
+CUS00074,"Nisa Nasution",0818-5826-4739,nisa.nasution@email.com,Bandung,"Jawa Barat",Gold,2022-06-14,active
+CUS00075,"Tika Pratama",0873-1713-3930,tika.pratama@outlook.com,Bandung,"Jawa Barat",Silver,2024-04-09,active
+CUS00076,"Rani Herman",0816-4646-6627,rani.herman@email.com,Bandung,"Jawa Barat",Regular,2021-04-09,active
+CUS00077,"Citra Nasution",0821-4204-4803,,Bandung,"Jawa Barat",Platinum,2020-01-23,active
+CUS00078,"Wulan Sari",0854-3280-2145,wulan.sari@outlook.com,Bandung,"Jawa Barat",Regular,2024-01-25,active
+CUS00079,"Rani Arifin",0848-7780-1069,,Bandung,"Jawa Barat",Regular,2024-06-26,inactive
+CUS00080,"Andi Permata",0876-1075-6446,andi.permata@email.com,Bandung,"Jawa Barat",Silver,2024-01-06,active
+CUS00081,"Wulan Handayani",0829-1591-5355,,Bandung,"Jawa Barat",Regular,2021-06-09,active
+CUS00082,"Catur Sihombing",0868-1201-3938,catur.sihombing@outlook.com,Bandung,"Jawa Barat",Regular,2023-10-13,active
+CUS00083,"Lusi Wahyuni",,,Bandung,"Jawa Barat",Regular,2024-07-02,active
+CUS00084,"Nisa Gunawan",0816-1605-1098,nisa.gunawan@yahoo.com,Bandung,"Jawa Barat",Silver,2023-01-28,active
+CUS00085,"Gilang Basuki",,gilang.basuki@email.com,Bandung,"Jawa Barat",Silver,2019-08-23,active
+CUS00086,"Rama Andriani",0816-7756-9306,rama.andriani@email.com,Bandung,"Jawa Barat",Platinum,2020-11-06,active
+CUS00087,"Galih Hidayat",0819-6800-3112,galih.hidayat@email.com,Bandung,"Jawa Barat",Gold,2022-08-12,active
+CUS00088,"Rara Fitriani",0881-6807-9546,rara.fitriani@outlook.com,Bandung,"Jawa Barat",Silver,2022-11-09,active
+CUS00089,"Agus Saputra",0883-7762-8718,,Bandung,"Jawa Barat",Regular,2021-12-16,active
+CUS00090,"Cindy Kartika",0844-2194-5665,cindy.kartika@yahoo.com,Bandung,"Jawa Barat",Regular,2024-03-07,active
+CUS00091,"Cahyo Wahyuni",0823-7790-9444,cahyo.wahyuni@outlook.com,Bandung,"Jawa Barat",Silver,2022-11-16,active
+CUS00092,"Krisna Maulana",,,Bandung,"Jawa Barat",Regular,2021-03-09,active
+CUS00093,"Rizky Prasetyo",,,Bandung,"Jawa Barat",Silver,2021-08-15,active
+CUS00094,"Arif Purnomo",,arif.purnomo@gmail.com,Bandung,"Jawa Barat",Silver,2021-10-01,active
+CUS00095,"Dimas Manurung",0854-2509-8352,,Bandung,"Jawa Barat",Regular,2024-05-12,active
+CUS00096,"Diah Wulandari",0868-1192-3865,diah.wulandari@yahoo.com,Bandung,"Jawa Barat",Regular,2025-05-12,active
+CUS00097,"Intan Putri",0824-4339-3497,intan.putri@outlook.com,Bandung,"Jawa Barat",Regular,2023-07-16,active
+CUS00098,"Joko Yulianti",0873-2942-1857,,Bandung,"Jawa Barat",Gold,2024-03-15,inactive
+CUS00099,"Galih Simanjuntak",0840-2240-7955,galih.simanjuntak@yahoo.com,Bandung,"Jawa Barat",Silver,2024-12-05,active
+CUS00100,"Oka Napitupulu",0847-5601-7949,,Bandung,"Jawa Barat",Gold,2023-04-05,active
+CUS00101,"Rina Mardiana",,,Bandung,"Jawa Barat",Platinum,2023-01-18,active
+CUS00102,"Indah Wibowo",0857-8913-7581,indah.wibowo@gmail.com,Bandung,"Jawa Barat",Silver,2020-01-24,inactive
+CUS00103,"Arif Wahyuni",0823-4570-3350,,Bandung,"Jawa Barat",Regular,2025-01-16,active
+CUS00104,"Tari Arifin",0884-4447-2308,,Bandung,"Jawa Barat",Regular,2022-03-27,active
+CUS00105,"Salma Kusuma",0816-6684-9822,,Bandung,"Jawa Barat",Platinum,2023-02-05,active
+CUS00106,"Bella Putri",0818-3375-5742,bella.putri@email.com,Bandung,"Jawa Barat",Regular,2022-03-08,inactive
+CUS00107,"Yusuf Anggraini",0894-5456-2799,yusuf.anggraini@outlook.com,Bandung,"Jawa Barat",Gold,2024-11-01,active
+CUS00108,"Tari Saputra",0897-7165-7618,,Bandung,"Jawa Barat",Regular,2021-07-20,active
+CUS00109,"Bambang Handayani",0893-8549-4120,bambang.handayani@outlook.com,Bandung,"Jawa Barat",Regular,2025-08-27,active
+CUS00110,"Gilang Novianti",0825-4800-5488,,Bandung,"Jawa Barat",Regular,2022-08-16,active
+CUS00111,"Tika Hartono",0854-4908-8070,tika.hartono@gmail.com,Bandung,"Jawa Barat",Silver,2022-02-14,inactive
+CUS00112,"Weni Andriani",0832-4073-7566,weni.andriani@gmail.com,Bandung,"Jawa Barat",Silver,2023-02-06,inactive
+CUS00113,"Rina Panggabean",0837-3631-8175,,Bandung,"Jawa Barat",Silver,2021-11-24,active
+CUS00114,"Sinta Hartono",0815-1768-9345,sinta.hartono@email.com,Bandung,"Jawa Barat",Gold,2020-04-23,active
+CUS00115,"Fahmi Susanti",0848-4117-6174,,Bandung,"Jawa Barat",Regular,2023-03-23,active
+CUS00116,"Edo Handayani",,,Bandung,"Jawa Barat",Regular,2023-02-03,active
+CUS00117,"Dian Napitupulu",0866-9758-2324,,Bandung,"Jawa Barat",Regular,2019-08-01,active
+CUS00118,"Fahmi Wijaya",0834-6893-2251,fahmi.wijaya@email.com,Bandung,"Jawa Barat",Gold,2021-08-21,inactive
+CUS00119,"Citra Handayani",,citra.handayani@gmail.com,Bandung,"Jawa Barat",Gold,2022-06-06,inactive
+CUS00120,"Catur Manurung",0831-3020-3854,catur.manurung@email.com,Bandung,"Jawa Barat",Regular,2025-12-06,active
+CUS00121,"Fahmi Novianti",0887-7224-9375,,Bandung,"Jawa Barat",Regular,2022-01-06,active
+CUS00122,"Laras Saputra",,laras.saputra@outlook.com,Bandung,"Jawa Barat",Regular,2022-03-22,active
+CUS00123,"Prima Manurung",0876-7322-9339,prima.manurung@yahoo.com,Bandung,"Jawa Barat",Silver,2023-04-05,active
+CUS00124,"Mira Fauzi",,mira.fauzi@outlook.com,Bandung,"Jawa Barat",Regular,2021-04-16,active
+CUS00125,"Yusuf Basuki",0866-8802-8124,,Bandung,"Jawa Barat",Gold,2023-09-22,active
+CUS00126,"Cahyo Andriani",0877-6479-3386,cahyo.andriani@email.com,Bandung,"Jawa Barat",Silver,2024-01-11,active
+CUS00127,"Wahyu Wahyuni",0861-7086-6493,,Bandung,"Jawa Barat",Regular,2021-08-21,inactive
+CUS00128,"Citra Marlina",0857-1361-5243,,Bandung,"Jawa Barat",Platinum,2022-06-12,active
+CUS00129,"Mega Simanjuntak",0831-4501-6255,mega.simanjuntak@yahoo.com,Bandung,"Jawa Barat",Regular,2022-09-02,active
+CUS00130,"Dimas Hartono",0875-2199-8891,dimas.hartono@gmail.com,Bandung,"Jawa Barat",Regular,2025-10-17,active
+CUS00131,"Anggi Kusuma",0811-2523-6781,anggi.kusuma@gmail.com,Bandung,"Jawa Barat",Platinum,2025-01-08,active
+CUS00132,"Pinky Sari",0883-1002-3684,pinky.sari@email.com,Bandung,"Jawa Barat",Regular,2021-07-21,inactive
+CUS00133,"Rio Utami",0866-1080-8134,,Bandung,"Jawa Barat",Regular,2022-07-12,active
+CUS00134,"Hendra Ramadhan",0878-1875-6589,,Bandung,"Jawa Barat",Regular,2021-02-22,active
+CUS00135,"Galih Novianti",0857-7016-6744,,Bandung,"Jawa Barat",Silver,2023-09-10,active
+CUS00136,"Rian Basuki",0893-8004-3660,,Bandung,"Jawa Barat",Silver,2022-03-13,active
+CUS00137,"Shelly Kusuma",0842-4911-2900,,Bandung,"Jawa Barat",Silver,2023-08-24,active
+CUS00138,"Tiara Anggraini",0866-9056-4752,tiara.anggraini@gmail.com,Bandung,"Jawa Barat",Regular,2020-03-13,active
+CUS00139,"Bambang Purnomo",0889-5410-1693,bambang.purnomo@outlook.com,Bandung,"Jawa Barat",Gold,2025-10-14,active
+CUS00140,"Citra Simanjuntak",0811-2028-5446,citra.simanjuntak@gmail.com,Bandung,"Jawa Barat",Silver,2024-10-01,active
+CUS00141,"Kiki Wijaya",0825-1053-4683,,Bandung,"Jawa Barat",Regular,2023-02-21,inactive
+CUS00142,"Nina Suryana",0847-1595-9524,,Bandung,"Jawa Barat",Gold,2022-08-03,inactive
+CUS00143,"Reza Pratama",0845-1642-7141,reza.pratama@gmail.com,Bandung,"Jawa Barat",Platinum,2024-01-24,active
+CUS00144,"Kiki Handayani",0814-9151-4301,,Bandung,"Jawa Barat",Regular,2023-03-22,inactive
+CUS00145,"Arif Gunawan",0849-5546-1930,arif.gunawan@gmail.com,Bandung,"Jawa Barat",Silver,2019-04-13,active
+CUS00146,"Intan Susilo",0838-4472-3185,,Bandung,"Jawa Barat",Regular,2024-07-20,active
+CUS00147,"Irfan Handayani",0858-2896-3851,,Bandung,"Jawa Barat",Platinum,2023-06-09,inactive
+CUS00148,"Kiki Pratama",0818-2932-7595,kiki.pratama@outlook.com,Bandung,"Jawa Barat",Regular,2020-02-23,active
+CUS00149,"Fahmi Nasution",,,Bandung,"Jawa Barat",Platinum,2023-10-24,active
+CUS00150,"Cahyo Situmorang",,,Bandung,"Jawa Barat",Silver,2024-04-01,active
+CUS00151,"Rio Dalimunthe",0853-7004-8140,rio.dalimunthe@gmail.com,Bandung,"Jawa Barat",Regular,2022-05-12,active
+CUS00152,"Weni Setiawan",0885-5663-5373,weni.setiawan@email.com,Bandung,"Jawa Barat",Regular,2025-04-21,inactive
+CUS00153,"Edo Maulana",0857-2321-4112,edo.maulana@gmail.com,Bandung,"Jawa Barat",Silver,2022-02-18,active
+CUS00154,"Rian Basuki",0825-5762-2721,,Bandung,"Jawa Barat",Silver,2024-10-15,inactive
+CUS00155,"Fitri Novianti",0894-4525-1513,fitri.novianti@gmail.com,Bandung,"Jawa Barat",Regular,2023-03-02,active
+CUS00156,"Rama Wulandari",0889-4554-8804,rama.wulandari@outlook.com,Bandung,"Jawa Barat",Silver,2021-09-16,active
+CUS00157,"Citra Astuti",0878-6611-4817,citra.astuti@outlook.com,Bandung,"Jawa Barat",Regular,2022-01-08,active
+CUS00158,"Bella Sihombing",0892-5184-4661,bella.sihombing@yahoo.com,Bandung,"Jawa Barat",Regular,2025-08-21,inactive
+CUS00159,"Doni Mardiana",0867-5605-3047,,Bandung,"Jawa Barat",Silver,2021-08-18,active
+CUS00160,"Eko Sihombing",0839-3959-6265,,Bandung,"Jawa Barat",Regular,2023-06-08,active
+CUS00161,"Agus Pratama",0852-4666-9706,,Bandung,"Jawa Barat",Silver,2022-10-26,active
+CUS00162,"Agus Gunawan",0857-9182-3870,,Bandung,"Jawa Barat",Regular,2023-10-19,active
+CUS00163,"Putri Mardiana",,putri.mardiana@outlook.com,Bandung,"Jawa Barat",Regular,2021-03-22,active
+CUS00164,"Bima Napitupulu",0895-7605-7749,bima.napitupulu@outlook.com,Bandung,"Jawa Barat",Regular,2024-07-12,active
+CUS00165,"Maya Saputra",0898-2668-7102,,Bandung,"Jawa Barat",Gold,2022-11-20,inactive
+CUS00166,"Bayu Herman",0826-8957-6669,bayu.herman@outlook.com,Bandung,"Jawa Barat",Platinum,2024-05-04,active
+CUS00167,"Maya Nugroho",0858-3422-4703,maya.nugroho@yahoo.com,Bandung,"Jawa Barat",Regular,2025-12-03,active
+CUS00168,"Agus Novianti",0816-1288-8140,agus.novianti@email.com,Bandung,"Jawa Barat",Gold,2024-11-28,active
+CUS00169,"Irfan Astuti",0862-1573-5565,irfan.astuti@outlook.com,Bandung,"Jawa Barat",Regular,2022-04-17,active
+CUS00170,"Lusi Utami",,,Bandung,"Jawa Barat",Silver,2024-04-26,active
+CUS00171,"Bella Hidayat",0844-4409-7017,,Bandung,"Jawa Barat",Regular,2022-02-16,active
+CUS00172,"Oka Simanjuntak",0834-5128-5554,oka.simanjuntak@yahoo.com,Bandung,"Jawa Barat",Silver,2022-03-06,active
+CUS00173,"Kiki Prasetyo",0884-9933-5735,,Bandung,"Jawa Barat",Regular,2023-12-07,active
+CUS00174,"Rian Nugroho",,,Bandung,"Jawa Barat",Regular,2021-01-28,inactive
+CUS00175,"Andi Lestari",,andi.lestari@yahoo.com,Bandung,"Jawa Barat",Silver,2021-03-05,inactive
+CUS00176,"Indah Napitupulu",0819-2237-1274,indah.napitupulu@outlook.com,Bandung,"Jawa Barat",Regular,2021-03-02,inactive
+CUS00177,"Yusuf Sihombing",0817-1714-8932,,Bandung,"Jawa Barat",Gold,2022-09-06,inactive
+CUS00178,"Siti Suryana",0812-8174-1414,siti.suryana@yahoo.com,Bandung,"Jawa Barat",Regular,2024-05-03,active
+CUS00179,"Siti Mardiana",,siti.mardiana@email.com,Bandung,"Jawa Barat",Silver,2023-09-15,active
+CUS00180,"Rudi Sari",0843-5932-6384,rudi.sari@email.com,Bandung,"Jawa Barat",Regular,2020-07-02,active
+CUS00181,"Hendra Kartika",0896-3787-1711,,Bandung,"Jawa Barat",Regular,2019-12-18,active
+CUS00182,"Tari Astuti",0842-8698-2050,,Bandung,"Jawa Barat",Silver,2023-12-20,inactive
+CUS00183,"Tika Wulandari",0877-5597-3115,,Bandung,"Jawa Barat",Silver,2023-12-04,active
+CUS00184,"Joko Purnomo",0829-8565-4617,,Bandung,"Jawa Barat",Regular,2023-08-20,active
+CUS00185,"Ayu Marlina",,ayu.marlina@gmail.com,Bandung,"Jawa Barat",Silver,2021-12-11,inactive
+CUS00186,"Irfan Pertiwi",0886-7211-1917,irfan.pertiwi@yahoo.com,Bandung,"Jawa Barat",Regular,2022-01-16,active
+CUS00187,"Prima Haryanto",0883-5458-9006,prima.haryanto@gmail.com,Bandung,"Jawa Barat",Regular,2023-12-08,active
+CUS00188,"Irfan Harahap",0850-3468-2380,,Bandung,"Jawa Barat",Regular,2023-06-15,active
+CUS00189,"Maya Astuti",0877-4548-3217,,Bandung,"Jawa Barat",Regular,2021-07-14,active
+CUS00190,"Winda Maulana",0894-5714-7770,,Bandung,"Jawa Barat",Regular,2021-04-07,active
+CUS00191,"Reza Purnomo",0887-7389-4152,,Bandung,"Jawa Barat",Silver,2022-09-02,inactive
+CUS00192,"Dian Prasetyo",0824-4384-6413,,Bandung,"Jawa Barat",Gold,2024-09-20,active
+CUS00193,"Via Herman",0820-1836-4185,via.herman@outlook.com,Bandung,"Jawa Barat",Gold,2022-04-22,active
+CUS00194,"Rio Nasution",0862-6803-9183,rio.nasution@gmail.com,Bandung,"Jawa Barat",Regular,2022-12-21,active
+CUS00195,"Yogi Siregar",,,Bandung,"Jawa Barat",Regular,2022-04-12,active
+CUS00196,"Laras Prasetyo",0836-8673-1927,,Bandung,"Jawa Barat",Gold,2023-06-27,active
+CUS00197,"Mega Pratama",,,Bandung,"Jawa Barat",Silver,2022-03-04,active
+CUS00198,"Aldo Basuki",0837-2207-1996,,Bandung,"Jawa Barat",Silver,2021-05-02,active
+CUS00199,"Reza Permata",0843-7260-1535,reza.permata@yahoo.com,Bandung,"Jawa Barat",Gold,2025-11-22,active
+CUS00200,"Lina Manurung",0864-8841-4851,,Bandung,"Jawa Barat",Regular,2024-10-17,active
+CUS00201,"Fahmi Situmorang",0855-8661-1288,,Bandung,"Jawa Barat",Regular,2023-10-03,active
+CUS00202,"Via Santoso",0873-4610-4970,via.santoso@email.com,Bandung,"Jawa Barat",Regular,2023-10-14,active
+CUS00203,"Nando Handayani",0843-6212-2098,nando.handayani@yahoo.com,Bandung,"Jawa Barat",Regular,2021-10-24,inactive
+CUS00204,"Cindy Susanti",0838-5606-7796,,Bandung,"Jawa Barat",Regular,2024-06-10,active
+CUS00205,"Dewi Rahmawati",0835-7195-4391,dewi.rahmawati@gmail.com,Bandung,"Jawa Barat",Regular,2025-03-28,inactive
+CUS00206,"Irfan Wijaya",0831-6690-6465,irfan.wijaya@email.com,Bandung,"Jawa Barat",Gold,2020-04-21,inactive
+CUS00207,"Indah Kartika",,,Bandung,"Jawa Barat",Regular,2025-11-28,active
+CUS00208,"Pandu Wulandari",0876-7649-5755,pandu.wulandari@gmail.com,Bandung,"Jawa Barat",Silver,2025-05-17,active
+CUS00209,"Tari Arifin",,tari.arifin@outlook.com,Bandung,"Jawa Barat",Regular,2023-08-14,active
+CUS00210,"Via Handayani",0810-1636-6169,via.handayani@gmail.com,Bandung,"Jawa Barat",Platinum,2023-03-18,active
+CUS00211,"Rara Suryana",0879-8180-5680,,Bandung,"Jawa Barat",Platinum,2021-06-02,active
+CUS00212,"Indah Novianti",0846-7608-9503,,Bandung,"Jawa Barat",Regular,2021-01-13,active
+CUS00213,"Pinky Hidayat",0826-6015-6125,pinky.hidayat@gmail.com,Bandung,"Jawa Barat",Regular,2024-08-25,inactive
+CUS00214,"Vina Mardiana",0897-5787-1033,vina.mardiana@yahoo.com,Bandung,"Jawa Barat",Regular,2021-07-07,inactive
+CUS00215,"Bayu Wijaya",0858-3892-5059,bayu.wijaya@yahoo.com,Bandung,"Jawa Barat",Regular,2025-11-24,inactive
+CUS00216,"Dina Nasution",0882-8870-9822,dina.nasution@gmail.com,Bandung,"Jawa Barat",Regular,2022-06-23,active
+CUS00217,"Tiara Fauzi",0814-4029-3321,tiara.fauzi@yahoo.com,Bandung,"Jawa Barat",Regular,2021-05-11,inactive
+CUS00218,"Salma Kusuma",0865-2437-7000,salma.kusuma@outlook.com,Bandung,"Jawa Barat",Silver,2022-04-18,active
+CUS00219,"Aji Situmorang",0886-6786-9888,aji.situmorang@gmail.com,Bandung,"Jawa Barat",Gold,2024-08-21,active
+CUS00220,"Rara Nugroho",0851-6463-5408,,Bandung,"Jawa Barat",Regular,2025-04-04,active
+CUS00221,"Irfan Susanti",,irfan.susanti@gmail.com,Bandung,"Jawa Barat",Silver,2022-07-12,active
+CUS00222,"Firman Wulandari",0854-2784-8623,firman.wulandari@outlook.com,Bandung,"Jawa Barat",Platinum,2019-07-19,active
+CUS00223,"Nisa Lestari",0844-9793-1711,nisa.lestari@outlook.com,Bandung,"Jawa Barat",Platinum,2022-11-04,active
+CUS00224,"Cindy Astuti",,,Bandung,"Jawa Barat",Gold,2022-03-06,active
+CUS00225,"Doni Setiawan",,,Bandung,"Jawa Barat",Regular,2019-01-08,active
+CUS00226,"Ayu Kartika",0832-6315-3834,,Bandung,"Jawa Barat",Regular,2023-12-09,active
+CUS00227,"Hafiz Purnomo",0829-4933-6909,hafiz.purnomo@yahoo.com,Bandung,"Jawa Barat",Regular,2025-04-25,active
+CUS00228,"Weni Permata",,weni.permata@yahoo.com,Bandung,"Jawa Barat",Silver,2023-06-08,active
+CUS00229,"Hendra Haryanto",0848-7673-2717,hendra.haryanto@email.com,Bandung,"Jawa Barat",Regular,2021-09-23,active
+CUS00230,"Rara Basuki",0811-6204-3210,,Bandung,"Jawa Barat",Silver,2022-12-18,inactive
+CUS00231,"Andi Utami",,andi.utami@gmail.com,Bandung,"Jawa Barat",Regular,2023-02-07,active
+CUS00232,"Aji Wahyuni",0854-5458-9192,,Bandung,"Jawa Barat",Silver,2020-02-27,active
+CUS00233,"Bayu Harahap",0865-5315-4830,bayu.harahap@yahoo.com,Bandung,"Jawa Barat",Regular,2022-02-15,active
+CUS00234,"Edo Haryanto",0846-3096-5278,,Bandung,"Jawa Barat",Regular,2024-06-07,active
+CUS00235,"Sinta Astuti",0836-4424-7431,,Bandung,"Jawa Barat",Regular,2021-01-22,active
+CUS00236,"Yogi Rahmawati",0843-1396-4079,,Bandung,"Jawa Barat",Regular,2024-11-04,inactive
+CUS00237,"Rian Andriani",0812-5576-2447,rian.andriani@gmail.com,Bandung,"Jawa Barat",Regular,2020-01-09,active
+CUS00238,"Catur Sari",0840-2388-6808,catur.sari@outlook.com,Bandung,"Jawa Barat",Regular,2023-06-04,active
+CUS00239,"Putri Marlina",0870-2556-5369,putri.marlina@yahoo.com,Bandung,"Jawa Barat",Gold,2022-11-15,active
+CUS00240,"Bima Rahmawati",,bima.rahmawati@outlook.com,Bandung,"Jawa Barat",Platinum,2022-03-19,active
+CUS00241,"Anggi Prasetyo",,anggi.prasetyo@email.com,Bandung,"Jawa Barat",Silver,2019-01-05,active
+CUS00242,"Cahyo Sihombing",,,Bandung,"Jawa Barat",Regular,2022-05-19,active
+CUS00243,"Fajar Hartono",0864-8284-2235,,Bandung,"Jawa Barat",Regular,2025-03-23,inactive
+CUS00244,"Aji Saputra",0839-8822-7484,,Bandung,"Jawa Barat",Gold,2023-04-01,active
+CUS00245,"Wahyu Simanjuntak",0897-3963-8741,,Bandung,"Jawa Barat",Regular,2021-04-15,active
+CUS00246,"Yuni Andriani",,yuni.andriani@email.com,Bandung,"Jawa Barat",Regular,2024-03-20,inactive
+CUS00247,"Pinky Purnomo",0812-5295-6875,,Bandung,"Jawa Barat",Regular,2024-09-24,active
+CUS00248,"Adi Sihombing",0882-5701-4128,,Bandung,"Jawa Barat",Regular,2024-04-10,inactive
+CUS00249,"Siti Prasetyo",,siti.prasetyo@gmail.com,Bandung,"Jawa Barat",Regular,2022-01-20,active
+CUS00250,"Dani Panggabean",0858-8873-9345,dani.panggabean@outlook.com,Bandung,"Jawa Barat",Regular,2022-01-01,inactive
+CUS00251,"Joko Dalimunthe",,,Bandung,"Jawa Barat",Regular,2023-09-14,active
+CUS00252,"Nadia Haryanto",0864-4849-6503,,Bandung,"Jawa Barat",Platinum,2021-11-16,active
+CUS00253,"Aldo Susilo",,aldo.susilo@outlook.com,Bandung,"Jawa Barat",Gold,2023-04-24,active
+CUS00254,"Rama Marlina",0819-9444-8339,,Bandung,"Jawa Barat",Regular,2024-02-10,active
+CUS00255,"Mira Andriani",,,Bandung,"Jawa Barat",Regular,2024-02-24,active
+CUS00256,"Yoga Rahmawati",0853-7810-8630,,Bandung,"Jawa Barat",Silver,2020-12-26,active
+CUS00257,"Aldo Kartika",0844-2861-6234,aldo.kartika@gmail.com,Bandung,"Jawa Barat",Regular,2023-08-08,inactive
+CUS00258,"Pinky Astuti",0892-3110-8613,pinky.astuti@outlook.com,Bandung,"Jawa Barat",Silver,2023-02-12,active
+CUS00259,"Tari Hartono",0863-8673-3673,tari.hartono@gmail.com,Bandung,"Jawa Barat",Regular,2022-07-21,active
+CUS00260,"Rian Wahyuni",,,Bandung,"Jawa Barat",Regular,2024-04-17,active
+CUS00261,"Firman Hartono",0858-9746-3812,firman.hartono@gmail.com,Bandung,"Jawa Barat",Regular,2023-01-06,active
+CUS00262,"Oka Panggabean",0873-4920-1392,oka.panggabean@outlook.com,Bandung,"Jawa Barat",Regular,2021-10-22,active
+CUS00263,"Lusi Haryanto",0858-5219-8788,,Bandung,"Jawa Barat",Gold,2023-03-20,active
+CUS00264,"Arief Santoso",0871-4395-5587,arief.santoso@gmail.com,Bandung,"Jawa Barat",Silver,2023-10-16,active
+CUS00265,"Bayu Manurung",0834-2445-5805,bayu.manurung@yahoo.com,Bandung,"Jawa Barat",Silver,2024-08-10,inactive
+CUS00266,"Resty Astuti",0851-7683-6972,resty.astuti@yahoo.com,Bandung,"Jawa Barat",Gold,2024-04-15,active
+CUS00267,"Wulan Pratama",0873-9278-3870,,Bandung,"Jawa Barat",Gold,2025-02-05,active
+CUS00268,"Rani Wahyuni",0888-7897-2467,rani.wahyuni@gmail.com,Bandung,"Jawa Barat",Regular,2022-02-25,inactive
+CUS00269,"Lusi Lestari",0843-8730-1075,lusi.lestari@yahoo.com,Bandung,"Jawa Barat",Silver,2021-09-01,active
+CUS00270,"Bambang Anggraini",0843-6252-8900,bambang.anggraini@outlook.com,Bandung,"Jawa Barat",Regular,2023-02-04,active
+CUS00271,"Dewi Harahap",0865-1312-4133,dewi.harahap@outlook.com,Bandung,"Jawa Barat",Gold,2021-02-17,active
+CUS00272,"Indah Fauzi",0816-2219-4246,,Bandung,"Jawa Barat",Silver,2023-07-01,active
+CUS00273,"Adi Siregar",0831-7484-9010,,Bandung,"Jawa Barat",Regular,2023-06-19,active
+CUS00274,"Shelly Anggraini",0825-2400-4896,shelly.anggraini@yahoo.com,Bandung,"Jawa Barat",Regular,2020-01-01,active
+CUS00275,"Adit Gunawan",0849-2107-1246,,Bandung,"Jawa Barat",Regular,2023-02-15,active
+CUS00276,"Nisa Irawan",0881-3801-4773,nisa.irawan@yahoo.com,Bandung,"Jawa Barat",Regular,2019-03-02,active
+CUS00277,"Tegar Susanti",0859-2722-7457,tegar.susanti@outlook.com,Bandung,"Jawa Barat",Gold,2021-05-18,inactive
+CUS00278,"Pandu Novianti",0812-6852-2552,,Bandung,"Jawa Barat",Regular,2019-07-18,active
+CUS00279,"Irfan Harahap",0884-3211-1485,irfan.harahap@yahoo.com,Bandung,"Jawa Barat",Silver,2022-12-23,active
+CUS00280,"Putri Panggabean",0880-9669-8114,putri.panggabean@outlook.com,Bandung,"Jawa Barat",Gold,2025-07-26,active
+CUS00281,"Bima Anggraini",0811-5998-2536,,Bandung,"Jawa Barat",Silver,2022-10-09,active
+CUS00282,"Rama Susilo",0826-1668-8764,rama.susilo@outlook.com,Bandung,"Jawa Barat",Silver,2019-07-24,active
+CUS00283,"Nisa Kusuma",0848-7319-2415,nisa.kusuma@yahoo.com,Bandung,"Jawa Barat",Regular,2024-05-18,active
+CUS00284,"Bella Susanti",0812-7022-5358,,Bandung,"Jawa Barat",Regular,2022-04-20,inactive
+CUS00285,"Siti Santoso",0813-4909-7389,siti.santoso@gmail.com,Bandung,"Jawa Barat",Silver,2025-01-04,active
+CUS00286,"Citra Wibowo",,citra.wibowo@outlook.com,Bandung,"Jawa Barat",Regular,2023-01-17,active
+CUS00287,"Shelly Prasetyo",0826-6916-7404,shelly.prasetyo@gmail.com,Bandung,"Jawa Barat",Regular,2023-08-17,active
+CUS00288,"Aji Haryanto",0872-5645-3324,,Bandung,"Jawa Barat",Silver,2021-05-15,active
+CUS00289,"Arief Astuti",0832-3856-8755,arief.astuti@outlook.com,Bandung,"Jawa Barat",Regular,2024-01-08,active
+CUS00290,"Sari Dalimunthe",0829-4898-3557,,Bandung,"Jawa Barat",Platinum,2024-07-15,active
+CUS00291,"Rio Wulandari",,,Bandung,"Jawa Barat",Gold,2021-06-17,active
+CUS00292,"Laras Arifin",0898-9544-4049,,Bandung,"Jawa Barat",Regular,2023-03-26,active
+CUS00293,"Lina Nugroho",,lina.nugroho@outlook.com,Bandung,"Jawa Barat",Silver,2023-09-23,active
+CUS00294,"Tika Lestari",0887-2610-8700,tika.lestari@outlook.com,Bandung,"Jawa Barat",Regular,2024-06-19,active
+CUS00295,"Weni Utami",,weni.utami@email.com,Bandung,"Jawa Barat",Regular,2022-09-20,active
+CUS00296,"Alfi Situmorang",0879-8752-7322,,Bandung,"Jawa Barat",Platinum,2022-10-26,inactive
+CUS00297,"Dani Dalimunthe",0861-5056-1595,dani.dalimunthe@email.com,Bandung,"Jawa Barat",Regular,2025-01-23,active
+CUS00298,"Pinky Susanti",0857-5187-7658,pinky.susanti@yahoo.com,Bandung,"Jawa Barat",Platinum,2024-08-27,inactive
+CUS00299,"Nando Prasetyo",0814-7724-9962,nando.prasetyo@email.com,Bandung,"Jawa Barat",Regular,2023-08-05,inactive
+CUS00300,"Winda Wijaya",0878-1484-7180,,Bandung,"Jawa Barat",Regular,2023-05-05,active
+CUS00301,"Nisa Simanjuntak",0876-8679-2201,,Bandung,"Jawa Barat",Regular,2025-10-08,active
+CUS00302,"Fitri Panggabean",0882-4682-8680,fitri.panggabean@yahoo.com,Bandung,"Jawa Barat",Gold,2024-01-16,active
+CUS00303,"Dewi Saputra",0816-7370-6264,dewi.saputra@email.com,Bandung,"Jawa Barat",Regular,2022-04-14,active
+CUS00304,"Gilang Purnomo",0812-5466-3178,gilang.purnomo@email.com,Bandung,"Jawa Barat",Platinum,2020-06-17,active
+CUS00305,"Tiara Kusuma",0870-3788-8988,,Bandung,"Jawa Barat",Regular,2021-01-20,active
+CUS00306,"Intan Harahap",0898-2241-4375,intan.harahap@outlook.com,Bandung,"Jawa Barat",Regular,2022-07-09,active
+CUS00307,"Tika Lestari",0821-2984-9940,,Depok,"Jawa Barat",Platinum,2019-02-27,active
+CUS00308,"Edo Susanti",0816-9776-8310,,Depok,"Jawa Barat",Silver,2020-02-23,active
+CUS00309,"Cahyo Suryana",0866-4880-1966,cahyo.suryana@email.com,Depok,"Jawa Barat",Regular,2025-04-24,active
+CUS00310,"Andi Utami",,,Depok,"Jawa Barat",Gold,2022-02-07,inactive
+CUS00311,"Vina Herman",0859-5409-1720,vina.herman@yahoo.com,Depok,"Jawa Barat",Regular,2021-05-06,active
+CUS00312,"Kartika Kusuma",,,Depok,"Jawa Barat",Regular,2023-10-05,active
+CUS00313,"Maya Simanjuntak",0811-3121-6604,maya.simanjuntak@yahoo.com,Depok,"Jawa Barat",Regular,2023-10-10,active
+CUS00314,"Adit Marlina",0875-9802-7481,adit.marlina@gmail.com,Depok,"Jawa Barat",Regular,2021-10-07,active
+CUS00315,"Aji Herman",0859-5706-6736,aji.herman@outlook.com,Depok,"Jawa Barat",Gold,2021-09-22,inactive
+CUS00316,"Bayu Hidayat",0816-7145-5543,bayu.hidayat@gmail.com,Depok,"Jawa Barat",Gold,2022-06-25,active
+CUS00317,"Siti Pertiwi",0846-4592-3723,,Depok,"Jawa Barat",Silver,2022-03-20,active
+CUS00318,"Oka Susanti",0868-3427-9458,oka.susanti@gmail.com,Depok,"Jawa Barat",Regular,2022-02-21,active
+CUS00319,"Evi Dalimunthe",0878-1867-7898,evi.dalimunthe@gmail.com,Depok,"Jawa Barat",Regular,2022-04-14,active
+CUS00320,"Diah Maulana",0883-9749-4465,,Depok,"Jawa Barat",Regular,2022-07-14,active
+CUS00321,"Agus Santoso",0814-3449-7123,,Depok,"Jawa Barat",Regular,2024-12-04,inactive
+CUS00322,"Edo Herman",0827-9962-9643,edo.herman@gmail.com,Depok,"Jawa Barat",Silver,2025-02-05,active
+CUS00323,"Dani Susilo",0860-3359-6486,dani.susilo@gmail.com,Depok,"Jawa Barat",Silver,2023-05-18,active
+CUS00324,"Bambang Anggraini",0841-7191-1254,bambang.anggraini@email.com,Depok,"Jawa Barat",Regular,2022-07-01,active
+CUS00325,"Bagas Marlina",0893-1937-4120,,Depok,"Jawa Barat",Gold,2021-09-15,active
+CUS00326,"Oka Situmorang",0898-6458-3984,,Depok,"Jawa Barat",Gold,2021-08-13,active
+CUS00327,"Yesi Napitupulu",0832-8159-7388,yesi.napitupulu@outlook.com,Depok,"Jawa Barat",Gold,2021-04-08,active
+CUS00328,"Sari Permata",0828-6716-2401,sari.permata@outlook.com,Depok,"Jawa Barat",Regular,2021-02-07,active
+CUS00329,"Mira Hartono",,,Depok,"Jawa Barat",Silver,2025-09-22,active
+CUS00330,"Yuni Wijaya",,yuni.wijaya@email.com,Depok,"Jawa Barat",Silver,2022-04-02,active
+CUS00331,"Hafiz Ramadhan",0810-3469-9159,hafiz.ramadhan@email.com,Depok,"Jawa Barat",Silver,2020-06-07,active
+CUS00332,"Mira Prasetyo",0877-3885-8225,mira.prasetyo@yahoo.com,Depok,"Jawa Barat",Platinum,2024-03-28,active
+CUS00333,"Yuni Kusuma",0885-2538-7439,yuni.kusuma@email.com,Depok,"Jawa Barat",Silver,2023-01-09,active
+CUS00334,"Mega Setiawan",0856-7359-5252,mega.setiawan@gmail.com,Depok,"Jawa Barat",Gold,2025-03-09,active
+CUS00335,"Maya Anggraini",0815-9347-4867,maya.anggraini@outlook.com,Depok,"Jawa Barat",Silver,2023-07-17,inactive
+CUS00336,"Dian Arifin",0833-5486-5888,dian.arifin@email.com,Depok,"Jawa Barat",Regular,2022-07-16,active
+CUS00337,"Bambang Kartika",,,Depok,"Jawa Barat",Regular,2022-03-11,active
+CUS00338,"Wulan Harahap",0847-5726-9995,wulan.harahap@gmail.com,Depok,"Jawa Barat",Gold,2022-02-13,active
+CUS00339,"Kiki Pertiwi",0845-5287-3512,kiki.pertiwi@yahoo.com,Depok,"Jawa Barat",Gold,2022-01-27,active
+CUS00340,"Rudi Putri",0854-4233-4202,rudi.putri@outlook.com,Depok,"Jawa Barat",Regular,2025-01-26,active
+CUS00341,"Intan Maulana",0813-1361-1939,intan.maulana@outlook.com,Depok,"Jawa Barat",Regular,2022-02-17,active
+CUS00342,"Krisna Dalimunthe",,krisna.dalimunthe@gmail.com,Depok,"Jawa Barat",Gold,2019-02-02,active
+CUS00343,"Doni Novianti",0850-7183-1769,doni.novianti@yahoo.com,"Jakarta Pusat","DKI Jakarta",Regular,2024-10-14,active
+CUS00344,"Rendra Maulana",0811-9112-8118,rendra.maulana@email.com,"Jakarta Pusat","DKI Jakarta",Regular,2023-01-25,inactive
+CUS00345,"Doni Fauzi",0814-6105-3426,,"Jakarta Pusat","DKI Jakarta",Regular,2019-10-06,active
+CUS00346,"Gita Santoso",,gita.santoso@gmail.com,"Jakarta Pusat","DKI Jakarta",Regular,2021-08-16,active
+CUS00347,"Dimas Fauzi",0840-2635-5479,,"Jakarta Pusat","DKI Jakarta",Silver,2022-04-28,active
+CUS00348,"Novi Susilo",0818-4084-2493,novi.susilo@yahoo.com,"Jakarta Pusat","DKI Jakarta",Silver,2024-05-15,active
+CUS00349,"Tegar Novianti",0875-5525-7245,,"Jakarta Pusat","DKI Jakarta",Gold,2022-08-09,active
+CUS00350,"Ratna Lestari",,,"Jakarta Pusat","DKI Jakarta",Regular,2021-09-25,active
+CUS00351,"Irfan Harahap",0832-2263-5950,,"Jakarta Pusat","DKI Jakarta",Platinum,2025-03-17,active
+CUS00352,"Mira Irawan",0835-7877-8383,,"Jakarta Pusat","DKI Jakarta",Regular,2023-08-04,active
+CUS00353,"Catur Siregar",0811-2640-6138,catur.siregar@yahoo.com,"Jakarta Pusat","DKI Jakarta",Regular,2023-06-20,active
+CUS00354,"Yoga Pertiwi",0867-4139-6270,yoga.pertiwi@gmail.com,"Jakarta Pusat","DKI Jakarta",Platinum,2023-07-26,active
+CUS00355,"Tari Mardiana",,,"Jakarta Pusat","DKI Jakarta",Regular,2020-11-26,inactive
+CUS00356,"Rio Purnomo",0868-6507-9147,,"Jakarta Pusat","DKI Jakarta",Gold,2020-04-19,inactive
+CUS00357,"Bella Fauzi",0810-5776-8906,bella.fauzi@email.com,"Jakarta Pusat","DKI Jakarta",Silver,2023-07-10,active
+CUS00358,"Dimas Andriani",0848-7457-8692,,"Jakarta Pusat","DKI Jakarta",Regular,2023-06-17,active
+CUS00359,"Dani Nugroho",0838-7504-2128,,"Jakarta Pusat","DKI Jakarta",Regular,2024-01-08,active
+CUS00360,"Fitri Napitupulu",,,"Jakarta Pusat","DKI Jakarta",Silver,2021-11-13,active
+CUS00361,"Joko Lestari",0883-2312-2979,joko.lestari@gmail.com,"Jakarta Pusat","DKI Jakarta",Silver,2025-06-20,active
+CUS00362,"Adit Pertiwi",0845-6081-7447,,"Jakarta Pusat","DKI Jakarta",Silver,2022-05-21,active
+CUS00363,"Kiki Dalimunthe",0839-2480-5714,,"Jakarta Pusat","DKI Jakarta",Regular,2021-04-23,active
+CUS00364,"Rina Susanti",0840-2507-1412,rina.susanti@outlook.com,"Jakarta Pusat","DKI Jakarta",Silver,2024-11-09,active
+CUS00365,"Dina Mardiana",,,"Jakarta Pusat","DKI Jakarta",Regular,2022-10-07,active
+CUS00366,"Yoga Herman",,,"Jakarta Pusat","DKI Jakarta",Regular,2022-02-17,active
+CUS00367,"Via Susilo",0881-5896-3791,via.susilo@outlook.com,"Jakarta Pusat","DKI Jakarta",Regular,2025-06-24,active
+CUS00368,"Tiara Fauzi",0837-8525-4319,tiara.fauzi@gmail.com,"Jakarta Pusat","DKI Jakarta",Regular,2022-06-04,active
+CUS00369,"Nisa Astuti",0858-3331-9921,nisa.astuti@outlook.com,"Jakarta Pusat","DKI Jakarta",Silver,2021-02-01,active
+CUS00370,"Lusi Fauzi",0822-8381-2130,lusi.fauzi@email.com,"Jakarta Pusat","DKI Jakarta",Platinum,2021-03-01,active
+CUS00371,"Raka Nasution",0814-2741-1901,,"Jakarta Pusat","DKI Jakarta",Silver,2023-03-25,active
+CUS00372,"Aldo Novianti",,,"Jakarta Pusat","DKI Jakarta",Silver,2022-07-02,active
+CUS00373,"Yoga Herman",,yoga.herman@email.com,"Jakarta Pusat","DKI Jakarta",Regular,2025-01-28,active
+CUS00374,"Rama Irawan",0833-9663-9247,rama.irawan@email.com,"Jakarta Pusat","DKI Jakarta",Silver,2022-12-10,active
+CUS00375,"Maya Kusuma",0864-8941-1630,,"Jakarta Pusat","DKI Jakarta",Gold,2019-05-06,inactive
+CUS00376,"Tika Fauzi",0889-2662-8896,tika.fauzi@outlook.com,"Jakarta Pusat","DKI Jakarta",Gold,2024-09-13,active
+CUS00377,"Winda Susanti",0870-7436-6974,winda.susanti@outlook.com,"Jakarta Pusat","DKI Jakarta",Regular,2024-02-26,active
+CUS00378,"Alfi Yulianti",0888-7841-1305,alfi.yulianti@outlook.com,"Jakarta Pusat","DKI Jakarta",Gold,2024-01-01,active
+CUS00379,"Reza Handayani",0889-5019-6366,reza.handayani@yahoo.com,"Jakarta Pusat","DKI Jakarta",Silver,2024-07-14,active
+CUS00380,"Kartika Setiawan",0813-9664-8074,,"Jakarta Pusat","DKI Jakarta",Regular,2022-12-12,active
+CUS00381,"Rendra Arifin",,,"Jakarta Pusat","DKI Jakarta",Silver,2023-03-08,active
+CUS00382,"Catur Yulianti",0820-5866-1198,,"Jakarta Pusat","DKI Jakarta",Regular,2022-10-26,active
+CUS00383,"Hendra Basuki",0830-5723-3398,,"Jakarta Pusat","DKI Jakarta",Silver,2025-06-16,active
+CUS00384,"Via Dalimunthe",0889-3759-4269,via.dalimunthe@gmail.com,"Jakarta Pusat","DKI Jakarta",Silver,2022-09-05,active
+CUS00385,"Rani Purnomo",0885-3693-9529,rani.purnomo@email.com,"Jakarta Pusat","DKI Jakarta",Regular,2023-08-26,active
+CUS00386,"Faisal Mardiana",0884-5945-9738,faisal.mardiana@gmail.com,"Jakarta Pusat","DKI Jakarta",Regular,2021-06-09,active
+CUS00387,"Lusi Santoso",0860-4184-2371,,"Jakarta Pusat","DKI Jakarta",Regular,2021-03-18,active
+CUS00388,"Dani Novianti",0853-6956-5128,dani.novianti@outlook.com,"Jakarta Pusat","DKI Jakarta",Silver,2024-02-06,active
+CUS00389,"Yusuf Astuti",0862-8583-6640,yusuf.astuti@gmail.com,"Jakarta Pusat","DKI Jakarta",Gold,2020-04-22,active
+CUS00390,"Aldo Suryana",0869-9409-5359,aldo.suryana@yahoo.com,"Jakarta Pusat","DKI Jakarta",Silver,2024-12-28,inactive
+CUS00391,"Pinky Utami",0848-2383-4086,pinky.utami@outlook.com,"Jakarta Pusat","DKI Jakarta",Gold,2023-12-02,inactive
+CUS00392,"Gita Putri",0843-7358-8085,gita.putri@gmail.com,"Jakarta Pusat","DKI Jakarta",Regular,2021-09-14,active
+CUS00393,"Mira Rahmawati",0885-6644-4945,mira.rahmawati@gmail.com,"Jakarta Pusat","DKI Jakarta",Regular,2021-05-02,active
+CUS00394,"Tari Dalimunthe",0894-4886-5216,,"Jakarta Pusat","DKI Jakarta",Regular,2021-04-06,active
+CUS00395,"Pandu Gunawan",0832-4942-8884,,"Jakarta Pusat","DKI Jakarta",Gold,2022-06-11,active
+CUS00396,"Via Kartika",0831-3104-3676,,"Jakarta Pusat","DKI Jakarta",Silver,2021-10-07,active
+CUS00397,"Krisna Hartono",0844-8071-5983,krisna.hartono@email.com,"Jakarta Pusat","DKI Jakarta",Regular,2024-02-20,active
+CUS00398,"Bagas Pertiwi",0831-8545-6265,,"Jakarta Pusat","DKI Jakarta",Gold,2021-12-28,inactive
+CUS00399,"Siti Sihombing",0810-7474-1045,siti.sihombing@email.com,"Jakarta Pusat","DKI Jakarta",Silver,2022-10-27,inactive
+CUS00400,"Tari Santoso",0832-1705-5812,,"Jakarta Pusat","DKI Jakarta",Regular,2025-02-28,active
+CUS00401,"Siti Fauzi",,siti.fauzi@yahoo.com,"Jakarta Pusat","DKI Jakarta",Gold,2024-11-26,active
+CUS00402,"Rudi Ramadhan",0868-7093-4810,,"Jakarta Pusat","DKI Jakarta",Regular,2025-01-12,active
+CUS00403,"Yesi Harahap",0830-1431-9433,,"Jakarta Pusat","DKI Jakarta",Gold,2023-09-18,active
+CUS00404,"Edo Gunawan",0843-9969-9013,edo.gunawan@email.com,"Jakarta Pusat","DKI Jakarta",Regular,2025-02-21,active
+CUS00405,"Dewi Arifin",0811-5052-8637,dewi.arifin@outlook.com,"Jakarta Pusat","DKI Jakarta",Silver,2021-11-28,active
+CUS00406,"Resty Prasetyo",,,"Jakarta Pusat","DKI Jakarta",Regular,2024-05-12,active
+CUS00407,"Nisa Saputra",,,"Jakarta Pusat","DKI Jakarta",Silver,2025-02-09,active
+CUS00408,"Lusi Setiawan",0839-3140-8034,lusi.setiawan@yahoo.com,"Jakarta Pusat","DKI Jakarta",Gold,2023-02-26,active
+CUS00409,"Yesi Arifin",0821-1760-8966,yesi.arifin@outlook.com,"Jakarta Pusat","DKI Jakarta",Regular,2023-04-25,active
+CUS00410,"Tari Suryana",,tari.suryana@outlook.com,"Jakarta Pusat","DKI Jakarta",Silver,2024-09-14,active
+CUS00411,"Galih Andriani",0852-7678-5319,galih.andriani@gmail.com,"Jakarta Pusat","DKI Jakarta",Gold,2024-10-10,active
+CUS00412,"Yuni Prasetyo",,,"Jakarta Pusat","DKI Jakarta",Regular,2025-11-28,active
+CUS00413,"Sinta Pertiwi",,sinta.pertiwi@yahoo.com,"Jakarta Pusat","DKI Jakarta",Silver,2025-08-15,inactive
+CUS00414,"Dinda Sihombing",0862-1579-8467,dinda.sihombing@gmail.com,"Jakarta Pusat","DKI Jakarta",Silver,2024-07-05,active
+CUS00415,"Lina Suryana",0860-5753-7352,lina.suryana@yahoo.com,"Jakarta Pusat","DKI Jakarta",Silver,2022-08-02,inactive
+CUS00416,"Bambang Dalimunthe",,bambang.dalimunthe@email.com,"Jakarta Pusat","DKI Jakarta",Regular,2023-10-05,active
+CUS00417,"Rudi Mardiana",0833-7874-5349,rudi.mardiana@outlook.com,"Jakarta Pusat","DKI Jakarta",Regular,2021-11-14,active
+CUS00418,"Dina Kartika",0839-9781-6606,dina.kartika@email.com,"Jakarta Pusat","DKI Jakarta",Regular,2025-11-17,active
+CUS00419,"Resty Hidayat",0884-9568-5502,resty.hidayat@email.com,"Jakarta Pusat","DKI Jakarta",Silver,2020-09-22,inactive
+CUS00420,"Via Arifin",0897-5167-1756,via.arifin@outlook.com,"Jakarta Pusat","DKI Jakarta",Silver,2022-07-19,active
+CUS00421,"Cahyo Dalimunthe",0890-9180-5049,,"Jakarta Pusat","DKI Jakarta",Platinum,2021-11-28,active
+CUS00422,"Raka Panggabean",0857-3071-8720,raka.panggabean@gmail.com,"Jakarta Pusat","DKI Jakarta",Regular,2024-05-14,active
+CUS00423,"Aldo Pertiwi",0813-4659-8673,aldo.pertiwi@yahoo.com,"Jakarta Pusat","DKI Jakarta",Silver,2024-11-09,active
+CUS00424,"Via Prasetyo",,via.prasetyo@yahoo.com,"Jakarta Pusat","DKI Jakarta",Regular,2022-05-17,active
+CUS00425,"Aji Maulana",0814-1199-5438,aji.maulana@yahoo.com,"Jakarta Pusat","DKI Jakarta",Silver,2021-09-04,active
+CUS00426,"Wulan Purnomo",0830-6003-6745,wulan.purnomo@outlook.com,"Jakarta Pusat","DKI Jakarta",Regular,2021-11-24,inactive
+CUS00427,"Tika Utami",0845-1360-5287,,"Jakarta Pusat","DKI Jakarta",Silver,2023-09-05,active
+CUS00428,"Yuni Novianti",,yuni.novianti@outlook.com,"Jakarta Pusat","DKI Jakarta",Gold,2023-09-16,active
+CUS00429,"Tari Panggabean",0822-1688-9301,,"Jakarta Pusat","DKI Jakarta",Regular,2024-04-02,inactive
+CUS00430,"Rendra Basuki",0880-5388-8499,rendra.basuki@outlook.com,"Jakarta Pusat","DKI Jakarta",Regular,2022-12-07,inactive
+CUS00431,"Rio Kusuma",0860-4257-1801,rio.kusuma@outlook.com,"Jakarta Pusat","DKI Jakarta",Regular,2022-07-25,active
+CUS00432,"Nando Kartika",0819-6140-1353,,"Jakarta Pusat","DKI Jakarta",Platinum,2022-11-26,active
+CUS00433,"Krisna Gunawan",0827-2976-8623,krisna.gunawan@yahoo.com,"Jakarta Pusat","DKI Jakarta",Regular,2021-12-27,inactive
+CUS00434,"Galih Novianti",0829-9300-9602,,"Jakarta Pusat","DKI Jakarta",Regular,2023-11-10,active
+CUS00435,"Maya Fitriani",,maya.fitriani@outlook.com,"Jakarta Pusat","DKI Jakarta",Regular,2023-03-11,active
+CUS00436,"Rara Wahyuni",,,"Jakarta Pusat","DKI Jakarta",Regular,2022-02-18,active
+CUS00437,"Nadia Hidayat",0858-9473-9622,nadia.hidayat@email.com,"Jakarta Pusat","DKI Jakarta",Silver,2021-11-19,active
+CUS00438,"Raka Fauzi",,raka.fauzi@yahoo.com,"Jakarta Pusat","DKI Jakarta",Regular,2023-03-07,inactive
+CUS00439,"Hendra Lestari",,,"Jakarta Pusat","DKI Jakarta",Gold,2024-09-01,active
+CUS00440,"Yusuf Wibowo",,,"Jakarta Pusat","DKI Jakarta",Regular,2021-08-04,active
+CUS00441,"Rio Hartono",,rio.hartono@gmail.com,"Jakarta Pusat","DKI Jakarta",Regular,2022-06-10,active
+CUS00442,"Doni Fitriani",0875-8427-5924,doni.fitriani@email.com,"Jakarta Pusat","DKI Jakarta",Silver,2023-08-28,active
+CUS00443,"Ratna Simanjuntak",0810-9133-8544,ratna.simanjuntak@gmail.com,"Jakarta Pusat","DKI Jakarta",Regular,2021-02-25,active
+CUS00444,"Andi Nugroho",0838-7175-5312,andi.nugroho@outlook.com,"Jakarta Pusat","DKI Jakarta",Regular,2020-09-18,inactive
+CUS00445,"Cahyo Ramadhan",0847-9983-4231,,"Jakarta Pusat","DKI Jakarta",Regular,2024-07-14,inactive
+CUS00446,"Rina Wibowo",0862-7204-6940,,"Jakarta Pusat","DKI Jakarta",Regular,2022-10-27,active
+CUS00447,"Winda Herman",0858-4109-2434,winda.herman@outlook.com,"Jakarta Pusat","DKI Jakarta",Silver,2021-09-04,active
+CUS00448,"Cahyo Handayani",0844-8266-2791,cahyo.handayani@gmail.com,"Jakarta Pusat","DKI Jakarta",Regular,2025-12-03,active
+CUS00449,"Gilang Susilo",0859-5110-5309,,"Jakarta Pusat","DKI Jakarta",Regular,2023-04-10,active
+CUS00450,"Wahyu Putri",0837-8796-5966,wahyu.putri@yahoo.com,"Jakarta Pusat","DKI Jakarta",Regular,2019-12-22,inactive
+CUS00451,"Wahyu Nugroho",0820-4335-1675,wahyu.nugroho@email.com,"Jakarta Pusat","DKI Jakarta",Regular,2023-04-19,active
+CUS00452,"Aldo Anggraini",0817-5071-9217,aldo.anggraini@outlook.com,"Jakarta Pusat","DKI Jakarta",Silver,2024-06-27,active
+CUS00453,"Winda Susilo",0860-7271-5365,winda.susilo@gmail.com,"Jakarta Pusat","DKI Jakarta",Regular,2022-04-24,active
+CUS00454,"Wulan Hartono",,wulan.hartono@email.com,"Jakarta Pusat","DKI Jakarta",Regular,2020-12-03,active
+CUS00455,"Weni Simanjuntak",,weni.simanjuntak@gmail.com,"Jakarta Pusat","DKI Jakarta",Silver,2025-01-09,active
+CUS00456,"Vina Harahap",0825-4400-3146,vina.harahap@email.com,"Jakarta Pusat","DKI Jakarta",Regular,2021-07-15,active
+CUS00457,"Pandu Manurung",0858-4342-9561,pandu.manurung@yahoo.com,"Jakarta Pusat","DKI Jakarta",Regular,2024-07-13,active
+CUS00458,"Arief Napitupulu",0881-3378-9747,,"Jakarta Pusat","DKI Jakarta",Platinum,2020-01-23,active
+CUS00459,"Hendra Panggabean",0878-4742-3647,hendra.panggabean@gmail.com,"Jakarta Pusat","DKI Jakarta",Silver,2022-08-11,inactive
+CUS00460,"Dewi Nasution",0863-8539-8058,dewi.nasution@gmail.com,"Jakarta Pusat","DKI Jakarta",Regular,2019-03-16,active
+CUS00461,"Rizky Panggabean",,rizky.panggabean@outlook.com,"Jakarta Pusat","DKI Jakarta",Gold,2025-08-03,active
+CUS00462,"Galih Marlina",0815-6133-6241,galih.marlina@email.com,"Jakarta Pusat","DKI Jakarta",Regular,2023-04-04,active
+CUS00463,"Dewi Wahyuni",0880-4205-5490,dewi.wahyuni@email.com,"Jakarta Pusat","DKI Jakarta",Regular,2022-08-02,active
+CUS00464,"Hafiz Manurung",0829-6786-5061,hafiz.manurung@yahoo.com,"Jakarta Pusat","DKI Jakarta",Silver,2020-06-04,active
+CUS00465,"Nando Hartono",0867-7256-3996,nando.hartono@gmail.com,"Jakarta Pusat","DKI Jakarta",Platinum,2023-07-28,active
+CUS00466,"Yusuf Santoso",0895-5763-1468,yusuf.santoso@gmail.com,"Jakarta Pusat","DKI Jakarta",Regular,2024-08-17,active
+CUS00467,"Bayu Napitupulu",0892-4398-8620,bayu.napitupulu@gmail.com,"Jakarta Pusat","DKI Jakarta",Silver,2020-09-16,active
+CUS00468,"Bayu Saputra",,bayu.saputra@yahoo.com,"Jakarta Pusat","DKI Jakarta",Regular,2021-08-18,inactive
+CUS00469,"Putri Wijaya",0811-8365-9911,putri.wijaya@outlook.com,"Jakarta Pusat","DKI Jakarta",Gold,2020-05-11,active
+CUS00470,"Wulan Permata",0865-4736-1458,,"Jakarta Pusat","DKI Jakarta",Regular,2023-12-27,active
+CUS00471,"Eko Kartika",0872-4094-6122,eko.kartika@yahoo.com,"Jakarta Pusat","DKI Jakarta",Gold,2023-11-01,inactive
+CUS00472,"Resty Basuki",0818-7795-6039,,"Jakarta Pusat","DKI Jakarta",Regular,2023-09-07,active
+CUS00473,"Doni Rahmawati",0850-1592-8718,doni.rahmawati@email.com,"Jakarta Pusat","DKI Jakarta",Regular,2021-08-23,active
+CUS00474,"Tiara Permata",0895-7588-4619,tiara.permata@email.com,"Jakarta Pusat","DKI Jakarta",Gold,2022-03-12,active
+CUS00475,"Kartika Herman",0898-1972-9926,,"Jakarta Pusat","DKI Jakarta",Silver,2023-01-02,active
+CUS00476,"Bayu Arifin",0821-5547-9671,bayu.arifin@email.com,"Jakarta Pusat","DKI Jakarta",Regular,2021-12-24,active
+CUS00477,"Rani Mardiana",,rani.mardiana@email.com,"Jakarta Pusat","DKI Jakarta",Regular,2023-07-24,active
+CUS00478,"Anggi Mardiana",0824-6466-3225,,"Jakarta Pusat","DKI Jakarta",Silver,2023-01-12,active
+CUS00479,"Yuni Nugroho",0878-7871-4471,yuni.nugroho@gmail.com,"Jakarta Pusat","DKI Jakarta",Regular,2024-12-25,active
+CUS00480,"Eko Rahmawati",,eko.rahmawati@gmail.com,"Jakarta Pusat","DKI Jakarta",Silver,2023-02-23,active
+CUS00481,"Rian Pratama",0835-1430-3438,rian.pratama@yahoo.com,"Jakarta Pusat","DKI Jakarta",Silver,2022-04-25,active
+CUS00482,"Nina Marlina",0828-2931-7894,nina.marlina@outlook.com,"Jakarta Pusat","DKI Jakarta",Silver,2023-10-04,inactive
+CUS00483,"Rendra Marlina",0815-4599-9824,rendra.marlina@yahoo.com,"Jakarta Pusat","DKI Jakarta",Regular,2023-04-14,active
+CUS00484,"Citra Purnomo",0837-1640-7957,citra.purnomo@gmail.com,"Jakarta Pusat","DKI Jakarta",Regular,2024-01-16,active
+CUS00485,"Laras Anggraini",0829-2413-3701,laras.anggraini@gmail.com,"Jakarta Pusat","DKI Jakarta",Silver,2024-11-27,active
+CUS00486,"Yusuf Rahmawati",,,"Jakarta Pusat","DKI Jakarta",Regular,2023-11-05,active
+CUS00487,"Mira Santoso",,,"Jakarta Pusat","DKI Jakarta",Platinum,2023-05-12,active
+CUS00488,"Tari Wahyuni",0810-2412-2495,,"Jakarta Pusat","DKI Jakarta",Regular,2024-06-05,active
+CUS00489,"Eko Simanjuntak",,,"Jakarta Pusat","DKI Jakarta",Regular,2024-04-19,active
+CUS00490,"Faisal Putri",,faisal.putri@email.com,"Jakarta Pusat","DKI Jakarta",Regular,2021-06-14,active
+CUS00491,"Bayu Kartika",0896-7693-2203,,"Jakarta Pusat","DKI Jakarta",Regular,2025-05-17,active
+CUS00492,"Dian Irawan",0876-1588-6888,dian.irawan@yahoo.com,"Jakarta Pusat","DKI Jakarta",Regular,2021-07-10,active
+CUS00493,"Indah Manurung",0853-9583-7124,indah.manurung@gmail.com,"Jakarta Pusat","DKI Jakarta",Regular,2024-04-17,active
+CUS00494,"Rina Yulianti",0811-8818-3706,,"Jakarta Pusat","DKI Jakarta",Regular,2021-05-24,inactive
+CUS00495,"Mega Sihombing",0882-4842-4627,mega.sihombing@outlook.com,"Jakarta Pusat","DKI Jakarta",Regular,2022-05-26,active
+CUS00496,"Laras Prasetyo",0889-7843-1586,laras.prasetyo@yahoo.com,"Jakarta Pusat","DKI Jakarta",Regular,2021-09-02,active
+CUS00497,"Mega Siregar",0817-2054-7650,mega.siregar@yahoo.com,"Jakarta Pusat","DKI Jakarta",Regular,2019-11-06,active
+CUS00498,"Rama Putri",0864-9619-3140,rama.putri@outlook.com,"Jakarta Pusat","DKI Jakarta",Platinum,2024-10-17,active
+CUS00499,"Wahyu Pertiwi",0876-4268-4452,wahyu.pertiwi@yahoo.com,"Jakarta Pusat","DKI Jakarta",Gold,2023-03-20,active
+CUS00500,"Bayu Hartono",0886-8814-7584,bayu.hartono@email.com,"Jakarta Pusat","DKI Jakarta",Platinum,2024-10-23,active
+CUS00501,"Kartika Nasution",0840-2460-6023,,"Jakarta Pusat","DKI Jakarta",Silver,2024-07-23,active
+CUS00502,"Lina Suryana",0839-8073-5876,,"Jakarta Pusat","DKI Jakarta",Silver,2025-10-26,inactive
+CUS00503,"Maya Putri",,maya.putri@gmail.com,"Jakarta Pusat","DKI Jakarta",Silver,2023-08-01,active
+CUS00504,"Pinky Wijaya",0853-5230-6446,,"Jakarta Pusat","DKI Jakarta",Regular,2020-05-12,active
+CUS00505,"Galih Situmorang",0891-7699-9021,,"Jakarta Pusat","DKI Jakarta",Silver,2021-04-10,active
+CUS00506,"Nadia Utami",,nadia.utami@gmail.com,"Jakarta Pusat","DKI Jakarta",Silver,2023-05-22,active
+CUS00507,"Reza Handayani",0830-5187-8629,reza.handayani@email.com,"Jakarta Pusat","DKI Jakarta",Regular,2024-02-09,active
+CUS00508,"Vina Pertiwi",0860-5459-7228,,"Jakarta Pusat","DKI Jakarta",Regular,2023-02-10,active
+CUS00509,"Ayu Mardiana",,,"Jakarta Pusat","DKI Jakarta",Gold,2022-07-16,active
+CUS00510,"Yoga Handayani",0812-5079-3668,yoga.handayani@outlook.com,"Jakarta Pusat","DKI Jakarta",Silver,2024-10-23,active
+CUS00511,"Shelly Sihombing",0862-3329-5297,shelly.sihombing@gmail.com,"Jakarta Pusat","DKI Jakarta",Regular,2020-01-07,active
+CUS00512,"Fahmi Situmorang",0821-7772-2853,fahmi.situmorang@yahoo.com,"Jakarta Pusat","DKI Jakarta",Platinum,2023-11-14,active
+CUS00513,"Hafiz Herman",0865-1146-4652,,"Jakarta Pusat","DKI Jakarta",Platinum,2019-04-03,active
+CUS00514,"Andi Hartono",0825-4465-1670,andi.hartono@outlook.com,"Jakarta Pusat","DKI Jakarta",Silver,2021-01-17,inactive
+CUS00515,"Nando Napitupulu",0830-4671-9949,nando.napitupulu@outlook.com,"Jakarta Pusat","DKI Jakarta",Regular,2023-01-23,inactive
+CUS00516,"Dewi Nasution",0887-7034-7905,dewi.nasution@yahoo.com,"Jakarta Pusat","DKI Jakarta",Regular,2024-10-01,active
+CUS00517,"Yogi Marlina",0860-4908-5869,yogi.marlina@email.com,"Jakarta Pusat","DKI Jakarta",Silver,2020-02-27,inactive
+CUS00518,"Yoga Wahyuni",,yoga.wahyuni@yahoo.com,"Jakarta Pusat","DKI Jakarta",Silver,2024-01-17,active
+CUS00519,"Rizky Siregar",0867-9313-3332,,"Jakarta Pusat","DKI Jakarta",Platinum,2024-01-03,active
+CUS00520,"Novi Permata",0817-2828-2344,novi.permata@outlook.com,"Jakarta Pusat","DKI Jakarta",Gold,2020-08-16,active
+CUS00521,"Salma Marlina",0825-4445-2188,salma.marlina@outlook.com,"Jakarta Pusat","DKI Jakarta",Silver,2021-09-22,active
+CUS00522,"Tika Putri",0861-6502-3486,,"Jakarta Pusat","DKI Jakarta",Platinum,2019-07-26,active
+CUS00523,"Tari Napitupulu",0854-1179-4307,,"Jakarta Pusat","DKI Jakarta",Regular,2023-05-18,inactive
+CUS00524,"Anggi Napitupulu",0847-8017-5244,anggi.napitupulu@email.com,"Jakarta Pusat","DKI Jakarta",Regular,2022-02-01,active
+CUS00525,"Edo Haryanto",0895-6503-5330,edo.haryanto@yahoo.com,"Jakarta Pusat","DKI Jakarta",Silver,2025-04-11,active
+CUS00526,"Doni Fitriani",0811-9474-6738,,"Jakarta Pusat","DKI Jakarta",Silver,2022-09-03,active
+CUS00527,"Mira Hidayat",0820-4298-1016,mira.hidayat@outlook.com,"Jakarta Pusat","DKI Jakarta",Silver,2021-10-05,active
+CUS00528,"Doni Prasetyo",0881-5496-1968,doni.prasetyo@outlook.com,"Jakarta Pusat","DKI Jakarta",Platinum,2025-03-11,active
+CUS00529,"Lina Setiawan",0831-5652-9612,,"Jakarta Pusat","DKI Jakarta",Regular,2020-04-08,active
+CUS00530,"Rian Susanti",0843-3107-8041,rian.susanti@outlook.com,"Jakarta Pusat","DKI Jakarta",Regular,2024-03-28,active
+CUS00531,"Sari Gunawan",0854-2588-6591,,"Jakarta Pusat","DKI Jakarta",Regular,2023-10-08,active
+CUS00532,"Novi Pratama",0877-5850-2991,,"Jakarta Pusat","DKI Jakarta",Gold,2022-07-11,active
+CUS00533,"Bambang Irawan",,bambang.irawan@email.com,"Jakarta Pusat","DKI Jakarta",Regular,2024-09-19,active
+CUS00534,"Diah Wibowo",0869-9757-1454,diah.wibowo@outlook.com,"Jakarta Pusat","DKI Jakarta",Platinum,2024-08-28,active
+CUS00535,"Rani Napitupulu",0857-8794-9195,rani.napitupulu@gmail.com,"Jakarta Pusat","DKI Jakarta",Gold,2024-08-06,active
+CUS00536,"Pandu Arifin",0886-4593-1714,pandu.arifin@yahoo.com,"Jakarta Pusat","DKI Jakarta",Silver,2022-02-13,inactive
+CUS00537,"Yuni Siregar",0821-8841-2732,,"Jakarta Pusat","DKI Jakarta",Regular,2021-11-21,active
+CUS00538,"Maya Andriani",0885-4088-8623,,"Jakarta Pusat","DKI Jakarta",Gold,2021-09-08,inactive
+CUS00539,"Arief Siregar",0898-7696-7584,arief.siregar@gmail.com,"Jakarta Pusat","DKI Jakarta",Silver,2025-09-22,active
+CUS00540,"Nisa Arifin",0847-9811-6999,,"Jakarta Pusat","DKI Jakarta",Regular,2021-04-13,active
+CUS00541,"Catur Maulana",0880-8146-8799,,"Jakarta Pusat","DKI Jakarta",Silver,2025-05-11,active
+CUS00542,"Dimas Simanjuntak",0843-3429-2350,dimas.simanjuntak@email.com,"Jakarta Pusat","DKI Jakarta",Regular,2020-08-22,active
+CUS00543,"Pinky Anggraini",0814-7156-3662,pinky.anggraini@outlook.com,"Jakarta Pusat","DKI Jakarta",Platinum,2023-02-24,active
+CUS00544,"Anggi Arifin",0897-1417-8444,anggi.arifin@gmail.com,"Jakarta Pusat","DKI Jakarta",Silver,2023-02-25,active
+CUS00545,"Evi Maulana",0826-1213-3478,evi.maulana@gmail.com,"Jakarta Pusat","DKI Jakarta",Regular,2024-01-20,active
+CUS00546,"Yogi Pratama",0822-3867-8122,yogi.pratama@yahoo.com,"Jakarta Pusat","DKI Jakarta",Gold,2024-12-06,inactive
+CUS00547,"Kartika Sihombing",,kartika.sihombing@yahoo.com,"Jakarta Pusat","DKI Jakarta",Platinum,2020-02-28,active
+CUS00548,"Cahyo Pertiwi",0854-6294-3612,,"Jakarta Pusat","DKI Jakarta",Regular,2023-08-16,inactive
+CUS00549,"Rendra Hartono",0842-4096-5010,,"Jakarta Pusat","DKI Jakarta",Regular,2019-03-10,active
+CUS00550,"Nina Utami",0851-2553-8963,nina.utami@gmail.com,"Jakarta Pusat","DKI Jakarta",Gold,2020-10-08,active
+CUS00551,"Yoga Siregar",0877-3138-4219,,"Jakarta Pusat","DKI Jakarta",Silver,2022-09-12,active
+CUS00552,"Rara Kusuma",0864-2676-2535,,"Jakarta Pusat","DKI Jakarta",Regular,2021-06-27,active
+CUS00553,"Citra Simanjuntak",0813-2362-5900,citra.simanjuntak@email.com,"Jakarta Pusat","DKI Jakarta",Regular,2022-05-28,inactive
+CUS00554,"Novi Kartika",0882-7874-7757,novi.kartika@email.com,"Jakarta Pusat","DKI Jakarta",Regular,2021-10-19,active
+CUS00555,"Siti Sari",0887-8337-5775,siti.sari@gmail.com,"Jakarta Pusat","DKI Jakarta",Silver,2022-02-10,inactive
+CUS00556,"Diah Pertiwi",0829-2735-2765,diah.pertiwi@outlook.com,"Jakarta Pusat","DKI Jakarta",Regular,2024-03-16,active
+CUS00557,"Raka Irawan",0845-9090-7970,raka.irawan@outlook.com,"Jakarta Pusat","DKI Jakarta",Gold,2025-06-26,active
+CUS00558,"Tiara Manurung",0864-4561-3684,tiara.manurung@gmail.com,"Jakarta Pusat","DKI Jakarta",Silver,2022-06-26,inactive
+CUS00559,"Dimas Siregar",0865-9890-7148,dimas.siregar@email.com,"Jakarta Pusat","DKI Jakarta",Silver,2021-07-14,active
+CUS00560,"Edo Arifin",0874-3610-8517,,"Jakarta Pusat","DKI Jakarta",Regular,2023-10-07,active
+CUS00561,"Arief Ramadhan",0884-5047-8718,arief.ramadhan@yahoo.com,"Jakarta Pusat","DKI Jakarta",Regular,2024-06-07,active
+CUS00562,"Arif Sari",0841-8336-8325,,"Jakarta Pusat","DKI Jakarta",Regular,2024-10-05,active
+CUS00563,"Rudi Susilo",0824-8398-7691,,"Jakarta Pusat","DKI Jakarta",Silver,2023-07-23,active
+CUS00564,"Cindy Saputra",,cindy.saputra@outlook.com,"Jakarta Pusat","DKI Jakarta",Regular,2019-08-22,active
+CUS00565,"Dian Napitupulu",0885-3995-3369,,"Jakarta Pusat","DKI Jakarta",Regular,2022-06-08,active
+CUS00566,"Winda Lestari",0841-8788-4703,winda.lestari@gmail.com,"Jakarta Pusat","DKI Jakarta",Silver,2020-11-12,inactive
+CUS00567,"Alfi Rahmawati",0865-5134-4925,alfi.rahmawati@yahoo.com,"Jakarta Pusat","DKI Jakarta",Gold,2021-03-12,active
+CUS00568,"Salma Susanti",,salma.susanti@email.com,"Jakarta Pusat","DKI Jakarta",Regular,2024-07-20,active
+CUS00569,"Galih Arifin",0822-9018-6088,galih.arifin@email.com,"Jakarta Pusat","DKI Jakarta",Regular,2019-03-05,inactive
+CUS00570,"Kartika Nugroho",0836-4762-4026,,"Jakarta Pusat","DKI Jakarta",Regular,2024-01-05,active
+CUS00571,"Resty Maulana",0836-1476-4421,resty.maulana@gmail.com,"Jakarta Pusat","DKI Jakarta",Silver,2023-12-21,active
+CUS00572,"Sinta Wijaya",0818-3840-8121,sinta.wijaya@gmail.com,"Jakarta Pusat","DKI Jakarta",Platinum,2021-02-11,inactive
+CUS00573,"Maya Setiawan",,maya.setiawan@outlook.com,"Jakarta Pusat","DKI Jakarta",Regular,2020-01-21,active
+CUS00574,"Rizky Saputra",0822-4493-7980,rizky.saputra@outlook.com,"Jakarta Pusat","DKI Jakarta",Regular,2021-04-17,active
+CUS00575,"Rara Pertiwi",,rara.pertiwi@gmail.com,"Jakarta Pusat","DKI Jakarta",Regular,2025-02-28,active
+CUS00576,"Raka Maulana",0856-9833-5966,,"Jakarta Pusat","DKI Jakarta",Silver,2023-08-24,inactive
+CUS00577,"Winda Suryana",,winda.suryana@gmail.com,"Jakarta Pusat","DKI Jakarta",Regular,2022-05-11,active
+CUS00578,"Rian Hartono",0897-7193-4828,,"Jakarta Pusat","DKI Jakarta",Regular,2024-06-16,active
+CUS00579,"Indah Santoso",,indah.santoso@outlook.com,"Jakarta Pusat","DKI Jakarta",Gold,2022-12-02,active
+CUS00580,"Joko Saputra",0895-6832-7802,,"Jakarta Pusat","DKI Jakarta",Silver,2024-01-26,active
+CUS00581,"Adi Panggabean",0870-6860-1539,adi.panggabean@gmail.com,"Jakarta Pusat","DKI Jakarta",Regular,2023-09-17,active
+CUS00582,"Bambang Kartika",0872-5654-1043,,"Jakarta Pusat","DKI Jakarta",Silver,2024-11-11,active
+CUS00583,"Firman Panggabean",0839-1861-4933,,"Jakarta Pusat","DKI Jakarta",Regular,2024-07-02,inactive
+CUS00584,"Catur Purnomo",0839-3055-3256,catur.purnomo@outlook.com,"Jakarta Pusat","DKI Jakarta",Silver,2020-02-16,inactive
+CUS00585,"Bella Astuti",0843-8431-3600,bella.astuti@outlook.com,"Jakarta Pusat","DKI Jakarta",Regular,2021-03-08,active
+CUS00586,"Lina Astuti",,,"Jakarta Pusat","DKI Jakarta",Silver,2023-02-05,active
+CUS00587,"Aji Novianti",0851-2270-9067,aji.novianti@gmail.com,"Jakarta Pusat","DKI Jakarta",Silver,2023-07-10,active
+CUS00588,"Via Arifin",,via.arifin@yahoo.com,"Jakarta Pusat","DKI Jakarta",Regular,2023-12-07,active
+CUS00589,"Nina Saputra",0850-9158-6670,nina.saputra@yahoo.com,"Jakarta Pusat","DKI Jakarta",Regular,2023-12-17,active
+CUS00590,"Galih Nugroho",0866-7598-4911,,"Jakarta Pusat","DKI Jakarta",Regular,2024-11-23,active
+CUS00591,"Intan Hartono",0867-6615-1580,intan.hartono@email.com,"Jakarta Pusat","DKI Jakarta",Gold,2020-08-26,active
+CUS00592,"Dimas Susilo",0854-7894-3183,,"Jakarta Pusat","DKI Jakarta",Regular,2024-05-08,active
+CUS00593,"Evi Pratama",0822-5961-1952,evi.pratama@outlook.com,"Jakarta Pusat","DKI Jakarta",Regular,2023-08-26,active
+CUS00594,"Rian Anggraini",0851-9827-8460,rian.anggraini@yahoo.com,"Jakarta Pusat","DKI Jakarta",Platinum,2021-02-16,active
+CUS00595,"Bella Maulana",0830-4365-3348,bella.maulana@email.com,"Jakarta Pusat","DKI Jakarta",Regular,2023-07-11,active
+CUS00596,"Agus Gunawan",0890-8598-8036,agus.gunawan@email.com,"Jakarta Pusat","DKI Jakarta",Silver,2021-06-14,active
+CUS00597,"Wulan Susilo",0846-5929-2237,wulan.susilo@email.com,"Jakarta Pusat","DKI Jakarta",Regular,2023-08-01,active
+CUS00598,"Rudi Hidayat",0848-4988-8600,rudi.hidayat@outlook.com,"Jakarta Pusat","DKI Jakarta",Gold,2023-10-04,active
+CUS00599,"Hafiz Anggraini",,,"Jakarta Pusat","DKI Jakarta",Gold,2022-02-05,active
+CUS00600,"Krisna Fauzi",0815-3698-6785,,"Jakarta Pusat","DKI Jakarta",Regular,2024-08-09,inactive
+CUS00601,"Krisna Manurung",0894-6594-4960,krisna.manurung@gmail.com,"Jakarta Pusat","DKI Jakarta",Gold,2020-06-18,active
+CUS00602,"Dimas Harahap",,,"Jakarta Pusat","DKI Jakarta",Platinum,2021-06-06,active
+CUS00603,"Rani Maulana",0883-1993-1026,rani.maulana@email.com,"Jakarta Pusat","DKI Jakarta",Regular,2024-12-04,active
+CUS00604,"Bambang Wahyuni",,,"Jakarta Pusat","DKI Jakarta",Regular,2022-08-19,active
+CUS00605,"Yuni Sari",,,"Jakarta Pusat","DKI Jakarta",Silver,2022-07-22,active
+CUS00606,"Evi Gunawan",0845-1078-7917,,"Jakarta Pusat","DKI Jakarta",Silver,2021-03-09,active
+CUS00607,"Intan Suryana",0834-7929-2942,,"Jakarta Pusat","DKI Jakarta",Regular,2024-06-12,active
+CUS00608,"Putri Marlina",0822-1097-3358,putri.marlina@gmail.com,"Jakarta Pusat","DKI Jakarta",Silver,2023-07-19,active
+CUS00609,"Dinda Mardiana",0858-4966-2093,dinda.mardiana@yahoo.com,"Jakarta Pusat","DKI Jakarta",Regular,2024-09-10,active
+CUS00610,"Tiara Pratama",,,"Jakarta Pusat","DKI Jakarta",Platinum,2022-03-14,active
+CUS00611,"Tika Situmorang",0865-1762-8655,,"Jakarta Pusat","DKI Jakarta",Silver,2020-05-09,active
+CUS00612,"Rina Pratama",0833-7878-1611,,"Jakarta Pusat","DKI Jakarta",Regular,2022-05-07,active
+CUS00613,"Tiara Haryanto",0852-7827-4365,tiara.haryanto@yahoo.com,"Jakarta Pusat","DKI Jakarta",Regular,2023-12-07,active
+CUS00614,"Novi Setiawan",0861-4793-6375,,"Jakarta Pusat","DKI Jakarta",Gold,2024-12-27,active
+CUS00615,"Rama Arifin",,rama.arifin@outlook.com,"Jakarta Pusat","DKI Jakarta",Regular,2024-04-06,active
+CUS00616,"Rina Wijaya",,,"Jakarta Pusat","DKI Jakarta",Silver,2023-05-16,active
+CUS00617,"Nina Susilo",0841-9647-6755,,"Jakarta Pusat","DKI Jakarta",Regular,2024-07-24,active
+CUS00618,"Intan Basuki",0854-3740-5834,,"Jakarta Pusat","DKI Jakarta",Silver,2022-01-17,active
+CUS00619,"Intan Ramadhan",0834-4830-6206,intan.ramadhan@outlook.com,"Jakarta Pusat","DKI Jakarta",Silver,2023-08-22,active
+CUS00620,"Fahmi Situmorang",0843-1660-2577,,"Jakarta Pusat","DKI Jakarta",Regular,2020-01-28,active
+CUS00621,"Shelly Wijaya",,shelly.wijaya@outlook.com,"Jakarta Pusat","DKI Jakarta",Gold,2023-06-21,active
+CUS00622,"Yuni Manurung",0867-1827-2407,yuni.manurung@email.com,"Jakarta Pusat","DKI Jakarta",Silver,2024-08-21,active
+CUS00623,"Yogi Gunawan",0833-2440-3880,yogi.gunawan@yahoo.com,"Jakarta Pusat","DKI Jakarta",Gold,2024-08-07,active
+CUS00624,"Bima Susilo",0857-2756-1952,,"Jakarta Pusat","DKI Jakarta",Regular,2023-04-24,active
+CUS00625,"Eko Marlina",0832-4623-2112,,"Jakarta Pusat","DKI Jakarta",Silver,2022-09-08,active
+CUS00626,"Lina Panggabean",0894-1709-4855,,"Jakarta Pusat","DKI Jakarta",Gold,2025-01-04,active
+CUS00627,"Gilang Fitriani",,,"Jakarta Pusat","DKI Jakarta",Regular,2019-10-02,active
+CUS00628,"Kiki Nugroho",0858-5107-9033,kiki.nugroho@yahoo.com,"Jakarta Pusat","DKI Jakarta",Platinum,2022-11-01,inactive
+CUS00629,"Pandu Pratama",,,"Jakarta Pusat","DKI Jakarta",Silver,2021-12-04,inactive
+CUS00630,"Rio Nugroho",,,"Jakarta Pusat","DKI Jakarta",Regular,2024-08-04,inactive
+CUS00631,"Wahyu Wahyuni",,,"Jakarta Pusat","DKI Jakarta",Regular,2025-01-03,inactive
+CUS00632,"Nisa Arifin",0893-8842-4905,nisa.arifin@yahoo.com,"Jakarta Pusat","DKI Jakarta",Regular,2024-10-03,active
+CUS00633,"Agus Maulana",0879-8502-3173,agus.maulana@gmail.com,"Jakarta Pusat","DKI Jakarta",Gold,2019-01-05,inactive
+CUS00634,"Rio Mardiana",0898-8852-3451,rio.mardiana@outlook.com,"Jakarta Pusat","DKI Jakarta",Silver,2025-01-16,active
+CUS00635,"Nisa Permata",,,"Jakarta Pusat","DKI Jakarta",Silver,2024-03-25,active
+CUS00636,"Galih Dalimunthe",0857-9806-5066,galih.dalimunthe@email.com,"Jakarta Pusat","DKI Jakarta",Regular,2022-03-04,inactive
+CUS00637,"Edo Siregar",,edo.siregar@outlook.com,"Jakarta Pusat","DKI Jakarta",Regular,2025-09-19,active
+CUS00638,"Anggi Ramadhan",0847-4704-1978,anggi.ramadhan@email.com,"Jakarta Pusat","DKI Jakarta",Regular,2023-09-23,active
+CUS00639,"Galih Gunawan",0873-4010-7621,galih.gunawan@gmail.com,"Jakarta Pusat","DKI Jakarta",Platinum,2024-11-15,active
+CUS00640,"Catur Arifin",0824-9241-1611,catur.arifin@yahoo.com,"Jakarta Pusat","DKI Jakarta",Silver,2022-02-18,active
+CUS00641,"Sari Maulana",,sari.maulana@gmail.com,"Jakarta Pusat","DKI Jakarta",Silver,2022-11-04,active
+CUS00642,"Pinky Kusuma",0827-1463-6463,pinky.kusuma@outlook.com,"Jakarta Pusat","DKI Jakarta",Silver,2021-05-25,active
+CUS00643,"Kiki Permata",,,"Jakarta Pusat","DKI Jakarta",Silver,2023-02-04,active
+CUS00644,"Kiki Dalimunthe",0888-9989-4719,kiki.dalimunthe@email.com,"Jakarta Pusat","DKI Jakarta",Regular,2024-01-06,active
+CUS00645,"Arief Irawan",0858-1595-2120,,"Jakarta Pusat","DKI Jakarta",Gold,2019-04-08,active
+CUS00646,"Dewi Fauzi",0821-8336-9039,dewi.fauzi@yahoo.com,"Jakarta Pusat","DKI Jakarta",Regular,2025-07-04,active
+CUS00647,"Rio Pratama",0880-7379-1851,,"Jakarta Pusat","DKI Jakarta",Regular,2023-09-02,active
+CUS00648,"Reza Harahap",,reza.harahap@outlook.com,"Jakarta Pusat","DKI Jakarta",Silver,2020-07-01,active
+CUS00649,"Nina Lestari",,,"Jakarta Pusat","DKI Jakarta",Regular,2024-12-26,inactive
+CUS00650,"Yusuf Siregar",,yusuf.siregar@outlook.com,"Jakarta Pusat","DKI Jakarta",Regular,2024-05-23,active
+CUS00651,"Firman Harahap",0861-4445-6318,firman.harahap@email.com,"Jakarta Pusat","DKI Jakarta",Regular,2022-01-10,active
+CUS00652,"Winda Setiawan",0863-1132-7619,,"Jakarta Pusat","DKI Jakarta",Regular,2019-01-24,active
+CUS00653,"Agus Rahmawati",0898-2813-2961,agus.rahmawati@yahoo.com,"Jakarta Pusat","DKI Jakarta",Regular,2021-01-08,active
+CUS00654,"Wulan Nasution",0837-8104-6620,,"Jakarta Pusat","DKI Jakarta",Platinum,2019-05-11,active
+CUS00655,"Mira Purnomo",,,"Jakarta Pusat","DKI Jakarta",Silver,2024-12-08,active
+CUS00656,"Hendra Basuki",,hendra.basuki@gmail.com,"Jakarta Pusat","DKI Jakarta",Regular,2025-07-21,active
+CUS00657,"Hafiz Permata",0887-3414-2989,,"Jakarta Pusat","DKI Jakarta",Regular,2023-08-24,active
+CUS00658,"Siti Pertiwi",0862-5700-5750,siti.pertiwi@email.com,"Jakarta Pusat","DKI Jakarta",Gold,2022-08-28,active
+CUS00659,"Gita Yulianti",0817-8523-6561,gita.yulianti@gmail.com,"Jakarta Pusat","DKI Jakarta",Regular,2024-04-09,active
+CUS00660,"Tiara Arifin",0861-8869-6948,,"Jakarta Pusat","DKI Jakarta",Regular,2023-08-01,active
+CUS00661,"Sinta Basuki",,,"Jakarta Pusat","DKI Jakarta",Regular,2022-01-11,active
+CUS00662,"Galih Irawan",0818-3528-4518,,"Jakarta Pusat","DKI Jakarta",Gold,2021-05-25,active
+CUS00663,"Hendra Napitupulu",0838-8682-3493,,"Jakarta Pusat","DKI Jakarta",Gold,2022-04-23,active
+CUS00664,"Anggi Mardiana",0896-6387-9488,anggi.mardiana@yahoo.com,"Jakarta Pusat","DKI Jakarta",Platinum,2024-07-11,active
+CUS00665,"Dani Putri",0881-9111-4379,dani.putri@outlook.com,"Jakarta Pusat","DKI Jakarta",Silver,2024-11-23,active
+CUS00666,"Hafiz Mardiana",,,"Jakarta Pusat","DKI Jakarta",Regular,2024-02-12,active
+CUS00667,"Novi Putri",0878-3444-2769,novi.putri@email.com,"Jakarta Pusat","DKI Jakarta",Regular,2022-05-02,active
+CUS00668,"Reza Marlina",,,"Jakarta Pusat","DKI Jakarta",Regular,2025-09-04,inactive
+CUS00669,"Oka Saputra",,,"Jakarta Pusat","DKI Jakarta",Regular,2023-11-02,active
+CUS00670,"Ratna Marlina",0882-4796-5965,ratna.marlina@gmail.com,"Jakarta Pusat","DKI Jakarta",Regular,2024-03-22,inactive
+CUS00671,"Andi Nasution",,andi.nasution@gmail.com,"Jakarta Pusat","DKI Jakarta",Silver,2022-04-10,inactive
+CUS00672,"Indah Prasetyo",0851-9200-1586,indah.prasetyo@yahoo.com,"Jakarta Pusat","DKI Jakarta",Platinum,2024-05-03,active
+CUS00673,"Fitri Marlina",0841-5977-4017,fitri.marlina@yahoo.com,"Jakarta Pusat","DKI Jakarta",Gold,2021-09-01,active
+CUS00674,"Winda Mardiana",0819-7164-8467,winda.mardiana@gmail.com,"Jakarta Pusat","DKI Jakarta",Regular,2023-07-19,inactive
+CUS00675,"Kartika Wibowo",0850-8191-7895,kartika.wibowo@gmail.com,"Jakarta Pusat","DKI Jakarta",Silver,2024-01-13,active
+CUS00676,"Anggi Wibowo",0830-1400-2862,,"Jakarta Pusat","DKI Jakarta",Regular,2024-09-08,active
+CUS00677,"Vina Fauzi",0889-1273-7174,vina.fauzi@outlook.com,"Jakarta Pusat","DKI Jakarta",Gold,2024-11-08,active
+CUS00678,"Anggi Permata",0839-7059-4502,anggi.permata@outlook.com,"Jakarta Pusat","DKI Jakarta",Regular,2023-06-13,active
+CUS00679,"Aji Fitriani",0875-5841-7069,aji.fitriani@email.com,"Jakarta Pusat","DKI Jakarta",Regular,2024-04-25,active
+CUS00680,"Evi Wulandari",0840-8110-9613,evi.wulandari@email.com,"Jakarta Pusat","DKI Jakarta",Silver,2023-11-18,active
+CUS00681,"Ratna Hidayat",0859-3196-3941,,"Jakarta Pusat","DKI Jakarta",Regular,2019-05-17,active
+CUS00682,"Arief Irawan",0862-4130-5752,arief.irawan@gmail.com,"Jakarta Pusat","DKI Jakarta",Silver,2024-09-14,active
+CUS00683,"Dina Siregar",0872-6994-1438,,"Jakarta Pusat","DKI Jakarta",Silver,2022-03-03,active
+CUS00684,"Rian Astuti",0885-9975-2891,,"Jakarta Pusat","DKI Jakarta",Silver,2020-12-20,active
+CUS00685,"Wahyu Rahmawati",0872-7767-8775,,"Jakarta Pusat","DKI Jakarta",Regular,2019-11-15,active
+CUS00686,"Nando Prasetyo",0865-2482-4557,nando.prasetyo@email.com,"Jakarta Pusat","DKI Jakarta",Silver,2023-10-26,active
+CUS00687,"Laras Astuti",0829-2738-1046,laras.astuti@outlook.com,"Jakarta Pusat","DKI Jakarta",Regular,2021-03-10,active
+CUS00688,"Yusuf Astuti",0853-3810-3855,,"Jakarta Pusat","DKI Jakarta",Silver,2023-06-16,active
+CUS00689,"Adit Wahyuni",,adit.wahyuni@email.com,"Jakarta Pusat","DKI Jakarta",Gold,2021-11-09,active
+CUS00690,"Aji Susanti",0892-3784-8984,aji.susanti@email.com,"Jakarta Pusat","DKI Jakarta",Regular,2025-04-17,active
+CUS00691,"Siti Rahmawati",0895-8787-3437,,"Jakarta Pusat","DKI Jakarta",Silver,2024-11-03,inactive
+CUS00692,"Cahyo Wulandari",,cahyo.wulandari@yahoo.com,"Jakarta Pusat","DKI Jakarta",Regular,2024-10-27,active
+CUS00693,"Dimas Yulianti",0854-5353-5348,dimas.yulianti@yahoo.com,"Jakarta Pusat","DKI Jakarta",Regular,2021-04-17,active
+CUS00694,"Rina Wijaya",0814-9535-4465,rina.wijaya@gmail.com,"Jakarta Pusat","DKI Jakarta",Platinum,2024-02-24,active
+CUS00695,"Rudi Irawan",0871-6598-1467,,"Jakarta Pusat","DKI Jakarta",Regular,2025-02-03,active
+CUS00696,"Reza Basuki",0819-1984-4192,,"Jakarta Pusat","DKI Jakarta",Regular,2021-10-24,active
+CUS00697,"Aji Pratama",0870-9565-4220,,"Jakarta Pusat","DKI Jakarta",Regular,2022-05-22,active
+CUS00698,"Nando Fitriani",,nando.fitriani@gmail.com,"Jakarta Pusat","DKI Jakarta",Gold,2024-08-15,active
+CUS00699,"Andi Astuti",0810-1634-9768,andi.astuti@yahoo.com,"Jakarta Pusat","DKI Jakarta",Gold,2019-08-14,active
+CUS00700,"Diah Mardiana",0830-1610-2109,diah.mardiana@yahoo.com,"Jakarta Pusat","DKI Jakarta",Regular,2023-07-03,active
+CUS00701,"Yesi Napitupulu",0812-5909-3354,yesi.napitupulu@outlook.com,"Jakarta Pusat","DKI Jakarta",Silver,2023-05-05,active
+CUS00702,"Raka Suryana",0891-4193-7719,,"Jakarta Pusat","DKI Jakarta",Regular,2022-08-11,active
+CUS00703,"Bambang Manurung",,,"Jakarta Pusat","DKI Jakarta",Silver,2023-05-25,active
+CUS00704,"Diah Setiawan",0820-8374-2921,,"Jakarta Pusat","DKI Jakarta",Regular,2024-01-13,inactive
+CUS00705,"Arief Prasetyo",0841-4778-8005,arief.prasetyo@email.com,"Jakarta Pusat","DKI Jakarta",Regular,2022-01-15,active
+CUS00706,"Shelly Haryanto",0897-7686-1372,shelly.haryanto@email.com,"Jakarta Pusat","DKI Jakarta",Gold,2022-12-25,active
+CUS00707,"Gilang Harahap",0837-7460-2102,gilang.harahap@yahoo.com,"Jakarta Pusat","DKI Jakarta",Regular,2024-08-08,active
+CUS00708,"Raka Situmorang",0819-3595-6202,,"Jakarta Pusat","DKI Jakarta",Silver,2022-04-12,active
+CUS00709,"Kartika Fitriani",0875-4849-9132,kartika.fitriani@gmail.com,"Jakarta Pusat","DKI Jakarta",Silver,2024-04-12,active
+CUS00710,"Winda Ramadhan",,winda.ramadhan@gmail.com,"Jakarta Pusat","DKI Jakarta",Gold,2024-11-25,active
+CUS00711,"Rama Sari",0814-7119-5188,rama.sari@yahoo.com,"Jakarta Pusat","DKI Jakarta",Regular,2024-05-23,active
+CUS00712,"Rama Permata",0840-2812-6691,,"Jakarta Pusat","DKI Jakarta",Gold,2021-06-07,active
+CUS00713,"Wulan Purnomo",0889-7241-2226,wulan.purnomo@outlook.com,"Jakarta Pusat","DKI Jakarta",Silver,2021-11-08,active
+CUS00714,"Fahmi Wijaya",,,"Jakarta Pusat","DKI Jakarta",Gold,2022-06-14,inactive
+CUS00715,"Dinda Herman",0871-8414-1504,dinda.herman@outlook.com,"Jakarta Pusat","DKI Jakarta",Regular,2024-09-05,active
+CUS00716,"Doni Nugroho",0864-1890-9506,doni.nugroho@yahoo.com,"Jakarta Pusat","DKI Jakarta",Platinum,2020-11-11,active
+CUS00717,"Gilang Pratama",,,"Jakarta Pusat","DKI Jakarta",Regular,2021-01-25,active
+CUS00718,"Raka Fitriani",,raka.fitriani@yahoo.com,"Jakarta Pusat","DKI Jakarta",Silver,2023-11-09,active
+CUS00719,"Winda Novianti",0839-5869-6731,winda.novianti@outlook.com,"Jakarta Pusat","DKI Jakarta",Regular,2024-09-22,inactive
+CUS00720,"Reza Nasution",0856-9169-3339,reza.nasution@yahoo.com,"Jakarta Pusat","DKI Jakarta",Regular,2024-12-25,active
+CUS00721,"Tegar Gunawan",0811-1708-9071,tegar.gunawan@yahoo.com,"Jakarta Pusat","DKI Jakarta",Silver,2022-08-06,active
+CUS00722,"Dian Herman",,,"Jakarta Pusat","DKI Jakarta",Regular,2023-09-12,active
+CUS00723,"Yogi Kusuma",0829-6189-5998,,"Jakarta Pusat","DKI Jakarta",Silver,2023-05-23,active
+CUS00724,"Yogi Suryana",,,"Jakarta Pusat","DKI Jakarta",Platinum,2022-11-09,active
+CUS00725,"Oka Utami",0878-7114-7449,oka.utami@gmail.com,"Jakarta Pusat","DKI Jakarta",Silver,2025-01-02,active
+CUS00726,"Weni Dalimunthe",0862-1186-8548,weni.dalimunthe@email.com,"Jakarta Pusat","DKI Jakarta",Platinum,2021-04-11,active
+CUS00727,"Dewi Gunawan",0886-6842-9693,,"Jakarta Pusat","DKI Jakarta",Silver,2022-02-25,active
+CUS00728,"Agus Utami",,agus.utami@email.com,"Jakarta Pusat","DKI Jakarta",Silver,2023-02-07,active
+CUS00729,"Tiara Putri",,,"Jakarta Pusat","DKI Jakarta",Silver,2025-05-10,active
+CUS00730,"Krisna Sari",0890-4767-1698,krisna.sari@yahoo.com,"Jakarta Pusat","DKI Jakarta",Silver,2021-02-13,active
+CUS00731,"Rani Setiawan",,rani.setiawan@outlook.com,"Jakarta Pusat","DKI Jakarta",Gold,2024-03-09,inactive
+CUS00732,"Ratna Wijaya",,,"Jakarta Pusat","DKI Jakarta",Regular,2020-07-18,active
+CUS00733,"Faisal Wulandari",0850-5340-1901,,"Jakarta Pusat","DKI Jakarta",Silver,2025-09-01,inactive
+CUS00734,"Hafiz Utami",0865-7383-5990,hafiz.utami@gmail.com,"Jakarta Pusat","DKI Jakarta",Regular,2022-03-02,active
+CUS00735,"Siti Marlina",0881-6582-8220,,"Jakarta Pusat","DKI Jakarta",Platinum,2023-09-07,active
+CUS00736,"Catur Prasetyo",0855-3064-2453,catur.prasetyo@yahoo.com,"Jakarta Pusat","DKI Jakarta",Regular,2019-12-28,active
+CUS00737,"Yogi Fauzi",0872-3010-4703,,"Jakarta Pusat","DKI Jakarta",Regular,2020-12-04,active
+CUS00738,"Shelly Herman",,,"Jakarta Pusat","DKI Jakarta",Platinum,2024-07-21,inactive
+CUS00739,"Novi Basuki",0896-1911-3725,novi.basuki@email.com,"Jakarta Selatan","DKI Jakarta",Gold,2023-01-19,active
+CUS00740,"Rio Putri",,rio.putri@yahoo.com,"Jakarta Selatan","DKI Jakarta",Regular,2022-02-27,active
+CUS00741,"Gita Fauzi",0851-5414-1999,,"Jakarta Selatan","DKI Jakarta",Regular,2022-01-05,active
+CUS00742,"Fitri Wijaya",0895-2347-5272,,"Jakarta Selatan","DKI Jakarta",Gold,2019-06-14,active
+CUS00743,"Firman Wibowo",0858-1676-6355,firman.wibowo@email.com,"Jakarta Selatan","DKI Jakarta",Regular,2019-05-10,active
+CUS00744,"Prima Dalimunthe",0885-5383-3744,prima.dalimunthe@outlook.com,"Jakarta Selatan","DKI Jakarta",Regular,2023-05-18,active
+CUS00745,"Vina Basuki",0862-9906-8337,vina.basuki@email.com,"Jakarta Selatan","DKI Jakarta",Gold,2024-05-01,active
+CUS00746,"Wulan Panggabean",0864-8329-9426,wulan.panggabean@gmail.com,"Jakarta Selatan","DKI Jakarta",Silver,2024-03-09,active
+CUS00747,"Arief Nasution",0870-9681-9871,arief.nasution@outlook.com,"Jakarta Selatan","DKI Jakarta",Regular,2023-07-06,inactive
+CUS00748,"Arif Rahmawati",0816-3522-7432,arif.rahmawati@yahoo.com,"Jakarta Selatan","DKI Jakarta",Regular,2024-09-27,active
+CUS00749,"Bayu Susilo",0882-5592-2565,bayu.susilo@email.com,"Jakarta Selatan","DKI Jakarta",Silver,2023-01-06,active
+CUS00750,"Aji Utami",0836-7689-4226,,"Jakarta Selatan","DKI Jakarta",Regular,2022-11-17,active
+CUS00751,"Bambang Purnomo",0819-3436-1322,bambang.purnomo@outlook.com,"Jakarta Selatan","DKI Jakarta",Regular,2022-01-01,active
+CUS00752,"Eko Situmorang",0866-3172-5776,eko.situmorang@email.com,"Jakarta Selatan","DKI Jakarta",Silver,2023-12-17,active
+CUS00753,"Cindy Harahap",0892-9280-5235,,"Jakarta Selatan","DKI Jakarta",Regular,2022-03-01,inactive
+CUS00754,"Rendra Novianti",0873-3562-7516,,"Jakarta Selatan","DKI Jakarta",Gold,2022-04-19,active
+CUS00755,"Dian Prasetyo",0873-8456-3880,dian.prasetyo@email.com,"Jakarta Selatan","DKI Jakarta",Silver,2021-08-03,active
+CUS00756,"Tari Simanjuntak",0867-5133-3144,tari.simanjuntak@gmail.com,"Jakarta Selatan","DKI Jakarta",Regular,2020-12-07,inactive
+CUS00757,"Cahyo Mardiana",,cahyo.mardiana@yahoo.com,"Jakarta Selatan","DKI Jakarta",Gold,2024-03-19,inactive
+CUS00758,"Weni Fitriani",0825-4901-1385,weni.fitriani@gmail.com,"Jakarta Selatan","DKI Jakarta",Regular,2024-08-08,active
+CUS00759,"Reza Susanti",0826-9917-8816,,"Jakarta Selatan","DKI Jakarta",Regular,2023-11-06,active
+CUS00760,"Diah Nugroho",0829-7274-9190,,"Jakarta Selatan","DKI Jakarta",Silver,2023-12-21,active
+CUS00761,"Kiki Mardiana",0822-7095-2856,,"Jakarta Selatan","DKI Jakarta",Silver,2023-03-12,active
+CUS00762,"Oka Setiawan",0817-8332-3814,oka.setiawan@email.com,"Jakarta Selatan","DKI Jakarta",Gold,2025-08-05,active
+CUS00763,"Nando Maulana",0820-6040-4880,,"Jakarta Selatan","DKI Jakarta",Regular,2019-05-18,active
+CUS00764,"Rio Kartika",0889-5932-8424,rio.kartika@gmail.com,"Jakarta Selatan","DKI Jakarta",Silver,2024-08-19,active
+CUS00765,"Agus Manurung",,,"Jakarta Selatan","DKI Jakarta",Silver,2024-03-10,active
+CUS00766,"Yusuf Herman",,yusuf.herman@outlook.com,"Jakarta Selatan","DKI Jakarta",Regular,2024-03-19,active
+CUS00767,"Anggi Sari",0885-8025-7256,anggi.sari@email.com,"Jakarta Selatan","DKI Jakarta",Regular,2022-11-26,inactive
+CUS00768,"Indah Susilo",0881-2208-2228,indah.susilo@gmail.com,"Jakarta Selatan","DKI Jakarta",Regular,2024-11-07,active
+CUS00769,"Laras Saputra",,laras.saputra@gmail.com,"Jakarta Selatan","DKI Jakarta",Gold,2024-10-23,active
+CUS00770,"Dina Manurung",0897-9986-7338,,"Jakarta Selatan","DKI Jakarta",Regular,2022-11-10,inactive
+CUS00771,"Sari Susanti",0839-9594-4701,,"Jakarta Selatan","DKI Jakarta",Platinum,2023-05-07,active
+CUS00772,"Tika Harahap",0840-5145-4943,tika.harahap@gmail.com,"Jakarta Selatan","DKI Jakarta",Regular,2021-02-10,inactive
+CUS00773,"Doni Mardiana",,,"Jakarta Selatan","DKI Jakarta",Silver,2024-05-14,active
+CUS00774,"Galih Wahyuni",0884-8500-4043,,"Jakarta Selatan","DKI Jakarta",Gold,2024-08-26,inactive
+CUS00775,"Rina Pratama",0875-9061-7448,rina.pratama@yahoo.com,"Jakarta Selatan","DKI Jakarta",Regular,2023-11-04,active
+CUS00776,"Fajar Basuki",0843-7590-4418,,"Jakarta Selatan","DKI Jakarta",Regular,2023-10-06,inactive
+CUS00777,"Citra Lestari",0865-4250-2808,,"Jakarta Selatan","DKI Jakarta",Gold,2023-01-01,active
+CUS00778,"Indah Wijaya",0820-9067-9659,,"Jakarta Selatan","DKI Jakarta",Gold,2023-04-10,inactive
+CUS00779,"Salma Fauzi",,salma.fauzi@yahoo.com,"Jakarta Selatan","DKI Jakarta",Platinum,2024-01-07,active
+CUS00780,"Krisna Wibowo",0835-7329-3134,krisna.wibowo@yahoo.com,"Jakarta Selatan","DKI Jakarta",Regular,2019-09-01,active
+CUS00781,"Ratna Irawan",0830-5936-9604,ratna.irawan@yahoo.com,"Jakarta Selatan","DKI Jakarta",Regular,2024-12-17,inactive
+CUS00782,"Putri Hidayat",,putri.hidayat@email.com,"Jakarta Selatan","DKI Jakarta",Regular,2022-04-12,active
+CUS00783,"Andi Wahyuni",,,"Jakarta Selatan","DKI Jakarta",Gold,2022-11-20,active
+CUS00784,"Hendra Handayani",0855-3496-6438,,"Jakarta Selatan","DKI Jakarta",Silver,2025-09-19,active
+CUS00785,"Vina Kusuma",0821-9510-7135,vina.kusuma@yahoo.com,"Jakarta Selatan","DKI Jakarta",Regular,2019-01-07,active
+CUS00786,"Aldo Basuki",0815-1735-8836,,"Jakarta Selatan","DKI Jakarta",Gold,2021-08-14,active
+CUS00787,"Reza Maulana",0874-3872-8599,reza.maulana@outlook.com,"Jakarta Selatan","DKI Jakarta",Platinum,2023-08-06,active
+CUS00788,"Mira Yulianti",0837-5176-1409,mira.yulianti@yahoo.com,"Jakarta Selatan","DKI Jakarta",Gold,2024-08-23,active
+CUS00789,"Ayu Harahap",0858-5088-9545,ayu.harahap@gmail.com,"Jakarta Selatan","DKI Jakarta",Regular,2022-03-03,active
+CUS00790,"Bagas Hartono",0851-8855-6931,,"Jakarta Selatan","DKI Jakarta",Regular,2019-02-13,active
+CUS00791,"Resty Andriani",0817-7029-1486,resty.andriani@gmail.com,"Jakarta Selatan","DKI Jakarta",Regular,2025-02-08,active
+CUS00792,"Dinda Kartika",0849-3392-9665,,"Jakarta Selatan","DKI Jakarta",Regular,2023-03-22,active
+CUS00793,"Weni Fauzi",,weni.fauzi@yahoo.com,"Jakarta Selatan","DKI Jakarta",Regular,2023-11-14,active
+CUS00794,"Ratna Lestari",0851-3096-2194,,"Jakarta Selatan","DKI Jakarta",Regular,2024-05-19,active
+CUS00795,"Aji Nasution",0863-8941-5398,aji.nasution@email.com,"Jakarta Selatan","DKI Jakarta",Gold,2025-11-08,active
+CUS00796,"Ratna Saputra",0812-7573-1164,ratna.saputra@gmail.com,"Jakarta Selatan","DKI Jakarta",Regular,2021-11-20,active
+CUS00797,"Kartika Ramadhan",0850-6289-5484,,"Jakarta Selatan","DKI Jakarta",Silver,2024-03-11,active
+CUS00798,"Faisal Sari",0836-6162-9610,,"Jakarta Selatan","DKI Jakarta",Regular,2022-07-19,active
+CUS00799,"Weni Astuti",0835-3960-1125,,"Jakarta Selatan","DKI Jakarta",Silver,2020-04-01,active
+CUS00800,"Oka Marlina",0863-7062-8312,oka.marlina@email.com,"Jakarta Selatan","DKI Jakarta",Regular,2025-11-20,inactive
+CUS00801,"Raka Andriani",0828-1890-8162,,"Jakarta Selatan","DKI Jakarta",Silver,2024-03-19,active
+CUS00802,"Hafiz Haryanto",0860-9090-3668,hafiz.haryanto@gmail.com,"Jakarta Selatan","DKI Jakarta",Regular,2024-04-20,active
+CUS00803,"Oka Pertiwi",0884-4509-6633,oka.pertiwi@email.com,"Jakarta Selatan","DKI Jakarta",Regular,2024-03-06,active
+CUS00804,"Fajar Manurung",,fajar.manurung@gmail.com,"Jakarta Selatan","DKI Jakarta",Silver,2023-10-11,active
+CUS00805,"Yoga Astuti",0858-5563-9932,,"Jakarta Selatan","DKI Jakarta",Regular,2023-11-28,inactive
+CUS00806,"Weni Kusuma",0871-3342-8393,weni.kusuma@outlook.com,"Jakarta Selatan","DKI Jakarta",Regular,2023-05-01,active
+CUS00807,"Dimas Wibowo",0850-9594-2013,,"Jakarta Selatan","DKI Jakarta",Gold,2021-05-22,active
+CUS00808,"Dinda Siregar",0829-3277-9812,,"Jakarta Selatan","DKI Jakarta",Silver,2025-02-02,inactive
+CUS00809,"Bagas Hidayat",0859-7195-2340,bagas.hidayat@outlook.com,"Jakarta Selatan","DKI Jakarta",Silver,2022-09-26,inactive
+CUS00810,"Bambang Hartono",,,"Jakarta Selatan","DKI Jakarta",Regular,2023-06-25,active
+CUS00811,"Lusi Irawan",0827-7800-3574,lusi.irawan@yahoo.com,"Jakarta Selatan","DKI Jakarta",Regular,2025-07-08,active
+CUS00812,"Aji Susilo",0876-9177-5342,,"Jakarta Selatan","DKI Jakarta",Silver,2021-08-13,active
+CUS00813,"Oka Arifin",0866-8674-5169,oka.arifin@email.com,"Jakarta Selatan","DKI Jakarta",Gold,2023-12-11,active
+CUS00814,"Winda Andriani",,winda.andriani@outlook.com,"Jakarta Selatan","DKI Jakarta",Gold,2021-02-06,active
+CUS00815,"Winda Wulandari",0822-5183-3779,winda.wulandari@yahoo.com,"Jakarta Selatan","DKI Jakarta",Regular,2024-10-10,inactive
+CUS00816,"Sari Lestari",0879-5129-9701,,"Jakarta Selatan","DKI Jakarta",Silver,2023-03-11,active
+CUS00817,"Adi Herman",,,"Jakarta Selatan","DKI Jakarta",Silver,2021-04-03,active
+CUS00818,"Mira Marlina",0878-6997-3067,,"Jakarta Selatan","DKI Jakarta",Gold,2024-02-17,active
+CUS00819,"Siti Permata",0831-8494-1360,,"Jakarta Selatan","DKI Jakarta",Regular,2025-04-15,active
+CUS00820,"Galih Hartono",0847-3701-6807,,"Jakarta Selatan","DKI Jakarta",Silver,2025-01-06,active
+CUS00821,"Citra Arifin",0872-7728-8942,citra.arifin@gmail.com,"Jakarta Selatan","DKI Jakarta",Regular,2024-02-06,active
+CUS00822,"Joko Wijaya",,joko.wijaya@gmail.com,"Jakarta Selatan","DKI Jakarta",Regular,2020-11-23,active
+CUS00823,"Bagas Kartika",0898-5383-9233,,"Jakarta Selatan","DKI Jakarta",Regular,2024-11-06,active
+CUS00824,"Adit Gunawan",0864-8242-6413,adit.gunawan@yahoo.com,"Jakarta Selatan","DKI Jakarta",Regular,2022-08-05,active
+CUS00825,"Tiara Panggabean",0837-8623-5365,,"Jakarta Selatan","DKI Jakarta",Regular,2022-01-27,active
+CUS00826,"Lina Setiawan",0854-5683-8370,,"Jakarta Selatan","DKI Jakarta",Platinum,2023-06-06,active
+CUS00827,"Hafiz Mardiana",0819-1888-4273,hafiz.mardiana@email.com,"Jakarta Selatan","DKI Jakarta",Gold,2020-06-02,active
+CUS00828,"Yoga Simanjuntak",0840-6162-8672,yoga.simanjuntak@gmail.com,"Jakarta Selatan","DKI Jakarta",Regular,2024-01-23,active
+CUS00829,"Dewi Ramadhan",,,"Jakarta Selatan","DKI Jakarta",Regular,2024-10-06,active
+CUS00830,"Evi Herman",0867-4946-1075,,"Jakarta Selatan","DKI Jakarta",Regular,2023-01-02,active
+CUS00831,"Pandu Dalimunthe",0832-6105-6682,pandu.dalimunthe@gmail.com,"Jakarta Selatan","DKI Jakarta",Regular,2024-11-18,active
+CUS00832,"Krisna Andriani",0881-8138-7467,,"Jakarta Selatan","DKI Jakarta",Silver,2025-05-16,active
+CUS00833,"Dina Siregar",0872-5667-9579,dina.siregar@gmail.com,"Jakarta Selatan","DKI Jakarta",Gold,2023-05-05,active
+CUS00834,"Putri Suryana",0882-7900-8371,,"Jakarta Selatan","DKI Jakarta",Gold,2024-04-07,active
+CUS00835,"Resty Lestari",,resty.lestari@email.com,"Jakarta Selatan","DKI Jakarta",Platinum,2024-05-15,inactive
+CUS00836,"Aldo Situmorang",0831-2582-5665,aldo.situmorang@yahoo.com,"Jakarta Selatan","DKI Jakarta",Silver,2022-01-22,active
+CUS00837,"Nisa Arifin",0897-1755-6458,nisa.arifin@yahoo.com,"Jakarta Selatan","DKI Jakarta",Silver,2022-11-20,active
+CUS00838,"Adit Basuki",,,"Jakarta Selatan","DKI Jakarta",Regular,2022-11-18,active
+CUS00839,"Arief Nugroho",0884-6451-3154,arief.nugroho@gmail.com,"Jakarta Selatan","DKI Jakarta",Regular,2023-03-01,active
+CUS00840,"Irfan Simanjuntak",0897-3903-7818,irfan.simanjuntak@yahoo.com,"Jakarta Selatan","DKI Jakarta",Gold,2023-11-09,inactive
+CUS00841,"Krisna Susanti",,,"Jakarta Selatan","DKI Jakarta",Regular,2025-11-25,active
+CUS00842,"Aji Prasetyo",0883-7420-1218,aji.prasetyo@gmail.com,"Jakarta Selatan","DKI Jakarta",Silver,2019-02-23,active
+CUS00843,"Salma Nasution",0841-4712-9627,,"Jakarta Selatan","DKI Jakarta",Silver,2025-01-19,active
+CUS00844,"Nadia Saputra",0852-4991-1373,,"Jakarta Selatan","DKI Jakarta",Regular,2025-07-17,active
+CUS00845,"Andi Kusuma",0834-6531-8649,,"Jakarta Selatan","DKI Jakarta",Regular,2021-10-28,active
+CUS00846,"Edo Dalimunthe",,edo.dalimunthe@email.com,"Jakarta Selatan","DKI Jakarta",Gold,2019-11-28,active
+CUS00847,"Nando Situmorang",0893-3340-6035,nando.situmorang@outlook.com,"Jakarta Selatan","DKI Jakarta",Gold,2023-09-14,active
+CUS00848,"Rama Maulana",,rama.maulana@gmail.com,"Jakarta Selatan","DKI Jakarta",Gold,2022-12-04,active
+CUS00849,"Irfan Haryanto",,,"Jakarta Selatan","DKI Jakarta",Silver,2024-01-18,active
+CUS00850,"Evi Arifin",0815-7499-1239,evi.arifin@gmail.com,"Jakarta Selatan","DKI Jakarta",Gold,2023-07-21,active
+CUS00851,"Nando Setiawan",0875-1970-3725,nando.setiawan@email.com,"Jakarta Selatan","DKI Jakarta",Platinum,2024-01-12,inactive
+CUS00852,"Galih Pratama",0868-8726-9243,galih.pratama@yahoo.com,"Jakarta Selatan","DKI Jakarta",Regular,2021-11-04,active
+CUS00853,"Eko Utami",,,"Jakarta Selatan","DKI Jakarta",Gold,2023-05-24,inactive
+CUS00854,"Yogi Andriani",0876-7844-8861,yogi.andriani@outlook.com,"Jakarta Selatan","DKI Jakarta",Silver,2022-10-20,active
+CUS00855,"Nisa Dalimunthe",0814-9245-3732,nisa.dalimunthe@yahoo.com,"Jakarta Selatan","DKI Jakarta",Regular,2024-05-28,active
+CUS00856,"Yusuf Utami",0883-2901-8887,,"Jakarta Selatan","DKI Jakarta",Silver,2021-09-10,active
+CUS00857,"Aji Susilo",0837-4652-9640,aji.susilo@gmail.com,"Jakarta Selatan","DKI Jakarta",Platinum,2023-06-15,active
+CUS00858,"Lusi Lestari",,,"Jakarta Selatan","DKI Jakarta",Regular,2025-06-28,active
+CUS00859,"Indah Fitriani",,,"Jakarta Selatan","DKI Jakarta",Regular,2024-05-17,inactive
+CUS00860,"Lusi Hartono",0848-4177-4414,lusi.hartono@email.com,"Jakarta Selatan","DKI Jakarta",Regular,2025-05-19,active
+CUS00861,"Agus Gunawan",0836-3661-4723,agus.gunawan@gmail.com,"Jakarta Selatan","DKI Jakarta",Regular,2019-11-05,active
+CUS00862,"Sari Hidayat",,,"Jakarta Selatan","DKI Jakarta",Gold,2024-08-21,active
+CUS00863,"Gilang Pratama",0895-3051-1030,gilang.pratama@email.com,"Jakarta Selatan","DKI Jakarta",Gold,2024-09-13,active
+CUS00864,"Bayu Handayani",0850-8513-3726,bayu.handayani@outlook.com,"Jakarta Selatan","DKI Jakarta",Regular,2024-12-03,active
+CUS00865,"Ayu Saputra",0849-6884-6833,,"Jakarta Selatan","DKI Jakarta",Regular,2019-12-07,active
+CUS00866,"Rara Panggabean",0898-4056-8972,rara.panggabean@email.com,"Jakarta Selatan","DKI Jakarta",Silver,2025-10-13,active
+CUS00867,"Rudi Siregar",0811-3624-9293,,"Jakarta Selatan","DKI Jakarta",Regular,2023-04-02,active
+CUS00868,"Dina Irawan",0829-5368-6500,dina.irawan@email.com,"Jakarta Selatan","DKI Jakarta",Silver,2024-08-02,active
+CUS00869,"Firman Wahyuni",0895-7048-2880,firman.wahyuni@outlook.com,"Jakarta Selatan","DKI Jakarta",Regular,2021-09-09,active
+CUS00870,"Resty Susilo",0876-3579-1886,,"Jakarta Selatan","DKI Jakarta",Regular,2024-12-05,inactive
+CUS00871,"Bella Rahmawati",0876-4666-3170,bella.rahmawati@email.com,"Jakarta Selatan","DKI Jakarta",Silver,2023-07-24,active
+CUS00872,"Dimas Santoso",0883-8230-3780,dimas.santoso@email.com,"Jakarta Selatan","DKI Jakarta",Regular,2019-04-27,active
+CUS00873,"Kiki Ramadhan",0898-5597-3382,,"Jakarta Selatan","DKI Jakarta",Platinum,2022-12-13,active
+CUS00874,"Nina Hidayat",0847-2454-4982,,"Jakarta Selatan","DKI Jakarta",Regular,2024-11-05,inactive
+CUS00875,"Laras Astuti",0830-7075-1775,laras.astuti@gmail.com,"Jakarta Selatan","DKI Jakarta",Regular,2023-02-03,active
+CUS00876,"Rian Sari",0811-8619-4263,rian.sari@gmail.com,"Jakarta Selatan","DKI Jakarta",Silver,2024-11-25,active
+CUS00877,"Rama Wibowo",0859-8544-6928,,"Jakarta Selatan","DKI Jakarta",Silver,2024-01-26,active
+CUS00878,"Weni Napitupulu",,weni.napitupulu@yahoo.com,"Jakarta Selatan","DKI Jakarta",Regular,2023-01-15,inactive
+CUS00879,"Sari Mardiana",0837-8555-5484,,"Jakarta Selatan","DKI Jakarta",Gold,2021-06-03,active
+CUS00880,"Winda Sari",0886-9328-5872,winda.sari@email.com,"Jakarta Selatan","DKI Jakarta",Platinum,2021-03-22,active
+CUS00881,"Irfan Siregar",0816-6801-5946,irfan.siregar@outlook.com,"Jakarta Selatan","DKI Jakarta",Regular,2019-09-07,active
+CUS00882,"Dimas Yulianti",0842-8951-6661,,"Jakarta Selatan","DKI Jakarta",Platinum,2023-04-15,active
+CUS00883,"Weni Setiawan",0825-1510-1507,weni.setiawan@yahoo.com,"Jakarta Selatan","DKI Jakarta",Platinum,2022-11-16,active
+CUS00884,"Sari Fauzi",0849-3123-3658,,"Jakarta Selatan","DKI Jakarta",Silver,2021-01-11,active
+CUS00885,"Citra Hidayat",0810-8062-2099,citra.hidayat@outlook.com,"Jakarta Selatan","DKI Jakarta",Regular,2024-05-18,inactive
+CUS00886,"Rina Hidayat",0829-5659-3974,,"Jakarta Selatan","DKI Jakarta",Gold,2023-07-02,active
+CUS00887,"Salma Saputra",,salma.saputra@gmail.com,"Jakarta Selatan","DKI Jakarta",Silver,2025-01-23,active
+CUS00888,"Indah Wahyuni",0819-6761-8192,indah.wahyuni@gmail.com,"Jakarta Selatan","DKI Jakarta",Silver,2022-05-22,inactive
+CUS00889,"Nando Kusuma",0846-6366-8324,nando.kusuma@outlook.com,"Jakarta Selatan","DKI Jakarta",Gold,2024-07-27,active
+CUS00890,"Lusi Wahyuni",0898-5859-3792,lusi.wahyuni@email.com,"Jakarta Selatan","DKI Jakarta",Platinum,2023-12-25,active
+CUS00891,"Wahyu Simanjuntak",0873-1513-7028,wahyu.simanjuntak@outlook.com,"Jakarta Selatan","DKI Jakarta",Silver,2023-12-21,active
+CUS00892,"Kartika Yulianti",0815-8739-7199,kartika.yulianti@email.com,"Jakarta Selatan","DKI Jakarta",Regular,2024-06-22,active
+CUS00893,"Putri Putri",0869-9396-9599,putri.putri@email.com,"Jakarta Selatan","DKI Jakarta",Platinum,2024-04-05,active
+CUS00894,"Mega Astuti",0860-6121-6868,,"Jakarta Selatan","DKI Jakarta",Regular,2021-01-06,active
+CUS00895,"Hafiz Novianti",,,"Jakarta Selatan","DKI Jakarta",Silver,2024-08-06,active
+CUS00896,"Kiki Pratama",0821-8590-7255,,"Jakarta Selatan","DKI Jakarta",Silver,2024-05-23,inactive
+CUS00897,"Dimas Sari",,dimas.sari@email.com,"Jakarta Selatan","DKI Jakarta",Gold,2022-08-21,inactive
+CUS00898,"Rama Prasetyo",0893-9365-4446,rama.prasetyo@yahoo.com,"Jakarta Selatan","DKI Jakarta",Platinum,2020-07-22,active
+CUS00899,"Wulan Suryana",0867-5273-7055,,"Jakarta Selatan","DKI Jakarta",Gold,2024-07-20,active
+CUS00900,"Mega Siregar",,mega.siregar@gmail.com,"Jakarta Selatan","DKI Jakarta",Regular,2025-06-16,inactive
+CUS00901,"Yoga Maulana",0896-8957-8190,yoga.maulana@email.com,"Jakarta Selatan","DKI Jakarta",Regular,2024-03-27,active
+CUS00902,"Wulan Hartono",0892-6604-6056,wulan.hartono@gmail.com,"Jakarta Selatan","DKI Jakarta",Silver,2022-01-18,active
+CUS00903,"Maya Harahap",0868-1367-5089,maya.harahap@yahoo.com,"Jakarta Selatan","DKI Jakarta",Regular,2024-12-05,active
+CUS00904,"Prima Lestari",0866-9445-1774,prima.lestari@gmail.com,"Jakarta Selatan","DKI Jakarta",Silver,2024-12-15,active
+CUS00905,"Dinda Napitupulu",0886-2437-7648,dinda.napitupulu@gmail.com,"Jakarta Selatan","DKI Jakarta",Silver,2025-06-09,inactive
+CUS00906,"Yoga Kartika",0869-4708-6297,,"Jakarta Selatan","DKI Jakarta",Regular,2024-01-16,active
+CUS00907,"Krisna Handayani",0882-1456-9434,,"Jakarta Selatan","DKI Jakarta",Silver,2023-01-23,active
+CUS00908,"Galih Santoso",0851-5413-5020,,"Jakarta Selatan","DKI Jakarta",Regular,2023-06-05,active
+CUS00909,"Pinky Wahyuni",0828-4573-8044,,"Jakarta Selatan","DKI Jakarta",Regular,2023-11-05,active
+CUS00910,"Cahyo Novianti",0820-2523-9835,,"Jakarta Selatan","DKI Jakarta",Regular,2021-11-09,active
+CUS00911,"Gilang Pertiwi",0842-9761-2182,,"Jakarta Selatan","DKI Jakarta",Regular,2020-08-08,inactive
+CUS00912,"Sinta Handayani",0872-3692-7720,sinta.handayani@yahoo.com,"Jakarta Selatan","DKI Jakarta",Gold,2022-07-01,active
+CUS00913,"Irfan Rahmawati",0850-3342-9178,,"Jakarta Selatan","DKI Jakarta",Regular,2024-03-03,active
+CUS00914,"Nando Novianti",0871-6284-8680,nando.novianti@outlook.com,"Jakarta Selatan","DKI Jakarta",Silver,2024-12-03,active
+CUS00915,"Mega Arifin",0860-8733-9469,,"Jakarta Selatan","DKI Jakarta",Regular,2023-06-10,active
+CUS00916,"Adi Setiawan",0884-5724-2941,,"Jakarta Selatan","DKI Jakarta",Gold,2023-06-11,active
+CUS00917,"Tari Pertiwi",0892-9520-5182,tari.pertiwi@email.com,"Jakarta Selatan","DKI Jakarta",Gold,2021-12-09,active
+CUS00918,"Wulan Susilo",0820-2914-3330,wulan.susilo@gmail.com,"Jakarta Selatan","DKI Jakarta",Silver,2022-02-22,active
+CUS00919,"Maya Andriani",0818-2649-2843,maya.andriani@email.com,"Jakarta Selatan","DKI Jakarta",Silver,2025-01-05,active
+CUS00920,"Ratna Basuki",0888-2864-1661,,"Jakarta Selatan","DKI Jakarta",Silver,2019-04-04,active
+CUS00921,"Dinda Lestari",0820-8489-7251,dinda.lestari@outlook.com,"Jakarta Selatan","DKI Jakarta",Silver,2019-10-04,inactive
+CUS00922,"Dimas Anggraini",0867-2782-1896,dimas.anggraini@gmail.com,"Jakarta Selatan","DKI Jakarta",Platinum,2022-11-20,active
+CUS00923,"Lusi Fauzi",0883-1530-1405,lusi.fauzi@outlook.com,"Jakarta Selatan","DKI Jakarta",Regular,2024-04-03,active
+CUS00924,"Lusi Yulianti",,lusi.yulianti@gmail.com,"Jakarta Selatan","DKI Jakarta",Regular,2023-04-17,active
+CUS00925,"Dewi Saputra",0830-9773-2795,,"Jakarta Selatan","DKI Jakarta",Platinum,2023-04-24,active
+CUS00926,"Rama Hartono",0858-1137-9239,rama.hartono@email.com,"Jakarta Selatan","DKI Jakarta",Platinum,2021-03-12,active
+CUS00927,"Dina Novianti",0860-9524-6365,,"Jakarta Selatan","DKI Jakarta",Regular,2025-06-14,active
+CUS00928,"Via Hidayat",0879-4439-8687,via.hidayat@yahoo.com,"Jakarta Selatan","DKI Jakarta",Regular,2023-02-11,active
+CUS00929,"Ratna Kusuma",,ratna.kusuma@gmail.com,"Jakarta Selatan","DKI Jakarta",Silver,2021-05-05,active
+CUS00930,"Diah Nugroho",0870-2290-4924,diah.nugroho@outlook.com,"Jakarta Selatan","DKI Jakarta",Regular,2022-09-14,inactive
+CUS00931,"Faisal Harahap",0880-9875-6447,faisal.harahap@outlook.com,"Jakarta Selatan","DKI Jakarta",Regular,2023-01-23,active
+CUS00932,"Shelly Fauzi",0894-2358-4122,shelly.fauzi@outlook.com,"Jakarta Selatan","DKI Jakarta",Platinum,2024-03-01,active
+CUS00933,"Tika Sari",0838-4643-2926,,"Jakarta Selatan","DKI Jakarta",Silver,2025-05-16,inactive
+CUS00934,"Firman Maulana",0869-1795-6654,firman.maulana@outlook.com,"Jakarta Selatan","DKI Jakarta",Regular,2024-07-04,inactive
+CUS00935,"Mira Panggabean",0890-8079-6433,,"Jakarta Selatan","DKI Jakarta",Regular,2024-09-19,active
+CUS00936,"Rendra Maulana",0835-6003-6508,rendra.maulana@yahoo.com,"Jakarta Selatan","DKI Jakarta",Regular,2023-10-16,active
+CUS00937,"Pinky Wibowo",0812-7894-3582,pinky.wibowo@email.com,"Jakarta Selatan","DKI Jakarta",Gold,2021-08-27,active
+CUS00938,"Vina Anggraini",0896-4943-1312,,"Jakarta Selatan","DKI Jakarta",Regular,2023-01-27,active
+CUS00939,"Arief Prasetyo",0863-1988-2938,arief.prasetyo@email.com,"Jakarta Selatan","DKI Jakarta",Regular,2022-12-11,active
+CUS00940,"Dani Putri",,,"Jakarta Selatan","DKI Jakarta",Platinum,2023-12-26,active
+CUS00941,"Mega Santoso",0871-5729-3890,mega.santoso@email.com,"Jakarta Selatan","DKI Jakarta",Gold,2024-07-20,active
+CUS00942,"Vina Wulandari",0813-9565-4097,vina.wulandari@gmail.com,"Jakarta Selatan","DKI Jakarta",Regular,2024-12-24,active
+CUS00943,"Doni Permata",0871-4990-3860,doni.permata@email.com,"Jakarta Selatan","DKI Jakarta",Silver,2023-01-26,inactive
+CUS00944,"Doni Mardiana",0849-7995-2871,doni.mardiana@outlook.com,"Jakarta Selatan","DKI Jakarta",Platinum,2021-07-15,active
+CUS00945,"Aldo Siregar",,aldo.siregar@yahoo.com,"Jakarta Selatan","DKI Jakarta",Silver,2024-03-27,active
+CUS00946,"Faisal Maulana",0873-3470-6122,,"Jakarta Selatan","DKI Jakarta",Regular,2022-04-02,active
+CUS00947,"Nina Purnomo",,nina.purnomo@yahoo.com,"Jakarta Selatan","DKI Jakarta",Regular,2024-10-14,active
+CUS00948,"Alfi Fitriani",,alfi.fitriani@gmail.com,"Jakarta Selatan","DKI Jakarta",Regular,2024-09-11,active
+CUS00949,"Krisna Napitupulu",,,"Jakarta Selatan","DKI Jakarta",Silver,2021-03-03,active
+CUS00950,"Firman Suryana",0886-7270-4013,firman.suryana@gmail.com,"Jakarta Selatan","DKI Jakarta",Regular,2022-09-03,inactive
+CUS00951,"Via Yulianti",0825-3512-4732,,"Jakarta Selatan","DKI Jakarta",Regular,2025-08-28,active
+CUS00952,"Rama Andriani",0873-6619-4533,rama.andriani@gmail.com,"Jakarta Selatan","DKI Jakarta",Platinum,2024-07-20,active
+CUS00953,"Fitri Anggraini",0885-3365-9213,fitri.anggraini@email.com,"Jakarta Selatan","DKI Jakarta",Regular,2024-11-19,active
+CUS00954,"Siti Purnomo",0830-7415-6890,siti.purnomo@email.com,"Jakarta Selatan","DKI Jakarta",Silver,2024-05-18,active
+CUS00955,"Catur Susilo",0865-6121-1808,catur.susilo@email.com,"Jakarta Selatan","DKI Jakarta",Gold,2025-01-19,active
+CUS00956,"Galih Siregar",0873-7517-1807,,"Jakarta Selatan","DKI Jakarta",Regular,2023-11-02,active
+CUS00957,"Dian Irawan",0891-9286-3598,dian.irawan@gmail.com,"Jakarta Selatan","DKI Jakarta",Gold,2021-05-17,active
+CUS00958,"Nisa Dalimunthe",0886-6774-9885,,"Jakarta Selatan","DKI Jakarta",Silver,2024-03-18,active
+CUS00959,"Rudi Gunawan",0825-8119-5622,rudi.gunawan@yahoo.com,"Jakarta Selatan","DKI Jakarta",Regular,2022-06-22,active
+CUS00960,"Hafiz Wulandari",0844-4442-2311,,"Jakarta Selatan","DKI Jakarta",Platinum,2023-08-06,active
+CUS00961,"Putri Lestari",,,"Jakarta Selatan","DKI Jakarta",Silver,2022-02-23,active
+CUS00962,"Edo Fitriani",,edo.fitriani@email.com,"Jakarta Selatan","DKI Jakarta",Silver,2024-05-25,active
+CUS00963,"Nina Handayani",0842-8484-5246,,"Jakarta Selatan","DKI Jakarta",Regular,2023-07-17,active
+CUS00964,"Lina Andriani",0827-3504-2289,lina.andriani@yahoo.com,"Jakarta Selatan","DKI Jakarta",Gold,2025-10-16,inactive
+CUS00965,"Putri Wulandari",0836-2764-4015,putri.wulandari@email.com,"Jakarta Selatan","DKI Jakarta",Platinum,2024-11-24,active
+CUS00966,"Adi Sihombing",0841-9655-4393,adi.sihombing@yahoo.com,"Jakarta Selatan","DKI Jakarta",Regular,2023-04-24,active
+CUS00967,"Tegar Fauzi",0857-3446-6642,,"Jakarta Selatan","DKI Jakarta",Silver,2021-05-08,inactive
+CUS00968,"Irfan Santoso",0866-4639-3808,,"Jakarta Selatan","DKI Jakarta",Regular,2024-06-25,active
+CUS00969,"Mira Rahmawati",,mira.rahmawati@email.com,"Jakarta Selatan","DKI Jakarta",Platinum,2023-07-20,active
+CUS00970,"Bayu Suryana",0851-3420-8017,bayu.suryana@email.com,"Jakarta Selatan","DKI Jakarta",Silver,2022-02-05,inactive
+CUS00971,"Mega Panggabean",,mega.panggabean@yahoo.com,"Jakarta Selatan","DKI Jakarta",Regular,2025-02-25,active
+CUS00972,"Weni Dalimunthe",0849-7822-8308,,"Jakarta Selatan","DKI Jakarta",Silver,2024-10-04,active
+CUS00973,"Fahmi Saputra",0850-2519-7922,,"Jakarta Selatan","DKI Jakarta",Regular,2023-09-28,active
+CUS00974,"Agus Kusuma",0856-4377-5616,agus.kusuma@yahoo.com,"Jakarta Selatan","DKI Jakarta",Regular,2025-07-27,active
+CUS00975,"Krisna Anggraini",0836-3553-8662,krisna.anggraini@gmail.com,"Jakarta Selatan","DKI Jakarta",Regular,2023-06-09,inactive
+CUS00976,"Hafiz Saputra",0854-5332-2223,,"Jakarta Selatan","DKI Jakarta",Gold,2021-03-09,active
+CUS00977,"Bayu Fitriani",0876-9255-3042,bayu.fitriani@email.com,"Jakarta Selatan","DKI Jakarta",Platinum,2023-06-04,active
+CUS00978,"Yogi Utami",0816-8952-2737,yogi.utami@email.com,"Jakarta Selatan","DKI Jakarta",Regular,2023-01-23,inactive
+CUS00979,"Maya Kusuma",,maya.kusuma@email.com,"Jakarta Selatan","DKI Jakarta",Regular,2022-03-03,active
+CUS00980,"Dimas Ramadhan",,,"Jakarta Selatan","DKI Jakarta",Silver,2021-05-26,active
+CUS00981,"Tika Wibowo",0839-1867-4150,tika.wibowo@yahoo.com,"Jakarta Selatan","DKI Jakarta",Silver,2022-06-09,active
+CUS00982,"Pinky Suryana",0849-1358-8758,pinky.suryana@yahoo.com,"Jakarta Selatan","DKI Jakarta",Regular,2024-01-15,active
+CUS00983,"Arief Hartono",0871-9033-1344,arief.hartono@email.com,"Jakarta Selatan","DKI Jakarta",Silver,2024-09-06,active
+CUS00984,"Anggi Pertiwi",0885-8504-2612,,"Jakarta Selatan","DKI Jakarta",Regular,2022-04-02,active
+CUS00985,"Arief Dalimunthe",0873-1497-8635,,"Jakarta Selatan","DKI Jakarta",Silver,2023-03-15,active
+CUS00986,"Intan Napitupulu",0833-5892-3842,,"Jakarta Selatan","DKI Jakarta",Regular,2025-11-22,active
+CUS00987,"Bagas Suryana",0870-7384-4250,,"Jakarta Selatan","DKI Jakarta",Silver,2023-10-01,inactive
+CUS00988,"Yesi Sari",0884-7681-5516,yesi.sari@outlook.com,"Jakarta Selatan","DKI Jakarta",Silver,2023-02-03,active
+CUS00989,"Bella Prasetyo",0839-9117-9465,,"Jakarta Selatan","DKI Jakarta",Silver,2021-12-09,active
+CUS00990,"Aji Herman",0888-2623-3100,,"Jakarta Selatan","DKI Jakarta",Regular,2021-02-22,active
+CUS00991,"Rian Utami",0892-5889-5968,,"Jakarta Selatan","DKI Jakarta",Regular,2023-10-22,inactive
+CUS00992,"Mega Napitupulu",0897-7402-8836,mega.napitupulu@outlook.com,"Jakarta Selatan","DKI Jakarta",Silver,2023-10-25,inactive
+CUS00993,"Bella Rahmawati",,bella.rahmawati@outlook.com,"Jakarta Selatan","DKI Jakarta",Silver,2023-03-22,active
+CUS00994,"Rian Gunawan",0851-3020-5066,rian.gunawan@gmail.com,"Jakarta Selatan","DKI Jakarta",Regular,2022-02-12,active
+CUS00995,"Rani Andriani",0883-7999-4282,rani.andriani@outlook.com,"Jakarta Selatan","DKI Jakarta",Silver,2022-06-06,active
+CUS00996,"Lina Wulandari",0881-6315-6493,lina.wulandari@yahoo.com,"Jakarta Selatan","DKI Jakarta",Gold,2021-06-02,active
+CUS00997,"Novi Arifin",0852-6345-4451,novi.arifin@yahoo.com,"Jakarta Selatan","DKI Jakarta",Gold,2023-05-07,active
+CUS00998,"Mira Marlina",0877-3233-1833,,"Jakarta Selatan","DKI Jakarta",Gold,2024-06-23,active
+CUS00999,"Dina Fitriani",0847-4189-3873,dina.fitriani@gmail.com,"Jakarta Selatan","DKI Jakarta",Platinum,2023-11-23,active
+CUS01000,"Cindy Kartika",,cindy.kartika@gmail.com,"Jakarta Selatan","DKI Jakarta",Regular,2024-05-16,active
+CUS01001,"Nina Panggabean",,,"Jakarta Selatan","DKI Jakarta",Regular,2024-10-28,active
+CUS01002,"Dian Marlina",0815-1672-8201,,"Jakarta Selatan","DKI Jakarta",Gold,2023-11-12,active
+CUS01003,"Pinky Wulandari",0856-3729-4771,,"Jakarta Selatan","DKI Jakarta",Regular,2022-10-06,active
+CUS01004,"Gilang Hidayat",0882-3843-1626,,"Jakarta Selatan","DKI Jakarta",Silver,2021-09-09,active
+CUS01005,"Hafiz Wahyuni",,hafiz.wahyuni@gmail.com,"Jakarta Selatan","DKI Jakarta",Gold,2024-11-10,active
+CUS01006,"Galih Herman",0816-4043-5372,galih.herman@yahoo.com,"Jakarta Selatan","DKI Jakarta",Gold,2023-05-05,active
+CUS01007,"Putri Siregar",0857-7157-3715,,"Jakarta Selatan","DKI Jakarta",Regular,2022-03-08,active
+CUS01008,"Catur Wijaya",0854-7919-9755,catur.wijaya@outlook.com,"Jakarta Selatan","DKI Jakarta",Silver,2024-03-22,active
+CUS01009,"Aldo Astuti",0846-3904-7388,aldo.astuti@gmail.com,"Jakarta Selatan","DKI Jakarta",Platinum,2021-03-02,active
+CUS01010,"Bayu Kartika",0889-1768-7887,,"Jakarta Selatan","DKI Jakarta",Regular,2023-05-13,active
+CUS01011,"Siti Marlina",0886-3786-9247,,"Jakarta Selatan","DKI Jakarta",Silver,2024-06-25,active
+CUS01012,"Dimas Utami",0835-2491-6280,,"Jakarta Selatan","DKI Jakarta",Regular,2023-02-24,active
+CUS01013,"Rina Arifin",,,"Jakarta Selatan","DKI Jakarta",Regular,2020-08-28,active
+CUS01014,"Rizky Permata",0833-3611-2701,rizky.permata@outlook.com,"Jakarta Selatan","DKI Jakarta",Regular,2020-07-05,active
+CUS01015,"Bambang Pratama",,bambang.pratama@outlook.com,"Jakarta Selatan","DKI Jakarta",Platinum,2022-01-05,inactive
+CUS01016,"Adi Basuki",0859-4900-9805,,"Jakarta Selatan","DKI Jakarta",Regular,2025-01-04,active
+CUS01017,"Gilang Lestari",0846-1493-8451,gilang.lestari@outlook.com,"Jakarta Selatan","DKI Jakarta",Silver,2024-02-06,active
+CUS01018,"Edo Pratama",0884-3419-8656,edo.pratama@yahoo.com,"Jakarta Selatan","DKI Jakarta",Regular,2023-08-02,active
+CUS01019,"Maya Lestari",0823-9111-5392,,"Jakarta Selatan","DKI Jakarta",Silver,2024-12-06,active
+CUS01020,"Yuni Gunawan",0895-4561-3098,,"Jakarta Selatan","DKI Jakarta",Platinum,2022-05-21,active
+CUS01021,"Fahmi Santoso",0878-3226-4552,,"Jakarta Selatan","DKI Jakarta",Platinum,2021-05-19,active
+CUS01022,"Via Kartika",0843-5389-9237,via.kartika@yahoo.com,"Jakarta Selatan","DKI Jakarta",Platinum,2023-07-22,active
+CUS01023,"Ayu Herman",0855-7476-4639,,"Jakarta Selatan","DKI Jakarta",Silver,2024-11-18,active
+CUS01024,"Nadia Purnomo",0895-8558-3527,nadia.purnomo@outlook.com,"Jakarta Selatan","DKI Jakarta",Regular,2024-02-14,active
+CUS01025,"Dewi Kusuma",0845-3136-5286,,"Jakarta Selatan","DKI Jakarta",Regular,2021-12-19,active
+CUS01026,"Arief Susilo",,arief.susilo@yahoo.com,"Jakarta Selatan","DKI Jakarta",Gold,2022-08-23,inactive
+CUS01027,"Joko Fauzi",0890-3950-1271,joko.fauzi@yahoo.com,"Jakarta Selatan","DKI Jakarta",Regular,2024-06-01,active
+CUS01028,"Evi Ramadhan",0815-4390-8910,evi.ramadhan@gmail.com,"Jakarta Selatan","DKI Jakarta",Regular,2023-02-08,active
+CUS01029,"Aldo Setiawan",,aldo.setiawan@gmail.com,"Jakarta Selatan","DKI Jakarta",Silver,2025-11-02,active
+CUS01030,"Maya Setiawan",0847-5714-1546,,"Jakarta Selatan","DKI Jakarta",Platinum,2024-09-23,active
+CUS01031,"Sinta Simanjuntak",,sinta.simanjuntak@gmail.com,"Jakarta Selatan","DKI Jakarta",Regular,2023-10-22,active
+CUS01032,"Wulan Irawan",0832-4881-6103,,"Jakarta Selatan","DKI Jakarta",Regular,2023-02-22,active
+CUS01033,"Firman Anggraini",0865-2850-4574,firman.anggraini@outlook.com,"Jakarta Selatan","DKI Jakarta",Regular,2021-04-21,active
+CUS01034,"Kiki Herman",0883-5118-3901,kiki.herman@yahoo.com,"Jakarta Selatan","DKI Jakarta",Silver,2023-07-09,active
+CUS01035,"Nadia Andriani",0819-2253-4890,nadia.andriani@email.com,"Jakarta Selatan","DKI Jakarta",Silver,2025-05-06,active
+CUS01036,"Weni Astuti",0892-7427-8522,,"Jakarta Selatan","DKI Jakarta",Silver,2019-09-13,inactive
+CUS01037,"Anggi Arifin",0824-7272-1973,anggi.arifin@gmail.com,"Jakarta Selatan","DKI Jakarta",Platinum,2023-03-08,active
+CUS01038,"Resty Situmorang",0885-1700-2184,,"Jakarta Selatan","DKI Jakarta",Regular,2022-07-23,active
+CUS01039,"Nina Arifin",0842-4802-7161,nina.arifin@email.com,"Jakarta Selatan","DKI Jakarta",Regular,2022-04-08,active
+CUS01040,"Vina Sihombing",0811-7744-4864,vina.sihombing@email.com,"Jakarta Selatan","DKI Jakarta",Silver,2023-08-10,inactive
+CUS01041,"Bayu Astuti",0866-9123-6895,bayu.astuti@yahoo.com,"Jakarta Selatan","DKI Jakarta",Silver,2022-06-23,active
+CUS01042,"Dani Arifin",0861-8255-4794,,"Jakarta Selatan","DKI Jakarta",Silver,2024-10-11,inactive
+CUS01043,"Lina Pratama",,,"Jakarta Selatan","DKI Jakarta",Gold,2022-12-17,active
+CUS01044,"Bambang Prasetyo",0845-8922-3105,bambang.prasetyo@yahoo.com,"Jakarta Selatan","DKI Jakarta",Regular,2023-12-27,active
+CUS01045,"Pandu Mardiana",,pandu.mardiana@yahoo.com,"Jakarta Selatan","DKI Jakarta",Gold,2025-07-22,active
+CUS01046,"Bella Dalimunthe",0881-2210-3621,bella.dalimunthe@yahoo.com,"Jakarta Selatan","DKI Jakarta",Regular,2023-03-01,active
+CUS01047,"Vina Santoso",0856-7679-5948,vina.santoso@gmail.com,"Jakarta Selatan","DKI Jakarta",Regular,2021-06-07,active
+CUS01048,"Oka Kartika",0884-8509-3614,oka.kartika@yahoo.com,"Jakarta Selatan","DKI Jakarta",Gold,2023-04-01,active
+CUS01049,"Nisa Handayani",0864-8871-5372,nisa.handayani@yahoo.com,"Jakarta Selatan","DKI Jakarta",Silver,2022-03-25,active
+CUS01050,"Tari Susilo",0870-1537-8442,,"Jakarta Selatan","DKI Jakarta",Gold,2021-05-21,active
+CUS01051,"Edo Putri",,edo.putri@yahoo.com,"Jakarta Selatan","DKI Jakarta",Silver,2023-11-18,active
+CUS01052,"Dinda Arifin",0838-9810-9628,dinda.arifin@outlook.com,"Jakarta Selatan","DKI Jakarta",Regular,2022-09-23,active
+CUS01053,"Rani Susilo",,,"Jakarta Selatan","DKI Jakarta",Platinum,2021-02-06,active
+CUS01054,"Krisna Wahyuni",,krisna.wahyuni@outlook.com,"Jakarta Selatan","DKI Jakarta",Regular,2024-07-11,active
+CUS01055,"Vina Haryanto",0882-3874-3831,,"Jakarta Selatan","DKI Jakarta",Regular,2019-10-01,inactive
+CUS01056,"Fajar Hidayat",0864-9576-4426,fajar.hidayat@yahoo.com,"Jakarta Selatan","DKI Jakarta",Silver,2019-04-01,active
+CUS01057,"Tiara Lestari",0867-2084-4874,tiara.lestari@email.com,"Jakarta Selatan","DKI Jakarta",Silver,2023-08-26,active
+CUS01058,"Dina Saputra",,dina.saputra@outlook.com,"Jakarta Selatan","DKI Jakarta",Platinum,2021-08-06,inactive
+CUS01059,"Ratna Nugroho",0877-5585-9729,ratna.nugroho@yahoo.com,"Jakarta Selatan","DKI Jakarta",Silver,2023-08-20,active
+CUS01060,"Hafiz Novianti",0868-9346-6253,hafiz.novianti@yahoo.com,"Jakarta Selatan","DKI Jakarta",Silver,2023-02-03,active
+CUS01061,"Agus Gunawan",0856-2888-7004,,"Jakarta Selatan","DKI Jakarta",Regular,2023-02-21,active
+CUS01062,"Citra Permata",0866-5109-3098,citra.permata@gmail.com,"Jakarta Selatan","DKI Jakarta",Regular,2020-09-18,active
+CUS01063,"Catur Rahmawati",0838-4584-8849,catur.rahmawati@gmail.com,"Jakarta Selatan","DKI Jakarta",Regular,2022-06-01,active
+CUS01064,"Faisal Sihombing",,faisal.sihombing@gmail.com,"Jakarta Selatan","DKI Jakarta",Regular,2019-01-01,inactive
+CUS01065,"Bima Susanti",0871-4138-7967,,"Jakarta Selatan","DKI Jakarta",Silver,2019-08-20,inactive
+CUS01066,"Mira Nasution",0815-1192-3551,,"Jakarta Selatan","DKI Jakarta",Regular,2022-10-14,active
+CUS01067,"Yusuf Kartika",0859-5830-6194,yusuf.kartika@yahoo.com,"Jakarta Selatan","DKI Jakarta",Silver,2022-07-26,active
+CUS01068,"Weni Nasution",,weni.nasution@email.com,"Jakarta Selatan","DKI Jakarta",Regular,2020-05-19,active
+CUS01069,"Nina Wahyuni",0896-6973-7055,,"Jakarta Selatan","DKI Jakarta",Regular,2022-04-03,active
+CUS01070,"Arief Pratama",0858-3092-5593,,"Jakarta Selatan","DKI Jakarta",Silver,2022-02-05,active
+CUS01071,"Bagas Kusuma",0897-5170-2522,,"Jakarta Selatan","DKI Jakarta",Silver,2022-12-11,inactive
+CUS01072,"Evi Napitupulu",0865-1260-5859,,"Jakarta Selatan","DKI Jakarta",Regular,2024-06-16,active
+CUS01073,"Kartika Mardiana",0814-1201-9101,,"Jakarta Selatan","DKI Jakarta",Regular,2022-11-08,active
+CUS01074,"Fajar Nugroho",,fajar.nugroho@gmail.com,"Jakarta Selatan","DKI Jakarta",Silver,2021-11-25,active
+CUS01075,"Fitri Herman",0843-7887-5116,fitri.herman@email.com,"Jakarta Selatan","DKI Jakarta",Regular,2025-01-02,active
+CUS01076,"Kartika Wibowo",0848-3943-4483,kartika.wibowo@yahoo.com,"Jakarta Selatan","DKI Jakarta",Platinum,2022-07-16,active
+CUS01077,"Kiki Santoso",0898-9484-4076,kiki.santoso@yahoo.com,"Jakarta Selatan","DKI Jakarta",Regular,2024-11-09,active
+CUS01078,"Weni Ramadhan",0825-9205-9826,weni.ramadhan@outlook.com,"Jakarta Selatan","DKI Jakarta",Silver,2025-06-21,active
+CUS01079,"Catur Handayani",,catur.handayani@email.com,"Jakarta Selatan","DKI Jakarta",Gold,2019-10-10,active
+CUS01080,"Dian Pertiwi",0877-1661-8012,dian.pertiwi@gmail.com,"Jakarta Selatan","DKI Jakarta",Regular,2024-08-11,active
+CUS01081,"Prima Handayani",0871-2863-5359,prima.handayani@outlook.com,"Jakarta Selatan","DKI Jakarta",Regular,2023-08-12,active
+CUS01082,"Salma Wijaya",0842-5019-1521,salma.wijaya@gmail.com,"Jakarta Selatan","DKI Jakarta",Gold,2024-02-03,active
+CUS01083,"Tegar Utami",,tegar.utami@yahoo.com,"Jakarta Selatan","DKI Jakarta",Silver,2022-12-11,active
+CUS01084,"Alfi Utami",0842-8765-6716,alfi.utami@yahoo.com,"Jakarta Selatan","DKI Jakarta",Regular,2023-09-12,active
+CUS01085,"Vina Gunawan",0837-2851-1948,vina.gunawan@yahoo.com,"Jakarta Selatan","DKI Jakarta",Regular,2022-09-16,active
+CUS01086,"Pandu Basuki",,pandu.basuki@yahoo.com,"Jakarta Selatan","DKI Jakarta",Gold,2023-02-24,active
+CUS01087,"Sinta Lestari",0866-8301-1485,,"Jakarta Selatan","DKI Jakarta",Silver,2021-03-26,active
+CUS01088,"Oka Permata",0850-5959-8689,,"Jakarta Selatan","DKI Jakarta",Regular,2019-07-21,active
+CUS01089,"Citra Santoso",0861-9094-3429,citra.santoso@yahoo.com,"Jakarta Selatan","DKI Jakarta",Platinum,2025-10-08,active
+CUS01090,"Kartika Ramadhan",0812-6091-8085,,"Jakarta Selatan","DKI Jakarta",Regular,2021-02-25,active
+CUS01091,"Yusuf Siregar",0886-3043-9232,yusuf.siregar@email.com,"Jakarta Selatan","DKI Jakarta",Silver,2024-03-27,active
+CUS01092,"Krisna Siregar",0836-7105-3444,,"Jakarta Selatan","DKI Jakarta",Gold,2020-04-01,inactive
+CUS01093,"Adi Kusuma",0847-5034-1311,,"Jakarta Selatan","DKI Jakarta",Regular,2024-02-01,inactive
+CUS01094,"Rudi Marlina",0835-3666-8074,,"Jakarta Selatan","DKI Jakarta",Regular,2023-10-27,active
+CUS01095,"Prima Suryana",0879-2972-6466,prima.suryana@email.com,"Jakarta Selatan","DKI Jakarta",Regular,2023-06-11,active
+CUS01096,"Dani Wibowo",0813-2870-3453,,"Jakarta Selatan","DKI Jakarta",Regular,2022-10-19,active
+CUS01097,"Nadia Haryanto",0862-4912-5258,,"Jakarta Selatan","DKI Jakarta",Regular,2022-09-16,active
+CUS01098,"Tari Harahap",,,"Jakarta Selatan","DKI Jakarta",Platinum,2024-07-19,active
+CUS01099,"Wulan Gunawan",0869-6684-4917,wulan.gunawan@email.com,"Jakarta Selatan","DKI Jakarta",Regular,2023-10-13,active
+CUS01100,"Fajar Sihombing",,fajar.sihombing@email.com,"Jakarta Selatan","DKI Jakarta",Silver,2022-06-20,active
+CUS01101,"Yogi Susilo",0863-9330-7725,,"Jakarta Selatan","DKI Jakarta",Silver,2021-03-24,active
+CUS01102,"Faisal Wijaya",0896-7182-9981,faisal.wijaya@email.com,"Jakarta Selatan","DKI Jakarta",Regular,2022-01-24,active
+CUS01103,"Dina Wibowo",0839-9325-8919,dina.wibowo@outlook.com,"Jakarta Selatan","DKI Jakarta",Regular,2023-02-23,active
+CUS01104,"Arif Maulana",0894-1535-2583,arif.maulana@email.com,"Jakarta Selatan","DKI Jakarta",Regular,2021-06-10,active
+CUS01105,"Fitri Kusuma",0862-1654-3104,fitri.kusuma@outlook.com,"Jakarta Selatan","DKI Jakarta",Regular,2025-12-17,active
+CUS01106,"Firman Andriani",0862-2622-1923,,"Jakarta Selatan","DKI Jakarta",Regular,2024-12-19,active
+CUS01107,"Agus Suryana",,agus.suryana@yahoo.com,"Jakarta Selatan","DKI Jakarta",Silver,2023-03-21,active
+CUS01108,"Dewi Rahmawati",0847-2023-6763,,"Jakarta Selatan","DKI Jakarta",Regular,2023-12-06,active
+CUS01109,"Salma Sari",0864-3488-4520,salma.sari@outlook.com,"Jakarta Selatan","DKI Jakarta",Regular,2023-01-07,active
+CUS01110,"Rizky Astuti",,rizky.astuti@outlook.com,"Jakarta Selatan","DKI Jakarta",Silver,2025-08-26,active
+CUS01111,"Tika Napitupulu",,,"Jakarta Selatan","DKI Jakarta",Regular,2021-05-09,active
+CUS01112,"Indah Permata",0891-8427-3869,indah.permata@outlook.com,"Jakarta Selatan","DKI Jakarta",Gold,2021-11-27,inactive
+CUS01113,"Arief Utami",,arief.utami@outlook.com,"Jakarta Selatan","DKI Jakarta",Silver,2025-04-04,active
+CUS01114,"Nadia Kartika",0835-6575-9574,,"Jakarta Selatan","DKI Jakarta",Platinum,2025-03-24,active
+CUS01115,"Gita Fauzi",,,"Jakarta Selatan","DKI Jakarta",Gold,2023-03-02,active
+CUS01116,"Lina Astuti",0865-7845-7398,,"Jakarta Selatan","DKI Jakarta",Regular,2025-09-12,active
+CUS01117,"Bagas Hidayat",0828-6914-9731,,"Jakarta Selatan","DKI Jakarta",Regular,2024-04-20,active
+CUS01118,"Gita Wijaya",,gita.wijaya@email.com,"Jakarta Selatan","DKI Jakarta",Platinum,2021-07-24,active
+CUS01119,"Bagas Situmorang",0832-2990-3037,,"Jakarta Selatan","DKI Jakarta",Gold,2021-07-18,active
+CUS01120,"Cahyo Anggraini",0818-8778-7448,,"Jakarta Selatan","DKI Jakarta",Platinum,2025-12-21,active
+CUS01121,"Faisal Panggabean",,faisal.panggabean@yahoo.com,"Jakarta Selatan","DKI Jakarta",Gold,2024-11-21,active
+CUS01122,"Dian Manurung",0896-5563-4679,,"Jakarta Selatan","DKI Jakarta",Regular,2021-01-15,active
+CUS01123,"Rani Rahmawati",,rani.rahmawati@yahoo.com,"Jakarta Selatan","DKI Jakarta",Regular,2023-07-20,inactive
+CUS01124,"Raka Wijaya",0813-8089-2043,,"Jakarta Selatan","DKI Jakarta",Silver,2023-05-25,active
+CUS01125,"Nisa Marlina",0847-8314-4153,nisa.marlina@yahoo.com,"Jakarta Selatan","DKI Jakarta",Regular,2022-10-26,active
+CUS01126,"Reza Putri",0858-2567-3338,reza.putri@gmail.com,"Jakarta Selatan","DKI Jakarta",Regular,2022-05-08,active
+CUS01127,"Rara Irawan",0887-7121-4475,rara.irawan@gmail.com,"Jakarta Selatan","DKI Jakarta",Platinum,2021-02-17,active
+CUS01128,"Siti Sihombing",0829-8741-8652,siti.sihombing@gmail.com,"Jakarta Selatan","DKI Jakarta",Silver,2025-08-02,active
+CUS01129,"Edo Hidayat",0848-1685-4735,,"Jakarta Selatan","DKI Jakarta",Silver,2024-02-16,active
+CUS01130,"Nadia Fitriani",0822-1070-6919,,"Jakarta Selatan","DKI Jakarta",Silver,2024-09-15,active
+CUS01131,"Reza Ramadhan",0834-6761-1446,reza.ramadhan@gmail.com,"Jakarta Selatan","DKI Jakarta",Regular,2024-12-03,active
+CUS01132,"Andi Siregar",0856-1698-3869,andi.siregar@email.com,"Jakarta Selatan","DKI Jakarta",Silver,2024-03-28,active
+CUS01133,"Resty Hidayat",0880-9142-6869,resty.hidayat@email.com,"Jakarta Selatan","DKI Jakarta",Regular,2023-02-06,active
+CUS01134,"Vina Napitupulu",0824-9258-5236,vina.napitupulu@email.com,"Jakarta Selatan","DKI Jakarta",Silver,2022-03-07,active
+CUS01135,"Nando Wahyuni",0847-1691-2780,nando.wahyuni@email.com,"Jakarta Selatan","DKI Jakarta",Platinum,2023-06-06,active
+CUS01136,"Bella Prasetyo",0898-2067-5617,bella.prasetyo@outlook.com,"Jakarta Selatan","DKI Jakarta",Regular,2023-07-22,active
+CUS01137,"Gita Marlina",0872-4626-5322,gita.marlina@outlook.com,"Jakarta Selatan","DKI Jakarta",Regular,2023-01-18,active
+CUS01138,"Sari Novianti",0852-3598-7514,sari.novianti@gmail.com,"Jakarta Selatan","DKI Jakarta",Platinum,2023-09-27,inactive
+CUS01139,"Aji Dalimunthe",0861-5027-8435,aji.dalimunthe@outlook.com,"Jakarta Selatan","DKI Jakarta",Silver,2021-09-10,active
+CUS01140,"Lina Prasetyo",,lina.prasetyo@email.com,"Jakarta Selatan","DKI Jakarta",Regular,2023-07-24,active
+CUS01141,"Dewi Mardiana",0850-5732-6519,,"Jakarta Selatan","DKI Jakarta",Silver,2021-04-21,active
+CUS01142,"Cahyo Mardiana",0855-9628-7461,cahyo.mardiana@outlook.com,"Jakarta Selatan","DKI Jakarta",Regular,2023-08-19,inactive
+CUS01143,"Weni Panggabean",0833-3673-3677,weni.panggabean@yahoo.com,"Jakarta Selatan","DKI Jakarta",Regular,2023-02-22,active
+CUS01144,"Eko Situmorang",0889-6619-5859,eko.situmorang@gmail.com,"Jakarta Selatan","DKI Jakarta",Regular,2019-10-11,active
+CUS01145,"Arief Wibowo",0886-8765-6785,,"Jakarta Selatan","DKI Jakarta",Silver,2022-01-13,active
+CUS01146,"Wulan Irawan",0847-8418-9624,wulan.irawan@yahoo.com,"Jakarta Selatan","DKI Jakarta",Regular,2019-12-04,active
+CUS01147,"Oka Kartika",0880-5252-9285,,"Jakarta Selatan","DKI Jakarta",Gold,2025-03-08,active
+CUS01148,"Cahyo Novianti",,,"Jakarta Selatan","DKI Jakarta",Gold,2021-06-09,active
+CUS01149,"Arief Utami",,arief.utami@gmail.com,"Jakarta Selatan","DKI Jakarta",Regular,2019-11-21,active
+CUS01150,"Bayu Wibowo",,,"Jakarta Selatan","DKI Jakarta",Silver,2023-05-25,inactive
+CUS01151,"Hendra Fitriani",,hendra.fitriani@email.com,"Jakarta Selatan","DKI Jakarta",Silver,2021-10-19,inactive
+CUS01152,"Anggi Pratama",0823-6457-6584,anggi.pratama@outlook.com,"Jakarta Selatan","DKI Jakarta",Gold,2023-07-25,active
+CUS01153,"Nando Simanjuntak",,nando.simanjuntak@outlook.com,"Jakarta Selatan","DKI Jakarta",Regular,2019-06-13,active
+CUS01154,"Dewi Irawan",0863-9267-2295,dewi.irawan@gmail.com,"Jakarta Selatan","DKI Jakarta",Regular,2023-05-23,inactive
+CUS01155,"Raka Siregar",,,"Jakarta Selatan","DKI Jakarta",Regular,2023-12-01,active
+CUS01156,"Via Ramadhan",,via.ramadhan@outlook.com,"Jakarta Selatan","DKI Jakarta",Platinum,2020-02-02,active
+CUS01157,"Rendra Setiawan",,,"Jakarta Selatan","DKI Jakarta",Silver,2021-08-27,active
+CUS01158,"Winda Ramadhan",0876-3715-3031,winda.ramadhan@gmail.com,"Jakarta Selatan","DKI Jakarta",Silver,2019-10-05,inactive
+CUS01159,"Mira Nugroho",,mira.nugroho@yahoo.com,"Jakarta Selatan","DKI Jakarta",Silver,2021-09-11,active
+CUS01160,"Gita Sihombing",0885-6484-6142,gita.sihombing@gmail.com,"Jakarta Selatan","DKI Jakarta",Gold,2022-07-12,active
+CUS01161,"Dian Suryana",0853-9956-5644,dian.suryana@email.com,"Jakarta Selatan","DKI Jakarta",Regular,2021-04-26,active
+CUS01162,"Rian Wibowo",0848-1285-7098,rian.wibowo@yahoo.com,"Jakarta Selatan","DKI Jakarta",Regular,2022-06-21,active
+CUS01163,"Tegar Wahyuni",0874-5915-3833,,"Jakarta Selatan","DKI Jakarta",Platinum,2024-09-24,inactive
+CUS01164,"Oka Dalimunthe",,oka.dalimunthe@yahoo.com,"Jakarta Selatan","DKI Jakarta",Silver,2020-09-24,active
+CUS01165,"Anggi Wahyuni",0842-2390-3555,anggi.wahyuni@yahoo.com,"Jakarta Selatan","DKI Jakarta",Gold,2022-04-13,active
+CUS01166,"Kiki Suryana",0858-2788-5973,,"Jakarta Selatan","DKI Jakarta",Regular,2024-07-18,active
+CUS01167,"Aji Siregar",0823-7503-8965,aji.siregar@gmail.com,"Jakarta Selatan","DKI Jakarta",Gold,2023-10-18,active
+CUS01168,"Galih Hartono",0829-5520-4364,galih.hartono@outlook.com,"Jakarta Selatan","DKI Jakarta",Regular,2021-06-09,inactive
+CUS01169,"Citra Pratama",,,"Jakarta Selatan","DKI Jakarta",Silver,2024-09-02,active
+CUS01170,"Kartika Astuti",0836-9377-9345,kartika.astuti@email.com,"Jakarta Selatan","DKI Jakarta",Silver,2021-02-01,active
+CUS01171,"Rina Fauzi",0821-7721-4366,rina.fauzi@yahoo.com,"Jakarta Selatan","DKI Jakarta",Silver,2022-10-23,active
+CUS01172,"Maya Manurung",0860-1040-5257,maya.manurung@gmail.com,"Jakarta Selatan","DKI Jakarta",Regular,2024-02-26,active
+CUS01173,"Bima Wijaya",0825-1218-3443,,"Jakarta Selatan","DKI Jakarta",Regular,2020-12-20,active
+CUS01174,"Dinda Nasution",,dinda.nasution@gmail.com,"Jakarta Selatan","DKI Jakarta",Regular,2020-08-24,inactive
+CUS01175,"Rudi Haryanto",0894-2037-8517,rudi.haryanto@outlook.com,"Jakarta Selatan","DKI Jakarta",Regular,2023-08-26,active
+CUS01176,"Mira Haryanto",0895-9398-7964,,"Jakarta Selatan","DKI Jakarta",Regular,2022-03-07,active
+CUS01177,"Siti Kusuma",,,"Jakarta Selatan","DKI Jakarta",Regular,2022-01-14,active
+CUS01178,"Shelly Ramadhan",0826-3973-3140,shelly.ramadhan@gmail.com,"Jakarta Selatan","DKI Jakarta",Regular,2020-05-17,active
+CUS01179,"Yoga Yulianti",0830-8212-2371,yoga.yulianti@outlook.com,"Jakarta Selatan","DKI Jakarta",Gold,2021-07-16,active
+CUS01180,"Tika Marlina",0874-3481-5126,,"Jakarta Selatan","DKI Jakarta",Gold,2024-04-03,active
+CUS01181,"Yoga Panggabean",0885-1670-5054,yoga.panggabean@gmail.com,"Jakarta Selatan","DKI Jakarta",Silver,2021-03-10,active
+CUS01182,"Eko Permata",0823-7937-7297,eko.permata@gmail.com,"Jakarta Selatan","DKI Jakarta",Gold,2024-02-04,inactive
+CUS01183,"Tari Panggabean",0890-7492-9780,,"Jakarta Selatan","DKI Jakarta",Gold,2024-12-04,active
+CUS01184,"Mega Susanti",0811-5333-9551,,"Jakarta Selatan","DKI Jakarta",Regular,2024-06-16,active
+CUS01185,"Wulan Kartika",0860-1184-9554,wulan.kartika@outlook.com,"Jakarta Selatan","DKI Jakarta",Regular,2024-06-15,active
+CUS01186,"Raka Wulandari",0829-2835-6957,,"Jakarta Selatan","DKI Jakarta",Platinum,2024-08-10,active
+CUS01187,"Rara Wulandari",0811-1265-4241,rara.wulandari@email.com,"Jakarta Selatan","DKI Jakarta",Regular,2023-07-01,active
+CUS01188,"Fitri Mardiana",,,"Jakarta Selatan","DKI Jakarta",Silver,2025-11-02,inactive
+CUS01189,"Via Nugroho",,,"Jakarta Selatan","DKI Jakarta",Regular,2025-12-19,active
+CUS01190,"Dani Maulana",0864-6538-1557,dani.maulana@outlook.com,"Jakarta Selatan","DKI Jakarta",Silver,2024-09-06,inactive
+CUS01191,"Doni Ramadhan",0886-1450-4572,doni.ramadhan@yahoo.com,"Jakarta Selatan","DKI Jakarta",Regular,2021-10-14,active
+CUS01192,"Lusi Prasetyo",0824-8881-3014,,"Jakarta Selatan","DKI Jakarta",Regular,2023-01-15,active
+CUS01193,"Doni Fauzi",0842-1413-1268,doni.fauzi@outlook.com,"Jakarta Selatan","DKI Jakarta",Regular,2022-11-08,active
+CUS01194,"Anggi Harahap",0838-8369-6280,,"Jakarta Selatan","DKI Jakarta",Gold,2022-05-23,inactive
+CUS01195,"Putri Siregar",0844-8262-5662,,"Jakarta Selatan","DKI Jakarta",Regular,2022-12-07,active
+CUS01196,"Siti Harahap",0819-4094-3571,,"Jakarta Selatan","DKI Jakarta",Regular,2021-02-27,active
+CUS01197,"Yogi Lestari",0898-7191-9941,yogi.lestari@gmail.com,"Jakarta Selatan","DKI Jakarta",Platinum,2024-11-26,active
+CUS01198,"Nisa Wahyuni",0888-6876-1713,nisa.wahyuni@gmail.com,"Jakarta Selatan","DKI Jakarta",Silver,2021-04-03,active
+CUS01199,"Dani Wahyuni",0829-4836-6176,dani.wahyuni@yahoo.com,"Jakarta Selatan","DKI Jakarta",Regular,2021-01-28,active
+CUS01200,"Nando Kusuma",,nando.kusuma@yahoo.com,"Jakarta Selatan","DKI Jakarta",Platinum,2025-02-15,active
+CUS01201,"Bima Handayani",,bima.handayani@gmail.com,"Jakarta Selatan","DKI Jakarta",Gold,2022-01-03,active
+CUS01202,"Rian Astuti",0841-8049-2445,rian.astuti@email.com,"Jakarta Selatan","DKI Jakarta",Silver,2023-05-17,active
+CUS01203,"Maya Simanjuntak",,maya.simanjuntak@gmail.com,"Jakarta Selatan","DKI Jakarta",Silver,2024-09-16,active
+CUS01204,"Kiki Hartono",0847-9306-1889,,"Jakarta Selatan","DKI Jakarta",Silver,2022-07-23,active
+CUS01205,"Indah Mardiana",0821-9574-8526,,"Jakarta Selatan","DKI Jakarta",Gold,2022-10-26,active
+CUS01206,"Catur Siregar",0863-6215-7367,,"Jakarta Selatan","DKI Jakarta",Platinum,2019-04-16,active
+CUS01207,"Cahyo Lestari",0835-2307-7345,cahyo.lestari@email.com,"Jakarta Selatan","DKI Jakarta",Regular,2022-06-26,inactive
+CUS01208,"Kiki Fitriani",0843-4393-5503,kiki.fitriani@yahoo.com,"Jakarta Selatan","DKI Jakarta",Regular,2022-12-24,inactive
+CUS01209,"Tika Setiawan",0853-6175-3717,tika.setiawan@outlook.com,"Jakarta Selatan","DKI Jakarta",Regular,2025-02-23,active
+CUS01210,"Gita Prasetyo",0820-6890-8280,gita.prasetyo@yahoo.com,"Jakarta Selatan","DKI Jakarta",Silver,2024-01-07,active
+CUS01211,"Krisna Susanti",0824-8947-3068,,"Jakarta Selatan","DKI Jakarta",Platinum,2023-11-18,active
+CUS01212,"Arif Marlina",0883-3461-7375,,"Jakarta Selatan","DKI Jakarta",Silver,2024-08-10,active
+CUS01213,"Catur Basuki",0810-6020-5660,catur.basuki@gmail.com,"Jakarta Selatan","DKI Jakarta",Silver,2023-05-07,active
+CUS01214,"Dani Siregar",0826-2887-1283,dani.siregar@gmail.com,"Jakarta Selatan","DKI Jakarta",Platinum,2025-08-10,active
+CUS01215,"Winda Nugroho",,,"Jakarta Selatan","DKI Jakarta",Gold,2023-01-10,active
+CUS01216,"Rizky Wulandari",0856-4629-8161,rizky.wulandari@yahoo.com,"Jakarta Selatan","DKI Jakarta",Regular,2022-10-03,active
+CUS01217,"Bella Sari",,,"Jakarta Selatan","DKI Jakarta",Silver,2023-11-05,active
+CUS01218,"Salma Marlina",0845-6113-4150,salma.marlina@email.com,"Jakarta Selatan","DKI Jakarta",Regular,2025-10-14,active
+CUS01219,"Evi Susilo",0849-6449-2822,,"Jakarta Selatan","DKI Jakarta",Gold,2021-08-15,active
+CUS01220,"Rizky Sari",0862-9259-2989,,"Jakarta Selatan","DKI Jakarta",Regular,2025-10-25,active
+CUS01221,"Putri Siregar",0825-1733-6045,,"Jakarta Selatan","DKI Jakarta",Regular,2025-10-19,active
+CUS01222,"Dani Harahap",0836-3933-8102,dani.harahap@yahoo.com,"Jakarta Selatan","DKI Jakarta",Regular,2024-05-13,active
+CUS01223,"Salma Herman",0822-1090-6239,,"Jakarta Selatan","DKI Jakarta",Regular,2023-12-10,active
+CUS01224,"Rama Sihombing",,,"Jakarta Selatan","DKI Jakarta",Gold,2025-04-03,active
+CUS01225,"Evi Wahyuni",,,"Jakarta Selatan","DKI Jakarta",Regular,2023-07-24,active
+CUS01226,"Dani Sari",0835-4444-8254,dani.sari@yahoo.com,"Jakarta Selatan","DKI Jakarta",Gold,2025-05-28,active
+CUS01227,"Diah Wulandari",0890-8910-4782,,"Jakarta Selatan","DKI Jakarta",Regular,2021-01-12,active
+CUS01228,"Mira Kartika",0877-9175-2169,,"Jakarta Selatan","DKI Jakarta",Regular,2021-07-11,active
+CUS01229,"Rizky Nugroho",0819-9250-4015,,"Jakarta Selatan","DKI Jakarta",Regular,2023-05-07,active
+CUS01230,"Reza Mardiana",0886-1510-3257,,"Jakarta Selatan","DKI Jakarta",Gold,2022-07-07,active
+CUS01231,"Lina Permata",0892-9786-8757,lina.permata@email.com,"Jakarta Selatan","DKI Jakarta",Silver,2024-05-15,active
+CUS01232,"Aji Pertiwi",0853-9124-5745,aji.pertiwi@outlook.com,"Jakarta Selatan","DKI Jakarta",Platinum,2024-05-09,active
+CUS01233,"Irfan Kartika",0889-8959-5532,irfan.kartika@yahoo.com,"Jakarta Selatan","DKI Jakarta",Silver,2023-07-20,inactive
+CUS01234,"Rizky Maulana",0856-5916-5977,rizky.maulana@gmail.com,"Jakarta Selatan","DKI Jakarta",Regular,2022-09-05,active
+CUS01235,"Faisal Susilo",0864-6042-1980,faisal.susilo@gmail.com,"Jakarta Selatan","DKI Jakarta",Regular,2019-01-16,active
+CUS01236,"Eko Wahyuni",0841-8422-4436,,"Jakarta Selatan","DKI Jakarta",Silver,2023-10-21,active
+CUS01237,"Aldo Astuti",,aldo.astuti@gmail.com,"Jakarta Selatan","DKI Jakarta",Regular,2023-05-05,active
+CUS01238,"Resty Suryana",0873-9579-6946,resty.suryana@outlook.com,"Jakarta Selatan","DKI Jakarta",Platinum,2020-04-27,active
+CUS01239,"Yesi Irawan",0869-4870-4205,,"Jakarta Selatan","DKI Jakarta",Gold,2025-08-10,active
+CUS01240,"Dimas Herman",,dimas.herman@email.com,"Jakarta Selatan","DKI Jakarta",Silver,2019-03-28,active
+CUS01241,"Kiki Setiawan",,kiki.setiawan@email.com,"Jakarta Selatan","DKI Jakarta",Regular,2021-12-01,active
+CUS01242,"Winda Pratama",0895-8309-6584,winda.pratama@outlook.com,"Jakarta Selatan","DKI Jakarta",Regular,2020-11-23,inactive
+CUS01243,"Agus Situmorang",0877-9252-9024,,Makassar,"Sulawesi Selatan",Gold,2022-04-12,active
+CUS01244,"Sari Harahap",0859-4065-7833,,Makassar,"Sulawesi Selatan",Regular,2024-11-21,active
+CUS01245,"Hendra Suryana",,hendra.suryana@gmail.com,Makassar,"Sulawesi Selatan",Regular,2021-09-05,active
+CUS01246,"Rara Hartono",0871-8006-6892,rara.hartono@outlook.com,Makassar,"Sulawesi Selatan",Regular,2019-10-12,active
+CUS01247,"Citra Lestari",,,Makassar,"Sulawesi Selatan",Regular,2021-01-15,active
+CUS01248,"Bayu Manurung",0881-1985-3434,bayu.manurung@yahoo.com,Makassar,"Sulawesi Selatan",Silver,2021-04-19,active
+CUS01249,"Bagas Maulana",0828-4070-3846,bagas.maulana@email.com,Makassar,"Sulawesi Selatan",Regular,2024-01-08,active
+CUS01250,"Nando Situmorang",0839-6050-4793,,Makassar,"Sulawesi Selatan",Gold,2022-07-04,inactive
+CUS01251,"Pandu Hartono",0836-1128-5419,,Makassar,"Sulawesi Selatan",Regular,2025-01-19,active
+CUS01252,"Novi Susilo",0864-9792-1325,novi.susilo@yahoo.com,Makassar,"Sulawesi Selatan",Gold,2023-11-21,active
+CUS01253,"Prima Susanti",,prima.susanti@outlook.com,Makassar,"Sulawesi Selatan",Regular,2021-10-10,active
+CUS01254,"Dina Rahmawati",0824-6233-8884,dina.rahmawati@outlook.com,Makassar,"Sulawesi Selatan",Regular,2023-03-23,active
+CUS01255,"Rio Saputra",0897-3646-8649,rio.saputra@yahoo.com,Makassar,"Sulawesi Selatan",Regular,2020-02-17,active
+CUS01256,"Siti Dalimunthe",0846-3269-3321,siti.dalimunthe@yahoo.com,Makassar,"Sulawesi Selatan",Regular,2021-11-01,active
+CUS01257,"Adit Marlina",0837-1290-7494,adit.marlina@gmail.com,Makassar,"Sulawesi Selatan",Gold,2021-06-26,active
+CUS01258,"Vina Rahmawati",0850-3496-8672,vina.rahmawati@outlook.com,Makassar,"Sulawesi Selatan",Regular,2020-07-16,active
+CUS01259,"Via Lestari",0845-8488-3058,,Makassar,"Sulawesi Selatan",Gold,2025-02-25,active
+CUS01260,"Tegar Manurung",0892-7852-4045,,Makassar,"Sulawesi Selatan",Regular,2023-10-18,active
+CUS01261,"Rina Mardiana",,rina.mardiana@yahoo.com,Makassar,"Sulawesi Selatan",Regular,2021-05-21,active
+CUS01262,"Arif Utami",0859-5227-7050,,Makassar,"Sulawesi Selatan",Regular,2022-10-16,active
+CUS01263,"Rudi Susilo",0891-9079-8994,rudi.susilo@gmail.com,Makassar,"Sulawesi Selatan",Gold,2023-02-26,active
+CUS01264,"Dimas Suryana",0897-1113-3338,dimas.suryana@email.com,Makassar,"Sulawesi Selatan",Regular,2023-09-05,active
+CUS01265,"Yuni Maulana",0827-3360-5431,,Makassar,"Sulawesi Selatan",Regular,2021-04-14,active
+CUS01266,"Nando Sari",,nando.sari@yahoo.com,Makassar,"Sulawesi Selatan",Silver,2023-10-19,active
+CUS01267,"Tari Sari",,tari.sari@gmail.com,Makassar,"Sulawesi Selatan",Silver,2023-09-16,active
+CUS01268,"Dinda Maulana",0888-4724-8424,dinda.maulana@yahoo.com,Makassar,"Sulawesi Selatan",Regular,2024-07-28,active
+CUS01269,"Tika Handayani",0819-3604-2273,,Makassar,"Sulawesi Selatan",Silver,2023-12-16,active
+CUS01270,"Arif Pertiwi",0812-7737-2118,,Makassar,"Sulawesi Selatan",Silver,2023-07-05,active
+CUS01271,"Sinta Putri",0811-3396-7358,,Makassar,"Sulawesi Selatan",Silver,2025-02-04,active
+CUS01272,"Reza Situmorang",0855-6528-9202,,Makassar,"Sulawesi Selatan",Regular,2020-01-20,active
+CUS01273,"Rian Kusuma",,rian.kusuma@outlook.com,Makassar,"Sulawesi Selatan",Regular,2025-11-06,active
+CUS01274,"Dian Lestari",0860-1011-1865,dian.lestari@yahoo.com,Makassar,"Sulawesi Selatan",Platinum,2022-01-19,active
+CUS01275,"Rendra Novianti",0892-3076-9339,rendra.novianti@yahoo.com,Makassar,"Sulawesi Selatan",Regular,2022-11-18,active
+CUS01276,"Yogi Handayani",0856-7539-7162,,Makassar,"Sulawesi Selatan",Regular,2023-02-26,active
+CUS01277,"Firman Mardiana",0876-1077-2580,firman.mardiana@email.com,Makassar,"Sulawesi Selatan",Silver,2023-08-08,active
+CUS01278,"Faisal Utami",0865-2203-5110,,Makassar,"Sulawesi Selatan",Regular,2023-03-09,inactive
+CUS01279,"Ayu Prasetyo",,,Makassar,"Sulawesi Selatan",Gold,2022-05-15,active
+CUS01280,"Fitri Situmorang",0859-7906-4379,fitri.situmorang@email.com,Makassar,"Sulawesi Selatan",Gold,2023-06-24,active
+CUS01281,"Aji Manurung",0846-4645-1581,aji.manurung@outlook.com,Makassar,"Sulawesi Selatan",Silver,2022-07-17,active
+CUS01282,"Fitri Santoso",0890-8568-6807,fitri.santoso@outlook.com,Makassar,"Sulawesi Selatan",Regular,2024-12-07,active
+CUS01283,"Bagas Dalimunthe",0897-5848-4046,bagas.dalimunthe@email.com,Makassar,"Sulawesi Selatan",Gold,2022-06-18,inactive
+CUS01284,"Yusuf Kartika",,yusuf.kartika@email.com,Makassar,"Sulawesi Selatan",Gold,2022-12-15,active
+CUS01285,"Eko Setiawan",0857-6138-4949,eko.setiawan@email.com,Makassar,"Sulawesi Selatan",Regular,2022-08-19,inactive
+CUS01286,"Dimas Gunawan",0855-2103-9691,dimas.gunawan@gmail.com,Makassar,"Sulawesi Selatan",Silver,2024-12-21,active
+CUS01287,"Joko Nasution",,,Makassar,"Sulawesi Selatan",Regular,2021-03-09,active
+CUS01288,"Dimas Situmorang",0866-5563-7458,dimas.situmorang@email.com,Makassar,"Sulawesi Selatan",Regular,2022-05-21,inactive
+CUS01289,"Rendra Rahmawati",0825-5884-5958,rendra.rahmawati@outlook.com,Makassar,"Sulawesi Selatan",Silver,2021-04-12,active
+CUS01290,"Gilang Permata",0813-1947-4152,gilang.permata@gmail.com,Makassar,"Sulawesi Selatan",Regular,2023-11-04,active
+CUS01291,"Via Putri",0812-2295-8386,via.putri@yahoo.com,Makassar,"Sulawesi Selatan",Regular,2022-09-21,active
+CUS01292,"Lina Andriani",0830-3736-4060,lina.andriani@email.com,Makassar,"Sulawesi Selatan",Silver,2023-05-21,active
+CUS01293,"Rudi Anggraini",0871-4978-5574,,Makassar,"Sulawesi Selatan",Regular,2023-02-17,inactive
+CUS01294,"Ratna Lestari",0841-4275-6722,ratna.lestari@email.com,Makassar,"Sulawesi Selatan",Regular,2023-07-22,inactive
+CUS01295,"Catur Mardiana",0874-8002-1673,catur.mardiana@yahoo.com,Makassar,"Sulawesi Selatan",Silver,2024-04-06,active
+CUS01296,"Cindy Mardiana",,cindy.mardiana@outlook.com,Makassar,"Sulawesi Selatan",Regular,2020-03-04,inactive
+CUS01297,"Gita Handayani",0898-9687-4702,gita.handayani@outlook.com,Medan,"Sumatera Utara",Silver,2021-04-19,active
+CUS01298,"Salma Rahmawati",,salma.rahmawati@email.com,Medan,"Sumatera Utara",Regular,2019-10-01,active
+CUS01299,"Evi Ramadhan",,evi.ramadhan@email.com,Medan,"Sumatera Utara",Gold,2023-10-02,inactive
+CUS01300,"Via Hidayat",0818-8616-6633,via.hidayat@outlook.com,Medan,"Sumatera Utara",Regular,2023-10-06,active
+CUS01301,"Bambang Prasetyo",0878-8840-3699,bambang.prasetyo@outlook.com,Medan,"Sumatera Utara",Silver,2021-04-08,active
+CUS01302,"Sinta Nasution",0887-3722-6534,,Medan,"Sumatera Utara",Silver,2024-07-13,inactive
+CUS01303,"Rudi Susanti",0853-4641-6778,,Medan,"Sumatera Utara",Silver,2023-04-26,active
+CUS01304,"Fitri Hartono",0845-8624-5820,fitri.hartono@outlook.com,Medan,"Sumatera Utara",Regular,2023-04-13,active
+CUS01305,"Edo Novianti",0851-3308-4890,edo.novianti@yahoo.com,Medan,"Sumatera Utara",Regular,2024-11-19,active
+CUS01306,"Fajar Wahyuni",0885-9584-5986,fajar.wahyuni@email.com,Medan,"Sumatera Utara",Gold,2022-12-03,active
+CUS01307,"Rama Sihombing",0824-9575-1576,,Medan,"Sumatera Utara",Regular,2025-01-14,active
+CUS01308,"Yusuf Panggabean",0862-9993-8802,,Medan,"Sumatera Utara",Silver,2023-06-11,inactive
+CUS01309,"Siti Saputra",0826-5435-3525,siti.saputra@yahoo.com,Medan,"Sumatera Utara",Silver,2021-08-26,active
+CUS01310,"Resty Wibowo",0874-7999-5231,resty.wibowo@email.com,Medan,"Sumatera Utara",Gold,2020-12-04,active
+CUS01311,"Andi Kusuma",,,Medan,"Sumatera Utara",Gold,2020-07-09,active
+CUS01312,"Adit Mardiana",0810-6838-7422,adit.mardiana@email.com,Medan,"Sumatera Utara",Regular,2022-07-26,active
+CUS01313,"Via Sihombing",0861-3466-6890,via.sihombing@outlook.com,Medan,"Sumatera Utara",Regular,2025-07-12,active
+CUS01314,"Rendra Dalimunthe",0847-7830-1110,rendra.dalimunthe@email.com,Medan,"Sumatera Utara",Regular,2021-02-20,inactive
+CUS01315,"Yesi Dalimunthe",0896-2236-5084,yesi.dalimunthe@email.com,Medan,"Sumatera Utara",Regular,2019-08-11,active
+CUS01316,"Intan Susilo",0819-3602-9170,intan.susilo@yahoo.com,Medan,"Sumatera Utara",Regular,2022-11-28,active
+CUS01317,"Winda Marlina",0822-9502-5940,,Medan,"Sumatera Utara",Regular,2022-05-28,active
+CUS01318,"Pinky Astuti",,pinky.astuti@gmail.com,Medan,"Sumatera Utara",Silver,2023-02-01,active
+CUS01319,"Weni Mardiana",0863-6329-4710,weni.mardiana@yahoo.com,Medan,"Sumatera Utara",Regular,2023-12-19,active
+CUS01320,"Via Dalimunthe",0836-9623-4363,,Medan,"Sumatera Utara",Regular,2023-10-08,active
+CUS01321,"Evi Fauzi",0842-4895-4603,evi.fauzi@yahoo.com,Medan,"Sumatera Utara",Regular,2023-09-24,active
+CUS01322,"Indah Anggraini",0862-5318-3859,,Medan,"Sumatera Utara",Regular,2023-01-05,active
+CUS01323,"Joko Haryanto",0856-8076-3975,joko.haryanto@outlook.com,Medan,"Sumatera Utara",Regular,2019-11-16,active
+CUS01324,"Alfi Rahmawati",,alfi.rahmawati@outlook.com,Medan,"Sumatera Utara",Regular,2024-10-27,active
+CUS01325,"Diah Panggabean",0837-5052-1308,diah.panggabean@yahoo.com,Medan,"Sumatera Utara",Silver,2024-01-09,active
+CUS01326,"Reza Rahmawati",0823-4789-6292,,Medan,"Sumatera Utara",Platinum,2023-10-23,active
+CUS01327,"Fitri Pratama",,,Medan,"Sumatera Utara",Silver,2022-06-11,active
+CUS01328,"Lina Fitriani",0884-6853-8376,,Medan,"Sumatera Utara",Regular,2024-11-05,active
+CUS01329,"Nisa Gunawan",0842-9407-4823,nisa.gunawan@gmail.com,Medan,"Sumatera Utara",Silver,2024-10-07,inactive
+CUS01330,"Edo Hartono",,edo.hartono@email.com,Medan,"Sumatera Utara",Regular,2024-08-11,active
+CUS01331,"Dewi Setiawan",0811-3137-2016,dewi.setiawan@yahoo.com,Medan,"Sumatera Utara",Regular,2021-04-23,inactive
+CUS01332,"Dewi Sari",0872-9132-3146,dewi.sari@yahoo.com,Medan,"Sumatera Utara",Platinum,2023-09-09,active
+CUS01333,"Indah Hartono",0882-1190-6517,,Medan,"Sumatera Utara",Regular,2025-04-15,active
+CUS01334,"Wahyu Wahyuni",0851-7925-1485,wahyu.wahyuni@email.com,Medan,"Sumatera Utara",Silver,2023-09-05,active
+CUS01335,"Prima Setiawan",0896-5800-8356,prima.setiawan@gmail.com,Medan,"Sumatera Utara",Regular,2024-04-06,active
+CUS01336,"Dian Wulandari",,dian.wulandari@yahoo.com,Medan,"Sumatera Utara",Gold,2024-05-08,active
+CUS01337,"Arief Harahap",0847-6307-6060,arief.harahap@email.com,Medan,"Sumatera Utara",Gold,2021-06-02,active
+CUS01338,"Via Handayani",0837-1493-8462,via.handayani@email.com,Medan,"Sumatera Utara",Regular,2019-06-22,active
+CUS01339,"Rara Lestari",,,Medan,"Sumatera Utara",Regular,2024-12-28,active
+CUS01340,"Kartika Panggabean",0845-3619-7747,kartika.panggabean@email.com,Medan,"Sumatera Utara",Platinum,2024-08-10,active
+CUS01341,"Rara Putri",0879-5840-2829,rara.putri@gmail.com,Medan,"Sumatera Utara",Gold,2024-10-13,active
+CUS01342,"Diah Prasetyo",,,Medan,"Sumatera Utara",Regular,2023-02-09,active
+CUS01343,"Hafiz Suryana",0848-6237-1680,,Medan,"Sumatera Utara",Silver,2023-05-20,inactive
+CUS01344,"Doni Gunawan",0870-7646-2370,,Medan,"Sumatera Utara",Gold,2023-12-16,active
+CUS01345,"Kartika Harahap",0885-9329-3305,kartika.harahap@outlook.com,Medan,"Sumatera Utara",Regular,2025-08-15,active
+CUS01346,"Wulan Irawan",,,Medan,"Sumatera Utara",Regular,2023-10-11,active
+CUS01347,"Tari Wahyuni",,tari.wahyuni@gmail.com,Medan,"Sumatera Utara",Regular,2022-11-01,active
+CUS01348,"Tari Andriani",,tari.andriani@gmail.com,Medan,"Sumatera Utara",Silver,2022-06-06,active
+CUS01349,"Yusuf Marlina",0818-6169-4318,,Medan,"Sumatera Utara",Platinum,2021-06-28,active
+CUS01350,"Ratna Andriani",0849-2436-6987,,Medan,"Sumatera Utara",Gold,2023-04-14,active
+CUS01351,"Tegar Wibowo",0824-8751-9360,tegar.wibowo@email.com,Medan,"Sumatera Utara",Silver,2023-02-14,inactive
+CUS01352,"Yesi Panggabean",,yesi.panggabean@yahoo.com,Medan,"Sumatera Utara",Regular,2025-10-01,active
+CUS01353,"Catur Irawan",0829-7691-9546,catur.irawan@outlook.com,Medan,"Sumatera Utara",Silver,2025-10-27,active
+CUS01354,"Winda Arifin",0870-8058-5913,winda.arifin@outlook.com,Medan,"Sumatera Utara",Gold,2020-07-09,active
+CUS01355,"Nina Setiawan",0837-1881-4129,nina.setiawan@gmail.com,Medan,"Sumatera Utara",Platinum,2024-07-21,active
+CUS01356,"Raka Situmorang",0821-9583-9698,,Medan,"Sumatera Utara",Silver,2024-12-13,active
+CUS01357,"Sari Kusuma",0842-2546-6836,sari.kusuma@yahoo.com,Medan,"Sumatera Utara",Regular,2025-09-18,active
+CUS01358,"Yuni Pertiwi",0891-2905-8270,,Medan,"Sumatera Utara",Gold,2024-09-18,active
+CUS01359,"Dimas Novianti",0839-3845-6786,,Medan,"Sumatera Utara",Regular,2022-03-17,inactive
+CUS01360,"Rio Wibowo",0894-8187-4728,rio.wibowo@email.com,Medan,"Sumatera Utara",Regular,2024-10-22,active
+CUS01361,"Rama Fauzi",0839-6867-5984,rama.fauzi@email.com,Medan,"Sumatera Utara",Gold,2025-01-03,active
+CUS01362,"Rina Andriani",,rina.andriani@yahoo.com,Medan,"Sumatera Utara",Regular,2022-05-25,active
+CUS01363,"Irfan Permata",0892-8450-5877,irfan.permata@outlook.com,Medan,"Sumatera Utara",Platinum,2022-11-13,active
+CUS01364,"Bayu Novianti",0831-4891-3778,,Medan,"Sumatera Utara",Regular,2024-01-23,active
+CUS01365,"Ayu Kartika",0897-9130-3935,ayu.kartika@yahoo.com,Medan,"Sumatera Utara",Regular,2023-01-13,active
+CUS01366,"Nando Wibowo",0826-4666-5951,,Medan,"Sumatera Utara",Regular,2024-06-26,active
+CUS01367,"Diah Manurung",0861-9081-1310,diah.manurung@gmail.com,Medan,"Sumatera Utara",Regular,2023-11-17,active
+CUS01368,"Ratna Pertiwi",0848-3202-9781,ratna.pertiwi@gmail.com,Medan,"Sumatera Utara",Regular,2025-08-07,active
+CUS01369,"Bambang Siregar",0855-9812-7824,,Medan,"Sumatera Utara",Regular,2023-03-28,active
+CUS01370,"Fahmi Kartika",0851-3467-8466,fahmi.kartika@email.com,Medan,"Sumatera Utara",Silver,2025-03-27,active
+CUS01371,"Fajar Basuki",0889-3526-8121,,Medan,"Sumatera Utara",Platinum,2021-08-27,active
+CUS01372,"Sinta Mardiana",0851-3311-3498,,Medan,"Sumatera Utara",Regular,2024-06-12,active
+CUS01373,"Yesi Basuki",0889-1946-3524,yesi.basuki@yahoo.com,Medan,"Sumatera Utara",Gold,2024-05-25,active
+CUS01374,"Aji Wijaya",0831-8437-4052,aji.wijaya@gmail.com,Medan,"Sumatera Utara",Platinum,2021-02-27,active
+CUS01375,"Doni Astuti",,doni.astuti@yahoo.com,Medan,"Sumatera Utara",Regular,2025-04-10,active
+CUS01376,"Faisal Sihombing",0851-2123-3775,faisal.sihombing@yahoo.com,Medan,"Sumatera Utara",Regular,2025-06-17,active
+CUS01377,"Arif Irawan",0876-3379-4781,,Medan,"Sumatera Utara",Regular,2023-05-24,active
+CUS01378,"Edo Gunawan",0875-7114-9460,edo.gunawan@yahoo.com,Medan,"Sumatera Utara",Regular,2024-10-02,active
+CUS01379,"Firman Nasution",0886-1063-3253,firman.nasution@yahoo.com,Medan,"Sumatera Utara",Silver,2021-01-26,active
+CUS01380,"Bayu Handayani",0820-3677-7249,bayu.handayani@email.com,Medan,"Sumatera Utara",Gold,2022-06-12,active
+CUS01381,"Gilang Handayani",0891-2894-1157,gilang.handayani@yahoo.com,Medan,"Sumatera Utara",Regular,2023-07-01,active
+CUS01382,"Aji Wibowo",0864-1242-1752,aji.wibowo@yahoo.com,Medan,"Sumatera Utara",Silver,2024-05-08,active
+CUS01383,"Rina Lestari",0856-8431-4461,,Medan,"Sumatera Utara",Silver,2019-11-26,inactive
+CUS01384,"Winda Siregar",0879-7485-6969,,Medan,"Sumatera Utara",Regular,2024-12-13,active
+CUS01385,"Firman Wulandari",0860-4457-8658,,Medan,"Sumatera Utara",Regular,2023-02-24,active
+CUS01386,"Nisa Pertiwi",0810-3153-7776,nisa.pertiwi@gmail.com,Medan,"Sumatera Utara",Gold,2022-10-23,active
+CUS01387,"Nisa Susanti",0849-4179-1487,nisa.susanti@outlook.com,Surabaya,"Jawa Timur",Regular,2024-11-01,active
+CUS01388,"Salma Wibowo",0852-9621-9724,salma.wibowo@email.com,Surabaya,"Jawa Timur",Regular,2023-03-10,active
+CUS01389,"Raka Panggabean",0882-6150-2394,raka.panggabean@email.com,Surabaya,"Jawa Timur",Regular,2024-10-08,active
+CUS01390,"Tegar Fauzi",0839-7714-9930,,Surabaya,"Jawa Timur",Gold,2023-10-24,active
+CUS01391,"Oka Prasetyo",0898-2432-7501,oka.prasetyo@outlook.com,Surabaya,"Jawa Timur",Regular,2020-04-24,active
+CUS01392,"Nisa Dalimunthe",,,Surabaya,"Jawa Timur",Regular,2024-06-25,active
+CUS01393,"Rudi Astuti",0854-1977-2099,rudi.astuti@gmail.com,Surabaya,"Jawa Timur",Silver,2023-07-22,active
+CUS01394,"Nisa Pratama",,nisa.pratama@email.com,Surabaya,"Jawa Timur",Regular,2023-11-28,active
+CUS01395,"Yogi Kusuma",0863-2252-7243,yogi.kusuma@yahoo.com,Surabaya,"Jawa Timur",Regular,2024-05-23,active
+CUS01396,"Citra Basuki",0863-4385-7142,citra.basuki@gmail.com,Surabaya,"Jawa Timur",Regular,2019-10-19,active
+CUS01397,"Gita Putri",0859-4315-5323,gita.putri@gmail.com,Surabaya,"Jawa Timur",Silver,2022-10-02,active
+CUS01398,"Nando Simanjuntak",,,Surabaya,"Jawa Timur",Regular,2024-06-04,active
+CUS01399,"Salma Sari",,,Surabaya,"Jawa Timur",Platinum,2023-05-01,active
+CUS01400,"Kiki Pertiwi",0824-1132-4062,kiki.pertiwi@gmail.com,Surabaya,"Jawa Timur",Regular,2021-08-19,active
+CUS01401,"Cahyo Setiawan",0852-6714-9675,,Surabaya,"Jawa Timur",Regular,2022-01-03,active
+CUS01402,"Irfan Setiawan",,,Surabaya,"Jawa Timur",Regular,2023-04-22,active
+CUS01403,"Oka Utami",0833-5302-4457,,Surabaya,"Jawa Timur",Regular,2025-10-09,inactive
+CUS01404,"Yoga Manurung",0815-9596-5166,yoga.manurung@gmail.com,Surabaya,"Jawa Timur",Regular,2025-02-03,active
+CUS01405,"Irfan Mardiana",,irfan.mardiana@email.com,Surabaya,"Jawa Timur",Gold,2025-10-24,active
+CUS01406,"Rara Sihombing",0838-2006-4933,,Surabaya,"Jawa Timur",Regular,2021-12-14,active
+CUS01407,"Citra Dalimunthe",0820-6882-7423,citra.dalimunthe@gmail.com,Surabaya,"Jawa Timur",Regular,2022-08-03,active
+CUS01408,"Rina Susanti",,rina.susanti@gmail.com,Surabaya,"Jawa Timur",Gold,2022-07-27,active
+CUS01409,"Rina Kartika",,rina.kartika@email.com,Surabaya,"Jawa Timur",Gold,2021-02-04,inactive
+CUS01410,"Reza Dalimunthe",0820-8372-6163,,Surabaya,"Jawa Timur",Silver,2025-01-06,active
+CUS01411,"Anggi Permata",0883-6139-4077,,Surabaya,"Jawa Timur",Regular,2021-08-07,active
+CUS01412,"Rina Susanti",0830-3288-9567,rina.susanti@gmail.com,Surabaya,"Jawa Timur",Regular,2022-01-03,active
+CUS01413,"Intan Situmorang",0898-9875-3720,intan.situmorang@outlook.com,Surabaya,"Jawa Timur",Silver,2024-10-23,active
+CUS01414,"Dian Napitupulu",0811-9113-7736,dian.napitupulu@yahoo.com,Surabaya,"Jawa Timur",Regular,2023-01-02,active
+CUS01415,"Faisal Ramadhan",0880-5468-6023,faisal.ramadhan@yahoo.com,Surabaya,"Jawa Timur",Regular,2022-11-26,active
+CUS01416,"Shelly Mardiana",0853-2422-7402,shelly.mardiana@gmail.com,Surabaya,"Jawa Timur",Silver,2023-04-06,active
+CUS01417,"Kartika Andriani",0891-3135-4886,kartika.andriani@yahoo.com,Surabaya,"Jawa Timur",Regular,2023-03-10,active
+CUS01418,"Winda Pratama",0897-8692-2991,winda.pratama@yahoo.com,Surabaya,"Jawa Timur",Platinum,2025-05-12,active
+CUS01419,"Rio Dalimunthe",0825-4133-9068,rio.dalimunthe@gmail.com,Surabaya,"Jawa Timur",Gold,2024-06-02,active
+CUS01420,"Cahyo Wijaya",0892-4239-9683,cahyo.wijaya@outlook.com,Surabaya,"Jawa Timur",Regular,2021-12-18,active
+CUS01421,"Bagas Susanti",0888-1248-1483,,Surabaya,"Jawa Timur",Regular,2019-11-13,inactive
+CUS01422,"Ayu Lestari",0837-4536-2371,ayu.lestari@email.com,Surabaya,"Jawa Timur",Platinum,2024-12-13,active
+CUS01423,"Alfi Novianti",0872-4234-3433,,Surabaya,"Jawa Timur",Gold,2022-10-13,active
+CUS01424,"Andi Lestari",,andi.lestari@gmail.com,Surabaya,"Jawa Timur",Platinum,2019-06-18,active
+CUS01425,"Arif Dalimunthe",0878-4323-7807,arif.dalimunthe@email.com,Surabaya,"Jawa Timur",Silver,2021-10-15,active
+CUS01426,"Nando Handayani",,,Surabaya,"Jawa Timur",Gold,2024-12-04,active
+CUS01427,"Novi Manurung",0895-1796-4207,novi.manurung@yahoo.com,Surabaya,"Jawa Timur",Regular,2024-07-21,active
+CUS01428,"Yuni Novianti",0890-8613-6545,yuni.novianti@yahoo.com,Surabaya,"Jawa Timur",Regular,2024-09-05,active
+CUS01429,"Rama Wahyuni",0820-7292-9853,rama.wahyuni@yahoo.com,Surabaya,"Jawa Timur",Regular,2020-03-25,active
+CUS01430,"Tari Siregar",0810-5165-7437,tari.siregar@gmail.com,Surabaya,"Jawa Timur",Regular,2023-07-05,active
+CUS01431,"Andi Simanjuntak",0842-2679-1368,,Surabaya,"Jawa Timur",Regular,2022-10-21,active
+CUS01432,"Dewi Kartika",0819-6527-7647,,Surabaya,"Jawa Timur",Silver,2024-07-08,active
+CUS01433,"Galih Haryanto",0872-1059-2605,,Surabaya,"Jawa Timur",Gold,2023-08-13,active
+CUS01434,"Rendra Hartono",0848-3478-2632,,Surabaya,"Jawa Timur",Silver,2022-06-15,active
+CUS01435,"Oka Putri",0886-9729-9546,oka.putri@outlook.com,Surabaya,"Jawa Timur",Gold,2022-09-14,active
+CUS01436,"Raka Ramadhan",0836-1711-7005,raka.ramadhan@email.com,Surabaya,"Jawa Timur",Silver,2019-09-09,active
+CUS01437,"Oka Pratama",,oka.pratama@gmail.com,Surabaya,"Jawa Timur",Silver,2021-02-01,active
+CUS01438,"Arief Hidayat",0813-9268-8523,,Surabaya,"Jawa Timur",Gold,2024-07-02,active
+CUS01439,"Tegar Dalimunthe",,,Surabaya,"Jawa Timur",Gold,2024-04-18,active
+CUS01440,"Cindy Arifin",0860-5537-9882,cindy.arifin@outlook.com,Surabaya,"Jawa Timur",Regular,2021-06-10,active
+CUS01441,"Alfi Basuki",0851-9031-8052,,Surabaya,"Jawa Timur",Regular,2025-09-10,active
+CUS01442,"Salma Susanti",0843-9346-1194,,Surabaya,"Jawa Timur",Regular,2022-04-07,active
+CUS01443,"Aldo Permata",0892-3674-9638,aldo.permata@outlook.com,Surabaya,"Jawa Timur",Regular,2022-03-12,inactive
+CUS01444,"Alfi Herman",0881-8566-2516,alfi.herman@outlook.com,Surabaya,"Jawa Timur",Regular,2024-02-12,active
+CUS01445,"Tiara Rahmawati",0891-3060-1893,tiara.rahmawati@yahoo.com,Surabaya,"Jawa Timur",Gold,2019-10-24,inactive
+CUS01446,"Fitri Wulandari",,fitri.wulandari@outlook.com,Surabaya,"Jawa Timur",Regular,2024-07-24,active
+CUS01447,"Arif Wulandari",0832-8931-2546,arif.wulandari@outlook.com,Surabaya,"Jawa Timur",Platinum,2023-01-18,inactive
+CUS01448,"Irfan Santoso",0888-7282-6628,irfan.santoso@yahoo.com,Surabaya,"Jawa Timur",Silver,2022-09-16,active
+CUS01449,"Maya Basuki",0813-3248-5424,maya.basuki@outlook.com,Surabaya,"Jawa Timur",Platinum,2022-11-01,active
+CUS01450,"Edo Saputra",0839-3369-3379,edo.saputra@email.com,Surabaya,"Jawa Timur",Regular,2024-03-10,active
+CUS01451,"Bima Andriani",0824-6629-5684,bima.andriani@gmail.com,Surabaya,"Jawa Timur",Silver,2022-02-23,active
+CUS01452,"Reza Fauzi",,,Surabaya,"Jawa Timur",Silver,2023-05-06,active
+CUS01453,"Rian Permata",0846-3362-4624,rian.permata@gmail.com,Surabaya,"Jawa Timur",Regular,2022-08-16,active
+CUS01454,"Dimas Susanti",,,Surabaya,"Jawa Timur",Silver,2024-02-14,active
+CUS01455,"Yuni Susilo",,yuni.susilo@outlook.com,Surabaya,"Jawa Timur",Regular,2022-02-09,active
+CUS01456,"Adit Setiawan",,,Surabaya,"Jawa Timur",Regular,2022-12-11,active
+CUS01457,"Oka Yulianti",0858-1695-9654,,Surabaya,"Jawa Timur",Gold,2024-04-23,active
+CUS01458,"Resty Pratama",0825-4980-6744,resty.pratama@yahoo.com,Surabaya,"Jawa Timur",Silver,2021-12-12,inactive
+CUS01459,"Dina Wulandari",0877-2270-1976,,Surabaya,"Jawa Timur",Silver,2024-06-15,active
+CUS01460,"Arief Herman",0856-4510-5853,arief.herman@email.com,Surabaya,"Jawa Timur",Gold,2023-04-10,active
+CUS01461,"Joko Permata",0827-6547-7065,,Surabaya,"Jawa Timur",Gold,2023-01-06,active
+CUS01462,"Shelly Santoso",0896-7232-9200,shelly.santoso@yahoo.com,Surabaya,"Jawa Timur",Silver,2025-08-11,active
+CUS01463,"Bayu Situmorang",0843-4946-8085,,Surabaya,"Jawa Timur",Regular,2021-05-25,inactive
+CUS01464,"Cahyo Mardiana",0844-5385-2898,,Surabaya,"Jawa Timur",Regular,2023-08-10,active
+CUS01465,"Sinta Nasution",0837-7503-5934,sinta.nasution@outlook.com,Surabaya,"Jawa Timur",Platinum,2025-10-17,active
+CUS01466,"Yesi Anggraini",,yesi.anggraini@outlook.com,Surabaya,"Jawa Timur",Gold,2020-08-13,active
+CUS01467,"Maya Astuti",0869-5065-6464,maya.astuti@gmail.com,Surabaya,"Jawa Timur",Regular,2024-09-02,active
+CUS01468,"Alfi Purnomo",0863-8904-5955,,Surabaya,"Jawa Timur",Gold,2024-12-18,inactive
+CUS01469,"Agus Susanti",0872-2941-3999,,Surabaya,"Jawa Timur",Regular,2022-12-14,active
+CUS01470,"Andi Wahyuni",0886-8998-8211,,Surabaya,"Jawa Timur",Regular,2023-10-27,active
+CUS01471,"Bima Panggabean",0864-6076-7555,,Surabaya,"Jawa Timur",Silver,2022-09-24,active
+CUS01472,"Diah Andriani",,,Surabaya,"Jawa Timur",Platinum,2021-07-02,inactive
+CUS01473,"Bagas Panggabean",0822-7231-7825,bagas.panggabean@yahoo.com,Surabaya,"Jawa Timur",Silver,2023-06-23,active
+CUS01474,"Fitri Saputra",0868-6172-4730,fitri.saputra@email.com,Surabaya,"Jawa Timur",Regular,2021-08-07,inactive
+CUS01475,"Galih Putri",,galih.putri@email.com,Surabaya,"Jawa Timur",Regular,2020-06-17,active
+CUS01476,"Fahmi Arifin",0820-1690-3722,,Surabaya,"Jawa Timur",Silver,2023-10-04,active
+CUS01477,"Krisna Novianti",0849-9416-9651,,Surabaya,"Jawa Timur",Regular,2023-02-03,inactive
+CUS01478,"Rani Suryana",0821-8608-6865,,Surabaya,"Jawa Timur",Silver,2024-01-22,inactive
+CUS01479,"Rizky Rahmawati",0857-7482-4825,rizky.rahmawati@yahoo.com,Surabaya,"Jawa Timur",Regular,2021-07-21,active
+CUS01480,"Edo Hartono",0843-1904-1298,edo.hartono@gmail.com,Surabaya,"Jawa Timur",Regular,2024-05-05,active
+CUS01481,"Yogi Wulandari",,,Surabaya,"Jawa Timur",Silver,2025-02-28,inactive
+CUS01482,"Lusi Herman",0856-1668-4337,lusi.herman@outlook.com,Surabaya,"Jawa Timur",Regular,2022-06-04,active
+CUS01483,"Shelly Wahyuni",0880-3512-3999,,Surabaya,"Jawa Timur",Regular,2022-06-23,active
+CUS01484,"Gita Sihombing",0843-8347-1850,gita.sihombing@outlook.com,Surabaya,"Jawa Timur",Regular,2022-12-26,active
+CUS01485,"Bayu Permata",0883-5474-3414,,Surabaya,"Jawa Timur",Silver,2025-05-24,active
+CUS01486,"Bayu Santoso",0891-1687-3451,bayu.santoso@outlook.com,Surabaya,"Jawa Timur",Silver,2022-11-10,active
+CUS01487,"Dinda Anggraini",0823-8520-4222,,Surabaya,"Jawa Timur",Gold,2019-01-27,active
+CUS01488,"Prima Napitupulu",,prima.napitupulu@gmail.com,Surabaya,"Jawa Timur",Platinum,2023-05-01,active
+CUS01489,"Winda Yulianti",,,Surabaya,"Jawa Timur",Regular,2023-12-05,active
+CUS01490,"Doni Fauzi",0814-5592-5186,,Surabaya,"Jawa Timur",Regular,2021-11-04,active
+CUS01491,"Andi Purnomo",0886-7545-8938,,Surabaya,"Jawa Timur",Regular,2021-01-17,active
+CUS01492,"Laras Wibowo",0825-9683-1560,,Surabaya,"Jawa Timur",Platinum,2024-06-14,active
+CUS01493,"Nando Wahyuni",0817-8714-5154,nando.wahyuni@email.com,Surabaya,"Jawa Timur",Regular,2022-01-16,active
+CUS01494,"Sinta Astuti",,,Surabaya,"Jawa Timur",Regular,2023-12-19,active
+CUS01495,"Rudi Susilo",,rudi.susilo@email.com,Surabaya,"Jawa Timur",Regular,2023-05-06,active
+CUS01496,"Nina Harahap",0863-6490-2391,nina.harahap@gmail.com,Surabaya,"Jawa Timur",Gold,2023-06-28,active
+CUS01497,"Rian Novianti",,,Surabaya,"Jawa Timur",Regular,2022-01-19,inactive
+CUS01498,"Arief Novianti",0819-3775-3699,arief.novianti@outlook.com,Surabaya,"Jawa Timur",Regular,2023-07-22,active
+CUS01499,"Kartika Andriani",0872-7731-8182,,Surabaya,"Jawa Timur",Gold,2024-05-11,inactive
+CUS01500,"Rani Santoso",0876-1872-2815,rani.santoso@email.com,Surabaya,"Jawa Timur",Platinum,2019-12-17,active
+CUS01501,"Andi Wibowo",0851-9089-8687,,Surabaya,"Jawa Timur",Regular,2023-11-10,inactive
+CUS01502,"Krisna Nasution",0840-7620-9281,krisna.nasution@gmail.com,Surabaya,"Jawa Timur",Regular,2022-12-11,active
+CUS01503,"Dimas Dalimunthe",0815-7997-2361,dimas.dalimunthe@yahoo.com,Surabaya,"Jawa Timur",Silver,2023-06-15,active
+CUS01504,"Tika Novianti",0885-7920-3894,tika.novianti@gmail.com,Surabaya,"Jawa Timur",Regular,2023-12-08,active
+CUS01505,"Lina Mardiana",0852-5846-3342,lina.mardiana@yahoo.com,Surabaya,"Jawa Timur",Regular,2025-03-15,active
+CUS01506,"Nina Maulana",0833-4476-1676,nina.maulana@outlook.com,Surabaya,"Jawa Timur",Regular,2021-01-12,active
+CUS01507,"Yoga Fitriani",0879-8966-1683,yoga.fitriani@email.com,Surabaya,"Jawa Timur",Regular,2024-04-23,active
+CUS01508,"Indah Wibowo",0862-8323-6791,,Surabaya,"Jawa Timur",Regular,2023-08-06,active
+CUS01509,"Salma Haryanto",0833-5497-8574,salma.haryanto@outlook.com,Surabaya,"Jawa Timur",Platinum,2021-04-13,active
+CUS01510,"Rani Manurung",0838-2014-3415,rani.manurung@outlook.com,Surabaya,"Jawa Timur",Regular,2022-03-22,active
+CUS01511,"Prima Sihombing",0824-7248-8202,,Surabaya,"Jawa Timur",Regular,2020-06-13,active
+CUS01512,"Sari Fauzi",,sari.fauzi@yahoo.com,Surabaya,"Jawa Timur",Regular,2022-01-13,active
+CUS01513,"Fitri Simanjuntak",0898-4281-8431,,Surabaya,"Jawa Timur",Regular,2020-02-28,active
+CUS01514,"Eko Suryana",0858-9256-9726,,Surabaya,"Jawa Timur",Gold,2024-03-08,active
+CUS01515,"Dewi Hidayat",,dewi.hidayat@outlook.com,Surabaya,"Jawa Timur",Silver,2022-08-22,active
+CUS01516,"Catur Napitupulu",0891-2459-4286,catur.napitupulu@email.com,Surabaya,"Jawa Timur",Regular,2021-09-22,active
+CUS01517,"Via Hartono",0889-8375-2786,,Surabaya,"Jawa Timur",Silver,2020-04-13,active
+CUS01518,"Bagas Suryana",0884-5674-8425,,Surabaya,"Jawa Timur",Gold,2025-09-21,active
+CUS01519,"Bambang Sari",0826-8553-6568,bambang.sari@outlook.com,Surabaya,"Jawa Timur",Platinum,2024-12-24,active
+CUS01520,"Yogi Kusuma",,yogi.kusuma@outlook.com,Surabaya,"Jawa Timur",Silver,2023-04-20,active
+CUS01521,"Lusi Harahap",,lusi.harahap@email.com,Surabaya,"Jawa Timur",Regular,2019-07-02,active
+CUS01522,"Aji Siregar",,,Surabaya,"Jawa Timur",Regular,2019-02-26,inactive
+CUS01523,"Evi Fauzi",,,Surabaya,"Jawa Timur",Platinum,2021-12-17,inactive
+CUS01524,"Dani Hidayat",,dani.hidayat@outlook.com,Surabaya,"Jawa Timur",Regular,2023-03-17,active
+CUS01525,"Adit Haryanto",0839-2342-4781,,Surabaya,"Jawa Timur",Regular,2024-03-23,active
+CUS01526,"Krisna Purnomo",,krisna.purnomo@email.com,Surabaya,"Jawa Timur",Gold,2025-11-04,active
+CUS01527,"Faisal Manurung",0895-2228-5199,faisal.manurung@email.com,Surabaya,"Jawa Timur",Regular,2021-09-15,active
+CUS01528,"Tari Napitupulu",0863-9618-1653,,Surabaya,"Jawa Timur",Silver,2021-02-07,active
+CUS01529,"Vina Andriani",0862-4993-4757,,Surabaya,"Jawa Timur",Platinum,2022-12-08,active
+CUS01530,"Novi Andriani",0833-6924-9185,novi.andriani@email.com,Surabaya,"Jawa Timur",Regular,2024-07-27,active
+CUS01531,"Rendra Dalimunthe",0863-8635-9119,rendra.dalimunthe@email.com,Surabaya,"Jawa Timur",Silver,2024-11-09,active
+CUS01532,"Anggi Novianti",0838-4137-7979,anggi.novianti@yahoo.com,Surabaya,"Jawa Timur",Regular,2022-03-23,active
+CUS01533,"Dimas Marlina",0811-5533-4360,,Surabaya,"Jawa Timur",Regular,2023-01-10,active
+CUS01534,"Dian Wahyuni",,,Surabaya,"Jawa Timur",Gold,2024-04-12,active
+CUS01535,"Bagas Maulana",0862-4742-8440,bagas.maulana@gmail.com,Surabaya,"Jawa Timur",Silver,2021-08-05,active
+CUS01536,"Nando Wulandari",,,Surabaya,"Jawa Timur",Regular,2025-03-28,active
+CUS01537,"Firman Yulianti",0851-7797-6345,firman.yulianti@yahoo.com,Surabaya,"Jawa Timur",Gold,2024-10-10,active
+CUS01538,"Winda Sari",0894-4932-3171,,Surabaya,"Jawa Timur",Regular,2023-03-11,active
+CUS01539,"Krisna Simanjuntak",0829-1778-3015,krisna.simanjuntak@email.com,Surabaya,"Jawa Timur",Silver,2024-04-02,active
+CUS01540,"Rudi Siregar",0887-7572-1411,rudi.siregar@gmail.com,Surabaya,"Jawa Timur",Regular,2023-10-22,active
+CUS01541,"Gita Saputra",,gita.saputra@yahoo.com,Surabaya,"Jawa Timur",Platinum,2019-05-19,active
+CUS01542,"Dinda Nasution",,,Surabaya,"Jawa Timur",Silver,2022-05-06,active
+CUS01543,"Yusuf Sari",0850-4044-5888,,Surabaya,"Jawa Timur",Gold,2024-04-14,active
+CUS01544,"Doni Novianti",,,Surabaya,"Jawa Timur",Platinum,2022-09-13,active
+CUS01545,"Sinta Ramadhan",0825-4093-5081,sinta.ramadhan@email.com,Surabaya,"Jawa Timur",Regular,2024-07-24,active
+CUS01546,"Kartika Kusuma",0831-6065-6187,,Surabaya,"Jawa Timur",Regular,2021-11-07,active
+CUS01547,"Tari Herman",0828-8519-7986,,Surabaya,"Jawa Timur",Regular,2021-05-14,active
+CUS01548,"Cahyo Wibowo",,,Surabaya,"Jawa Timur",Platinum,2024-07-22,inactive
+CUS01549,"Firman Arifin",0886-8449-9281,firman.arifin@email.com,Surabaya,"Jawa Timur",Regular,2022-06-03,active
+CUS01550,"Faisal Yulianti",0826-2807-5755,,Surabaya,"Jawa Timur",Regular,2023-01-21,active
+CUS01551,"Hendra Kartika",0850-2884-1146,,Surabaya,"Jawa Timur",Regular,2024-11-24,active
+CUS01552,"Sinta Prasetyo",0841-7063-1874,sinta.prasetyo@outlook.com,Surabaya,"Jawa Timur",Silver,2022-08-09,active
+CUS01553,"Bayu Pertiwi",,,Surabaya,"Jawa Timur",Gold,2021-11-08,active
+CUS01554,"Arief Haryanto",0840-7301-9117,,Surabaya,"Jawa Timur",Gold,2022-04-15,inactive
+CUS01555,"Yuni Anggraini",,,Surabaya,"Jawa Timur",Gold,2023-06-25,inactive
+CUS01556,"Mira Basuki",0853-7676-1669,,Surabaya,"Jawa Timur",Gold,2021-01-20,active
+CUS01557,"Lusi Herman",,,Surabaya,"Jawa Timur",Regular,2019-05-28,active
+CUS01558,"Kartika Fitriani",0890-4635-6886,kartika.fitriani@gmail.com,Surabaya,"Jawa Timur",Silver,2024-09-18,inactive
+CUS01559,"Reza Nugroho",0868-2153-8678,reza.nugroho@email.com,Surabaya,"Jawa Timur",Silver,2021-01-23,active
+CUS01560,"Adi Marlina",0858-8001-2772,,Surabaya,"Jawa Timur",Platinum,2021-04-05,active
+CUS01561,"Putri Anggraini",,putri.anggraini@email.com,Surabaya,"Jawa Timur",Regular,2025-01-08,active
+CUS01562,"Maya Saputra",0893-8596-2460,,Surabaya,"Jawa Timur",Regular,2023-01-05,active
+CUS01563,"Arif Sihombing",0821-5313-9864,arif.sihombing@yahoo.com,Surabaya,"Jawa Timur",Platinum,2023-06-23,active
+CUS01564,"Aldo Wijaya",,,Surabaya,"Jawa Timur",Platinum,2021-04-19,active
+CUS01565,"Edo Wibowo",0857-9496-3781,edo.wibowo@gmail.com,Surabaya,"Jawa Timur",Regular,2023-02-18,inactive
+CUS01566,"Kiki Kusuma",0830-3395-5713,,Surabaya,"Jawa Timur",Silver,2019-05-11,active
+CUS01567,"Adit Wijaya",0816-7968-3228,adit.wijaya@gmail.com,Surabaya,"Jawa Timur",Regular,2023-05-19,active
+CUS01568,"Irfan Setiawan",0843-2691-4494,,Surabaya,"Jawa Timur",Regular,2025-11-02,active
+CUS01569,"Nadia Gunawan",0875-2557-6257,nadia.gunawan@email.com,Surabaya,"Jawa Timur",Regular,2022-08-24,active
+CUS01570,"Nisa Santoso",0867-8414-6466,nisa.santoso@yahoo.com,Surabaya,"Jawa Timur",Regular,2020-03-28,active
+CUS01571,"Citra Hartono",0830-7591-2107,,Surabaya,"Jawa Timur",Gold,2021-11-23,active
+CUS01572,"Kiki Fauzi",0840-7387-4089,kiki.fauzi@yahoo.com,Surabaya,"Jawa Timur",Silver,2024-01-13,active
+CUS01573,"Fahmi Manurung",0877-1031-6512,fahmi.manurung@yahoo.com,Surabaya,"Jawa Timur",Platinum,2023-12-21,active
+CUS01574,"Rendra Wijaya",,,Surabaya,"Jawa Timur",Regular,2021-02-18,active
+CUS01575,"Dimas Siregar",,,Surabaya,"Jawa Timur",Silver,2022-03-09,active
+CUS01576,"Yogi Dalimunthe",0846-8864-2850,yogi.dalimunthe@yahoo.com,Surabaya,"Jawa Timur",Regular,2020-10-18,active
+CUS01577,"Siti Yulianti",,siti.yulianti@gmail.com,Surabaya,"Jawa Timur",Regular,2024-05-11,active
+CUS01578,"Eko Wahyuni",0887-7508-9926,eko.wahyuni@outlook.com,Surabaya,"Jawa Timur",Silver,2021-09-16,inactive
+CUS01579,"Tari Kusuma",,,Surabaya,"Jawa Timur",Silver,2023-03-05,active
+CUS01580,"Shelly Gunawan",0826-1770-2694,shelly.gunawan@yahoo.com,Surabaya,"Jawa Timur",Platinum,2025-06-22,active
+CUS01581,"Winda Hartono",0822-9268-3472,winda.hartono@email.com,Surabaya,"Jawa Timur",Regular,2021-03-24,inactive
+CUS01582,"Oka Suryana",0896-6049-2256,,Surabaya,"Jawa Timur",Regular,2021-07-15,active
+CUS01583,"Nando Mardiana",0827-3927-3498,nando.mardiana@yahoo.com,Surabaya,"Jawa Timur",Silver,2021-04-26,active
+CUS01584,"Yogi Lestari",0896-9158-4148,yogi.lestari@outlook.com,Surabaya,"Jawa Timur",Regular,2025-11-18,active
+CUS01585,"Sinta Irawan",0863-4638-9613,,Surabaya,"Jawa Timur",Regular,2024-11-26,active
+CUS01586,"Gilang Fauzi",0868-7183-6993,gilang.fauzi@gmail.com,Surabaya,"Jawa Timur",Regular,2023-08-05,active
+CUS01587,"Kartika Anggraini",0851-4704-6951,kartika.anggraini@gmail.com,Surabaya,"Jawa Timur",Silver,2024-11-27,inactive
+CUS01588,"Oka Kartika",0817-1047-1805,oka.kartika@yahoo.com,Surabaya,"Jawa Timur",Gold,2021-03-09,active
+CUS01589,"Arif Pratama",0895-3156-8312,arif.pratama@outlook.com,Surabaya,"Jawa Timur",Gold,2023-03-05,active
+CUS01590,"Salma Irawan",,,Surabaya,"Jawa Timur",Silver,2021-09-04,active
+CUS01591,"Gilang Hartono",0844-6299-5251,gilang.hartono@gmail.com,Surabaya,"Jawa Timur",Regular,2024-09-06,active
+CUS01592,"Nisa Saputra",0818-6445-2061,,Surabaya,"Jawa Timur",Gold,2025-11-04,active
+CUS01593,"Maya Susanti",,maya.susanti@yahoo.com,Surabaya,"Jawa Timur",Platinum,2021-02-06,active
+CUS01594,"Doni Marlina",0838-8972-5309,doni.marlina@email.com,Surabaya,"Jawa Timur",Silver,2021-08-18,active
+CUS01595,"Putri Wijaya",0887-2158-6573,putri.wijaya@yahoo.com,Surabaya,"Jawa Timur",Regular,2022-06-13,active
+CUS01596,"Kiki Mardiana",0852-9227-1753,,Surabaya,"Jawa Timur",Regular,2019-11-14,active
+CUS01597,"Putri Susanti",0815-9249-3551,putri.susanti@yahoo.com,Surabaya,"Jawa Timur",Platinum,2025-01-17,active
+CUS01598,"Novi Sari",,,Surabaya,"Jawa Timur",Regular,2020-02-23,active
+CUS01599,"Aji Yulianti",0822-8986-9407,aji.yulianti@email.com,Surabaya,"Jawa Timur",Silver,2021-12-26,active
+CUS01600,"Gita Handayani",0832-8294-8191,gita.handayani@yahoo.com,Surabaya,"Jawa Timur",Regular,2023-11-07,active
+CUS01601,"Wahyu Marlina",0896-7656-6090,wahyu.marlina@gmail.com,Surabaya,"Jawa Timur",Gold,2025-01-25,active
+CUS01602,"Bella Wulandari",,,Surabaya,"Jawa Timur",Regular,2024-04-20,active
+CUS01603,"Citra Napitupulu",0831-4293-7141,,Surabaya,"Jawa Timur",Regular,2024-07-07,active
+CUS01604,"Ayu Maulana",0877-5496-4778,ayu.maulana@email.com,Surabaya,"Jawa Timur",Gold,2025-01-27,active
+CUS01605,"Via Anggraini",0870-2753-7718,,Surabaya,"Jawa Timur",Silver,2024-02-25,active
+CUS01606,"Nina Astuti",0841-9273-2284,,Surabaya,"Jawa Timur",Regular,2021-12-13,inactive
+CUS01607,"Dimas Sihombing",0814-1746-2608,dimas.sihombing@outlook.com,Surabaya,"Jawa Timur",Regular,2023-11-10,active
+CUS01608,"Adi Pertiwi",0846-6607-6736,adi.pertiwi@gmail.com,Surabaya,"Jawa Timur",Regular,2024-08-26,active
+CUS01609,"Intan Permata",0859-3082-4233,intan.permata@email.com,Surabaya,"Jawa Timur",Regular,2024-12-12,active
+CUS01610,"Tika Simanjuntak",0855-6162-6915,,Surabaya,"Jawa Timur",Silver,2025-04-23,active
+CUS01611,"Adi Haryanto",,adi.haryanto@yahoo.com,Surabaya,"Jawa Timur",Regular,2021-10-03,active
+CUS01612,"Yoga Napitupulu",0826-5990-7874,yoga.napitupulu@outlook.com,Surabaya,"Jawa Timur",Regular,2025-06-13,active
+CUS01613,"Putri Permata",0898-3502-8042,putri.permata@yahoo.com,Surabaya,"Jawa Timur",Gold,2023-03-07,active
+CUS01614,"Dian Sari",0838-8269-4938,,Surabaya,"Jawa Timur",Silver,2023-01-07,active
+CUS01615,"Lusi Suryana",0888-1673-5628,lusi.suryana@yahoo.com,Surabaya,"Jawa Timur",Platinum,2023-07-09,active
+CUS01616,"Eko Saputra",0888-3764-5768,eko.saputra@email.com,Surabaya,"Jawa Timur",Platinum,2024-08-01,active
+CUS01617,"Anggi Novianti",0891-1501-7387,anggi.novianti@email.com,Surabaya,"Jawa Timur",Regular,2023-09-24,active
+CUS01618,"Via Siregar",0881-5386-1187,,Surabaya,"Jawa Timur",Regular,2022-10-20,inactive
+CUS01619,"Dian Herman",,dian.herman@yahoo.com,Surabaya,"Jawa Timur",Silver,2022-05-07,active
+CUS01620,"Rian Novianti",,rian.novianti@email.com,Surabaya,"Jawa Timur",Platinum,2024-09-05,active
+CUS01621,"Mega Nugroho",0824-9837-5110,mega.nugroho@outlook.com,Surabaya,"Jawa Timur",Silver,2021-10-25,active
+CUS01622,"Rara Susanti",,rara.susanti@outlook.com,Surabaya,"Jawa Timur",Regular,2022-03-10,inactive
+CUS01623,"Nina Prasetyo",0823-8966-2785,nina.prasetyo@outlook.com,Surabaya,"Jawa Timur",Regular,2024-01-08,active
+CUS01624,"Mira Sihombing",,mira.sihombing@email.com,Surabaya,"Jawa Timur",Regular,2024-03-13,active
+CUS01625,"Alfi Santoso",0814-9241-5275,alfi.santoso@outlook.com,Surabaya,"Jawa Timur",Regular,2023-04-10,active
+CUS01626,"Yogi Santoso",0848-6053-6626,yogi.santoso@outlook.com,Surabaya,"Jawa Timur",Silver,2023-06-03,active
+CUS01627,"Sinta Wibowo",0824-3288-7359,sinta.wibowo@email.com,Surabaya,"Jawa Timur",Platinum,2024-02-20,active
+CUS01628,"Fahmi Wahyuni",0862-5722-7386,fahmi.wahyuni@outlook.com,Surabaya,"Jawa Timur",Silver,2024-10-28,active
+CUS01629,"Lusi Ramadhan",,lusi.ramadhan@yahoo.com,Surabaya,"Jawa Timur",Gold,2021-08-26,active
+CUS01630,"Nisa Irawan",0844-4375-9163,nisa.irawan@email.com,Surabaya,"Jawa Timur",Regular,2024-03-18,inactive
+CUS01631,"Tegar Ramadhan",0840-6828-5738,tegar.ramadhan@outlook.com,Surabaya,"Jawa Timur",Silver,2022-11-03,active
+CUS01632,"Kartika Napitupulu",0818-7663-5737,,Surabaya,"Jawa Timur",Platinum,2025-05-18,active
+CUS01633,"Alfi Situmorang",0871-9528-3042,alfi.situmorang@gmail.com,Surabaya,"Jawa Timur",Silver,2024-12-12,active
+CUS01634,"Edo Wibowo",,edo.wibowo@outlook.com,Surabaya,"Jawa Timur",Gold,2023-01-23,inactive
+CUS01635,"Anggi Wibowo",0850-2820-2469,,Surabaya,"Jawa Timur",Regular,2022-10-27,active
+CUS01636,"Weni Novianti",0875-2288-1919,,Surabaya,"Jawa Timur",Regular,2022-12-24,active
+CUS01637,"Mira Dalimunthe",,mira.dalimunthe@outlook.com,Surabaya,"Jawa Timur",Gold,2025-06-04,active
+CUS01638,"Laras Anggraini",0888-9646-1570,laras.anggraini@gmail.com,Surabaya,"Jawa Timur",Regular,2022-11-08,inactive
+CUS01639,"Fahmi Panggabean",,,Surabaya,"Jawa Timur",Regular,2021-08-05,active
+CUS01640,"Indah Susilo",,,Surabaya,"Jawa Timur",Gold,2025-05-14,active
+CUS01641,"Ratna Utami",0811-2531-3517,,Surabaya,"Jawa Timur",Gold,2024-01-26,active
+CUS01642,"Rio Irawan",,rio.irawan@gmail.com,Surabaya,"Jawa Timur",Regular,2025-12-10,active
+CUS01643,"Gita Pertiwi",0827-3371-2218,,Surabaya,"Jawa Timur",Regular,2021-10-09,active
+CUS01644,"Tiara Rahmawati",,tiara.rahmawati@yahoo.com,Surabaya,"Jawa Timur",Platinum,2023-03-19,active
+CUS01645,"Agus Manurung",,,Surabaya,"Jawa Timur",Regular,2024-04-10,active
+CUS01646,"Aldo Gunawan",0871-5840-6104,,Surabaya,"Jawa Timur",Silver,2023-09-13,active
+CUS01647,"Indah Kartika",0868-1458-9978,,Surabaya,"Jawa Timur",Platinum,2023-11-04,active
+CUS01648,"Eko Setiawan",0889-4590-5644,,Surabaya,"Jawa Timur",Silver,2023-10-17,active
+CUS01649,"Rara Novianti",0874-3604-6914,rara.novianti@outlook.com,Surabaya,"Jawa Timur",Gold,2022-11-20,active
+CUS01650,"Nando Saputra",0838-3039-6046,nando.saputra@yahoo.com,Surabaya,"Jawa Timur",Gold,2022-12-06,active
+CUS01651,"Dina Haryanto",0872-1499-3596,,Surabaya,"Jawa Timur",Regular,2022-10-06,active
+CUS01652,"Aji Prasetyo",,,Surabaya,"Jawa Timur",Regular,2023-06-12,active
+CUS01653,"Rendra Fitriani",0856-9651-8430,rendra.fitriani@gmail.com,Surabaya,"Jawa Timur",Regular,2023-10-08,active
+CUS01654,"Alfi Siregar",0866-4128-9683,alfi.siregar@outlook.com,Surabaya,"Jawa Timur",Regular,2020-01-23,active
+CUS01655,"Prima Sari",,prima.sari@yahoo.com,Surabaya,"Jawa Timur",Silver,2023-01-22,active
+CUS01656,"Rara Wahyuni",0853-7473-4707,,Surabaya,"Jawa Timur",Regular,2022-03-08,active
+CUS01657,"Tika Astuti",,tika.astuti@outlook.com,Surabaya,"Jawa Timur",Regular,2025-01-25,active
+CUS01658,"Dewi Susanti",0844-5910-3428,,Surabaya,"Jawa Timur",Gold,2024-12-07,active
+CUS01659,"Bayu Andriani",0870-9416-6204,,Surabaya,"Jawa Timur",Regular,2019-11-28,inactive
+CUS01660,"Ratna Purnomo",,,Surabaya,"Jawa Timur",Silver,2022-02-14,active
+CUS01661,"Irfan Anggraini",0894-2742-4688,,Surabaya,"Jawa Timur",Silver,2021-06-08,active
+CUS01662,"Nadia Sari",,nadia.sari@gmail.com,Surabaya,"Jawa Timur",Regular,2019-03-12,active
+CUS01663,"Arif Wibowo",,,Surabaya,"Jawa Timur",Regular,2023-03-16,active
+CUS01664,"Vina Susilo",0865-5076-9727,vina.susilo@outlook.com,Surabaya,"Jawa Timur",Gold,2023-11-13,active
+CUS01665,"Fitri Arifin",,,Surabaya,"Jawa Timur",Regular,2023-02-02,inactive
+CUS01666,"Yesi Setiawan",0876-5156-5070,,Surabaya,"Jawa Timur",Regular,2023-02-03,active
+CUS01667,"Rizky Irawan",0863-5479-4790,,Surabaya,"Jawa Timur",Regular,2022-03-11,active
+CUS01668,"Pandu Mardiana",0819-1903-2877,pandu.mardiana@yahoo.com,Surabaya,"Jawa Timur",Gold,2021-08-07,active
+CUS01669,"Fahmi Maulana",0841-5499-4527,fahmi.maulana@gmail.com,Surabaya,"Jawa Timur",Gold,2024-07-20,active
+CUS01670,"Oka Basuki",0844-4444-1138,,Surabaya,"Jawa Timur",Regular,2020-12-25,inactive
+CUS01671,"Indah Hartono",0881-9515-3503,indah.hartono@outlook.com,Surabaya,"Jawa Timur",Platinum,2025-09-28,active
+CUS01672,"Gita Manurung",0831-6205-5757,,Surabaya,"Jawa Timur",Silver,2020-12-08,active
+CUS01673,"Lusi Manurung",0861-4373-6545,lusi.manurung@email.com,Surabaya,"Jawa Timur",Platinum,2021-11-07,active
+CUS01674,"Firman Dalimunthe",0823-7055-4672,,Surabaya,"Jawa Timur",Platinum,2020-05-12,active
+CUS01675,"Irfan Putri",0859-8395-7072,irfan.putri@yahoo.com,Surabaya,"Jawa Timur",Silver,2023-12-03,active
+CUS01676,"Vina Wahyuni",0836-3912-4013,,Surabaya,"Jawa Timur",Platinum,2023-09-09,inactive
+CUS01677,"Rio Wahyuni",,rio.wahyuni@gmail.com,Surabaya,"Jawa Timur",Platinum,2021-07-28,active
+CUS01678,"Yusuf Nugroho",0824-1749-1619,yusuf.nugroho@gmail.com,Surabaya,"Jawa Timur",Silver,2023-03-12,active
+CUS01679,"Sari Hartono",0844-6623-7332,,Surabaya,"Jawa Timur",Silver,2024-09-21,active
+CUS01680,"Eko Panggabean",,eko.panggabean@email.com,Surabaya,"Jawa Timur",Gold,2023-01-05,active
+CUS01681,"Kartika Pertiwi",,kartika.pertiwi@outlook.com,Surabaya,"Jawa Timur",Regular,2020-07-01,active
+CUS01682,"Shelly Dalimunthe",0890-3430-9918,,Surabaya,"Jawa Timur",Regular,2023-05-21,active
+CUS01683,"Aldo Arifin",0865-4973-6655,aldo.arifin@email.com,Surabaya,"Jawa Timur",Gold,2024-11-21,active
+CUS01684,"Oka Irawan",0825-2876-4135,oka.irawan@gmail.com,Surabaya,"Jawa Timur",Platinum,2024-06-23,active
+CUS01685,"Arief Rahmawati",0853-1464-8237,arief.rahmawati@email.com,Surabaya,"Jawa Timur",Silver,2023-11-19,active
+CUS01686,"Adi Susilo",0814-5827-6977,,Surabaya,"Jawa Timur",Silver,2021-02-11,active
+CUS01687,"Galih Arifin",0876-9550-8470,,Surabaya,"Jawa Timur",Regular,2021-01-23,inactive
+CUS01688,"Tika Irawan",0810-1831-3758,,Surabaya,"Jawa Timur",Gold,2020-07-24,inactive
+CUS01689,"Fajar Astuti",0851-1159-4175,,Surabaya,"Jawa Timur",Silver,2025-01-21,active
+CUS01690,"Putri Yulianti",,,Surabaya,"Jawa Timur",Gold,2021-08-16,active
+CUS01691,"Andi Wibowo",0883-7110-3882,andi.wibowo@email.com,Surabaya,"Jawa Timur",Regular,2025-09-15,active
+CUS01692,"Weni Andriani",0820-3446-2198,weni.andriani@gmail.com,Surabaya,"Jawa Timur",Regular,2025-01-27,active
+CUS01693,"Shelly Putri",0840-6207-3859,shelly.putri@yahoo.com,Yogyakarta,"DI Yogyakarta",Gold,2023-05-22,active
+CUS01694,"Cindy Mardiana",0843-2531-6145,,Yogyakarta,"DI Yogyakarta",Silver,2021-05-12,active
+CUS01695,"Tegar Mardiana",0862-7104-4346,,Yogyakarta,"DI Yogyakarta",Regular,2023-08-04,active
+CUS01696,"Tari Anggraini",0826-2059-9409,tari.anggraini@gmail.com,Yogyakarta,"DI Yogyakarta",Regular,2024-11-24,active
+CUS01697,"Fitri Santoso",0850-1117-2407,,Yogyakarta,"DI Yogyakarta",Regular,2024-12-10,inactive
+CUS01698,"Bima Fauzi",0850-5406-3325,,Yogyakarta,"DI Yogyakarta",Gold,2021-03-01,active
+CUS01699,"Sari Santoso",0839-4732-7622,,Yogyakarta,"DI Yogyakarta",Platinum,2022-07-26,active
+CUS01700,"Dani Anggraini",0890-9233-3307,,Yogyakarta,"DI Yogyakarta",Platinum,2024-10-01,active
+CUS01701,"Yoga Nasution",0822-3654-8617,yoga.nasution@outlook.com,Yogyakarta,"DI Yogyakarta",Regular,2022-03-05,active
+CUS01702,"Anggi Manurung",0860-8203-6066,,Yogyakarta,"DI Yogyakarta",Regular,2023-06-05,inactive
+CUS01703,"Lina Marlina",0841-4441-3807,lina.marlina@gmail.com,Yogyakarta,"DI Yogyakarta",Platinum,2021-05-20,active
+CUS01704,"Dewi Nasution",0878-7050-7741,dewi.nasution@yahoo.com,Yogyakarta,"DI Yogyakarta",Platinum,2025-01-13,active
+CUS01705,"Irfan Prasetyo",0870-2328-8998,irfan.prasetyo@gmail.com,Yogyakarta,"DI Yogyakarta",Silver,2020-12-03,active
+CUS01706,"Rio Rahmawati",0825-1923-2048,,Yogyakarta,"DI Yogyakarta",Regular,2021-10-12,inactive
+CUS01707,"Raka Marlina",0892-4192-8681,,Yogyakarta,"DI Yogyakarta",Gold,2024-07-07,active
+CUS01708,"Lina Dalimunthe",0818-3231-7752,,Yogyakarta,"DI Yogyakarta",Regular,2023-09-08,inactive
+CUS01709,"Adit Utami",,,Yogyakarta,"DI Yogyakarta",Regular,2024-12-10,active
+CUS01710,"Fahmi Wibowo",0816-5339-3022,,Yogyakarta,"DI Yogyakarta",Silver,2024-04-26,inactive
+CUS01711,"Fajar Permata",0813-7605-9002,fajar.permata@gmail.com,Yogyakarta,"DI Yogyakarta",Gold,2023-07-27,inactive
+CUS01712,"Intan Utami",0853-8331-8910,intan.utami@yahoo.com,Yogyakarta,"DI Yogyakarta",Regular,2020-03-22,inactive
+CUS01713,"Dian Napitupulu",0866-4944-6861,,Yogyakarta,"DI Yogyakarta",Silver,2022-01-03,active
+CUS01714,"Gita Setiawan",0876-6008-5717,gita.setiawan@yahoo.com,Yogyakarta,"DI Yogyakarta",Regular,2019-06-01,inactive
+CUS01715,"Tari Fauzi",,tari.fauzi@outlook.com,Yogyakarta,"DI Yogyakarta",Regular,2021-11-11,active
+CUS01716,"Arif Andriani",0891-5537-8145,arif.andriani@outlook.com,Yogyakarta,"DI Yogyakarta",Silver,2021-08-10,active
+CUS01717,"Arief Haryanto",0866-9345-8867,arief.haryanto@yahoo.com,Yogyakarta,"DI Yogyakarta",Gold,2025-02-15,active
+CUS01718,"Krisna Saputra",0829-1301-9494,krisna.saputra@gmail.com,Yogyakarta,"DI Yogyakarta",Platinum,2022-04-27,active
+CUS01719,"Reza Haryanto",0866-6873-3040,,Yogyakarta,"DI Yogyakarta",Silver,2022-12-14,active
+CUS01720,"Arief Fitriani",0851-4077-3549,arief.fitriani@outlook.com,Yogyakarta,"DI Yogyakarta",Regular,2025-08-11,active
+CUS01721,"Ayu Haryanto",0816-6934-9190,ayu.haryanto@gmail.com,Yogyakarta,"DI Yogyakarta",Regular,2022-07-08,active
+CUS01722,"Yuni Yulianti",0833-5885-3685,,Yogyakarta,"DI Yogyakarta",Silver,2024-03-28,inactive
+CUS01723,"Agus Simanjuntak",0858-1453-3362,agus.simanjuntak@yahoo.com,Yogyakarta,"DI Yogyakarta",Regular,2020-04-17,active
+CUS01724,"Nisa Santoso",,,Yogyakarta,"DI Yogyakarta",Gold,2025-04-23,active
+CUS01725,"Mira Pratama",0882-8012-8752,mira.pratama@email.com,Yogyakarta,"DI Yogyakarta",Silver,2025-02-18,active
+CUS01726,"Mira Fauzi",0820-4312-6488,mira.fauzi@email.com,Yogyakarta,"DI Yogyakarta",Platinum,2019-04-20,active
+CUS01727,"Tegar Napitupulu",0877-1907-4360,,Yogyakarta,"DI Yogyakarta",Regular,2022-09-06,active
+CUS01728,"Mira Novianti",0893-5886-7563,mira.novianti@email.com,Yogyakarta,"DI Yogyakarta",Silver,2021-12-06,active
+CUS01729,"Pandu Wibowo",0867-5181-2470,pandu.wibowo@yahoo.com,Yogyakarta,"DI Yogyakarta",Silver,2024-01-07,active
+CUS01730,"Mira Wibowo",,mira.wibowo@gmail.com,Yogyakarta,"DI Yogyakarta",Regular,2021-05-03,active
+CUS01731,"Dinda Haryanto",0881-7169-2580,,Yogyakarta,"DI Yogyakarta",Platinum,2021-12-04,active
+CUS01732,"Lina Kusuma",0835-9367-2487,lina.kusuma@outlook.com,Yogyakarta,"DI Yogyakarta",Regular,2021-07-11,inactive
+CUS01733,"Kiki Handayani",0848-7667-9569,kiki.handayani@email.com,Yogyakarta,"DI Yogyakarta",Silver,2025-01-08,active
+CUS01734,"Doni Manurung",0884-9643-8314,doni.manurung@gmail.com,Yogyakarta,"DI Yogyakarta",Silver,2019-03-21,active
+CUS01735,"Doni Marlina",0835-3881-3586,doni.marlina@outlook.com,Yogyakarta,"DI Yogyakarta",Silver,2023-02-04,active
+CUS01736,"Reza Marlina",0892-8971-6645,reza.marlina@outlook.com,Yogyakarta,"DI Yogyakarta",Regular,2022-07-19,active
+CUS01737,"Nando Yulianti",0860-2931-9261,,Yogyakarta,"DI Yogyakarta",Regular,2023-09-28,active
+CUS01738,"Bella Putri",0868-8172-7324,,Yogyakarta,"DI Yogyakarta",Gold,2021-06-09,active
+CUS01739,"Arief Suryana",0890-7682-7908,,Yogyakarta,"DI Yogyakarta",Regular,2022-07-18,inactive
+CUS01740,"Ratna Fitriani",0874-3229-3181,,Yogyakarta,"DI Yogyakarta",Platinum,2019-08-19,active
+CUS01741,"Weni Pertiwi",,weni.pertiwi@gmail.com,Yogyakarta,"DI Yogyakarta",Silver,2021-04-06,inactive
+CUS01742,"Dina Purnomo",,dina.purnomo@gmail.com,Yogyakarta,"DI Yogyakarta",Regular,2024-01-24,active
+CUS01743,"Adit Haryanto",0827-3276-4574,adit.haryanto@outlook.com,Yogyakarta,"DI Yogyakarta",Silver,2023-12-26,inactive
+CUS01744,"Arief Sihombing",0813-4096-8598,,Yogyakarta,"DI Yogyakarta",Regular,2022-08-10,active
+CUS01745,"Dina Harahap",0874-6474-9131,dina.harahap@yahoo.com,Yogyakarta,"DI Yogyakarta",Regular,2023-04-25,inactive
+CUS01746,"Lusi Utami",0858-6780-9979,lusi.utami@outlook.com,Yogyakarta,"DI Yogyakarta",Regular,2020-09-01,active
+CUS01747,"Krisna Susilo",0861-9336-8783,krisna.susilo@outlook.com,Yogyakarta,"DI Yogyakarta",Regular,2025-02-17,active
+CUS01748,"Rara Setiawan",0878-5212-8895,rara.setiawan@outlook.com,Yogyakarta,"DI Yogyakarta",Regular,2022-04-02,active
+CUS01749,"Hafiz Marlina",,,Yogyakarta,"DI Yogyakarta",Gold,2023-02-06,active
+CUS01750,"Diah Wijaya",0894-6120-2586,,Yogyakarta,"DI Yogyakarta",Silver,2021-02-06,active
+CUS01751,"Doni Maulana",0838-3629-1054,doni.maulana@outlook.com,Yogyakarta,"DI Yogyakarta",Silver,2023-02-19,active
+CUS01752,"Catur Handayani",,catur.handayani@gmail.com,Yogyakarta,"DI Yogyakarta",Platinum,2019-06-07,active
+CUS01753,"Wulan Wijaya",0847-9188-1234,wulan.wijaya@yahoo.com,Yogyakarta,"DI Yogyakarta",Platinum,2024-10-13,active
+CUS01754,"Doni Manurung",,,Yogyakarta,"DI Yogyakarta",Regular,2024-11-02,active
+CUS01755,"Faisal Suryana",,,Yogyakarta,"DI Yogyakarta",Regular,2022-10-25,active
+CUS01756,"Bambang Napitupulu",0826-7189-8145,,Yogyakarta,"DI Yogyakarta",Gold,2023-01-12,active
+CUS01757,"Pinky Lestari",,pinky.lestari@outlook.com,Yogyakarta,"DI Yogyakarta",Regular,2024-03-28,active
+CUS01758,"Sari Andriani",0830-2017-6080,sari.andriani@email.com,Yogyakarta,"DI Yogyakarta",Gold,2022-02-07,active
+CUS01759,"Agus Gunawan",0813-2621-6985,agus.gunawan@email.com,Yogyakarta,"DI Yogyakarta",Regular,2020-05-05,inactive
+CUS01760,"Fitri Permata",0892-1242-4614,fitri.permata@yahoo.com,Yogyakarta,"DI Yogyakarta",Silver,2024-02-08,active
+CUS01761,"Nando Manurung",,nando.manurung@outlook.com,Yogyakarta,"DI Yogyakarta",Silver,2024-11-14,active
+CUS01762,"Irfan Nugroho",0819-1244-5159,,Yogyakarta,"DI Yogyakarta",Regular,2021-08-26,active
+CUS01763,"Arif Dalimunthe",0870-6973-1650,arif.dalimunthe@gmail.com,Yogyakarta,"DI Yogyakarta",Regular,2025-03-02,active
+CUS01764,"Gilang Novianti",0866-4328-1117,,Yogyakarta,"DI Yogyakarta",Silver,2021-04-20,active
+CUS01765,"Yesi Arifin",0871-9202-1387,,Yogyakarta,"DI Yogyakarta",Platinum,2023-12-06,active
+CUS01766,"Mega Kusuma",,mega.kusuma@outlook.com,Yogyakarta,"DI Yogyakarta",Gold,2025-02-23,active
+CUS01767,"Tari Fauzi",,tari.fauzi@yahoo.com,Yogyakarta,"DI Yogyakarta",Silver,2023-12-25,active
+CUS01768,"Rani Nugroho",0855-2706-2084,,Yogyakarta,"DI Yogyakarta",Gold,2023-06-16,inactive
+CUS01769,"Weni Mardiana",,weni.mardiana@yahoo.com,Yogyakarta,"DI Yogyakarta",Silver,2024-12-10,inactive
+CUS01770,"Lusi Saputra",0864-2786-5850,lusi.saputra@gmail.com,Yogyakarta,"DI Yogyakarta",Platinum,2024-09-27,active
+CUS01771,"Aji Dalimunthe",,aji.dalimunthe@gmail.com,Yogyakarta,"DI Yogyakarta",Regular,2022-12-09,active
+CUS01772,"Catur Setiawan",0829-4780-8057,catur.setiawan@email.com,Yogyakarta,"DI Yogyakarta",Regular,2023-04-05,active
+CUS01773,"Sari Mardiana",0863-4206-1926,sari.mardiana@email.com,Yogyakarta,"DI Yogyakarta",Regular,2024-06-11,active
+CUS01774,"Alfi Haryanto",,alfi.haryanto@outlook.com,Yogyakarta,"DI Yogyakarta",Regular,2023-07-01,active
+CUS01775,"Pandu Astuti",0860-3801-6644,pandu.astuti@email.com,Yogyakarta,"DI Yogyakarta",Gold,2022-03-03,active
+CUS01776,"Ratna Marlina",0890-4032-3871,,Yogyakarta,"DI Yogyakarta",Regular,2023-11-25,inactive
+CUS01777,"Kartika Setiawan",0865-3529-2310,kartika.setiawan@outlook.com,Yogyakarta,"DI Yogyakarta",Silver,2021-11-02,active
+CUS01778,"Evi Suryana",0826-4051-8742,evi.suryana@yahoo.com,Yogyakarta,"DI Yogyakarta",Silver,2024-03-20,active
+CUS01779,"Bella Sihombing",0873-4805-7332,,Yogyakarta,"DI Yogyakarta",Silver,2024-05-02,active
+CUS01780,"Agus Haryanto",0842-1005-3420,,Yogyakarta,"DI Yogyakarta",Regular,2024-11-15,active
+CUS01781,"Yuni Susanti",0847-1867-1901,yuni.susanti@yahoo.com,Yogyakarta,"DI Yogyakarta",Regular,2024-09-14,active
+CUS01782,"Aji Panggabean",,aji.panggabean@email.com,Yogyakarta,"DI Yogyakarta",Regular,2023-10-16,active
+CUS01783,"Salma Simanjuntak",0839-6072-9682,,Yogyakarta,"DI Yogyakarta",Regular,2021-03-07,active
+CUS01784,"Ayu Sari",0857-8788-7960,ayu.sari@outlook.com,Yogyakarta,"DI Yogyakarta",Silver,2025-04-25,inactive
+CUS01785,"Putri Maulana",0896-7636-9266,putri.maulana@outlook.com,Yogyakarta,"DI Yogyakarta",Regular,2023-08-23,active
+CUS01786,"Fitri Wibowo",0855-7428-7192,,Yogyakarta,"DI Yogyakarta",Silver,2023-07-01,active
+CUS01787,"Lusi Wijaya",0856-1317-7132,lusi.wijaya@email.com,Yogyakarta,"DI Yogyakarta",Platinum,2021-06-10,active
+CUS01788,"Alfi Setiawan",,alfi.setiawan@gmail.com,Yogyakarta,"DI Yogyakarta",Platinum,2023-06-24,active
+CUS01789,"Dinda Susilo",0859-5920-9038,dinda.susilo@outlook.com,Yogyakarta,"DI Yogyakarta",Gold,2022-03-04,active
+CUS01790,"Cindy Yulianti",,cindy.yulianti@email.com,Yogyakarta,"DI Yogyakarta",Gold,2019-07-22,active
+CUS01791,"Gita Simanjuntak",0812-4614-5479,gita.simanjuntak@gmail.com,Yogyakarta,"DI Yogyakarta",Gold,2023-11-07,active
+CUS01792,"Vina Simanjuntak",0854-7516-3644,,Yogyakarta,"DI Yogyakarta",Gold,2021-04-21,active
+CUS01793,"Winda Pratama",0827-6917-4873,winda.pratama@email.com,Yogyakarta,"DI Yogyakarta",Platinum,2020-06-27,active
+CUS01794,"Krisna Santoso",0851-8086-7530,krisna.santoso@outlook.com,Yogyakarta,"DI Yogyakarta",Gold,2022-10-14,active
+CUS01795,"Raka Purnomo",0874-7082-8825,raka.purnomo@gmail.com,Yogyakarta,"DI Yogyakarta",Regular,2022-06-03,active
+CUS01796,"Bagas Dalimunthe",,bagas.dalimunthe@email.com,Yogyakarta,"DI Yogyakarta",Regular,2025-08-23,active
+CUS01797,"Rina Susanti",,rina.susanti@yahoo.com,Yogyakarta,"DI Yogyakarta",Regular,2024-08-26,active
+CUS01798,"Krisna Manurung",0815-1066-8784,krisna.manurung@yahoo.com,Yogyakarta,"DI Yogyakarta",Silver,2022-07-07,active
+CUS01799,"Bella Mardiana",0827-6094-4847,bella.mardiana@gmail.com,Yogyakarta,"DI Yogyakarta",Regular,2023-01-27,inactive
+CUS01800,"Yogi Napitupulu",0848-7136-9829,,Yogyakarta,"DI Yogyakarta",Regular,2022-04-02,active

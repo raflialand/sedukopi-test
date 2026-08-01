@@ -8,18 +8,18 @@ Analyze raw dataset files to extract business context and produce structured doc
 
 ### Requirement: Read Supported Dataset Files
 
-The system SHALL read `.csv`, `.xlsx`, and `.md` files from a `datasets/` directory for analysis.
+The system SHALL read `.csv`, `.xlsx`, and `.md` files from a `data/01-raw/` directory for analysis.
 
 #### Scenario: Reading supported files from datasets directory
 
-- GIVEN a `datasets/` directory exists containing `.csv`, `.xlsx`, and `.md` files
+- GIVEN a `data/01-raw/` directory exists containing `.csv`, `.xlsx`, and `.md` files
 - WHEN the agent reads the directory
 - THEN all supported files SHALL be identified and loaded for analysis
 - AND unsupported file types SHALL be silently skipped and logged in observations
 
 #### Scenario: Empty datasets directory
 
-- GIVEN a `datasets/` directory exists but contains no supported files
+- GIVEN a `data/01-raw/` directory exists but contains no supported files
 - WHEN the agent reads the directory
 - THEN the agent SHALL produce a business context report noting that zero files were found
 - AND the agent SHALL NOT produce an error
@@ -56,7 +56,7 @@ The system SHALL identify relationships between datasets by matching columns acr
 
 #### Scenario: Finding related columns across datasets
 
-- GIVEN two or more datasets in the `datasets/` directory share columns with matching names or overlapping values
+- GIVEN two or more datasets in the `data/01-raw/` directory share columns with matching names or overlapping values
 - WHEN the agent performs relationship detection
 - THEN the agent SHALL document potential foreign key relationships
 - AND the agent SHALL infer cardinality (one-to-one, one-to-many, many-to-many)
@@ -133,7 +133,7 @@ The spec SHALL define behavioral outcomes and SHALL NOT include implementation d
 
 ### In scope
 
-- Reading `.csv`, `.xlsx`, and `.md` files from `datasets/`
+- Reading `.csv`, `.xlsx`, and `.md` files from `data/01-raw/`
 - Inferring column semantics and detecting data quality issues
 - Identifying relationships between datasets and inferring cardinality
 - Producing structured business context documentation in `docs/business-context/`
@@ -141,7 +141,7 @@ The spec SHALL define behavioral outcomes and SHALL NOT include implementation d
 
 ### Out of scope
 
-- Modifying source data in `datasets/`
+- Modifying source data in `data/01-raw/`
 - Connecting to external databases or APIs
 - Producing visualizations or dashboards
 - Executing OpenSpec planning or methodology tasks

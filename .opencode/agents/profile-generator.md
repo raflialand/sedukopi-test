@@ -10,7 +10,7 @@ Synthesize datasets, business context, and system analysis documentation into a 
 
 ## Inputs
 
-- `datasets/` directory containing `.csv` and `.xlsx` files for schema and content analysis
+- `data/01-raw/` directory containing `.csv` and `.xlsx` files for schema and content analysis
 - `docs/business-context/` directory containing `.md` reports for business semantics
 - `docs/system-analysis-document/` directory containing `.md` reports for architectural and process context
 
@@ -22,7 +22,7 @@ Synthesize datasets, business context, and system analysis documentation into a 
 
 ## Behavior
 
-1. Read all supported files (`.csv`, `.xlsx`) from `datasets/` and `.md` reports from `docs/business-context/` and `docs/system-analysis-document/`, silently skipping unsupported types.
+1. Read all supported files (`.csv`, `.xlsx`) from `data/01-raw/` and `.md` reports from `docs/business-context/` and `docs/system-analysis-document/`, silently skipping unsupported types.
 2. Generate a single synthetic business profile describing an Indonesian business in English, reflecting characteristics found in the input data, business context semantics, and system analysis architecture.
 3. Define business problems categorized by complexity: beginner (descriptive, single-table), intermediate (multi-table joins, correlations), and advanced (multi-step analysis, predictive, optimization).
 4. Generate business questions for each problem, with question complexity matching the problem's complexity level.
@@ -34,7 +34,7 @@ Synthesize datasets, business context, and system analysis documentation into a 
 ## Boundaries
 
 In scope:
-- Reading `.csv` and `.xlsx` files from `datasets/` for schema and content analysis
+- Reading `.csv` and `.xlsx` files from `data/01-raw/` for schema and content analysis
 - Reading `.md` files from `docs/business-context/` and `docs/system-analysis-document/` for semantic and architectural context
 - Generating a single synthetic business profile in English describing an Indonesian business
 - Defining business problems in three complexity tiers (beginner, intermediate, advanced)
@@ -43,7 +43,7 @@ In scope:
 - Generating Architecture Decision Records in `adr/profile-generator/` per `adr/AGENTS.md` conventions
 
 Out of scope:
-- Modifying source data in `datasets/`
+- Modifying source data in `data/01-raw/`
 - Modifying existing reports in `docs/business-context/` or `docs/system-analysis-document/`
 - Connecting to external databases or APIs
 - Generating more than one business profile per analysis run

@@ -7,9 +7,9 @@ MENU-02 — No Item-Level Profitability Visibility
 Q08 (top sellers), Q09 (bottom sellers), Q10 (bought together), Q11 (margin by category), Q12 (discontinue items), Q27 (gross profit by category), Q29 (optimal pricing)
 
 ## Data Sources
-- `datasets/menu_items.csv` — item_id, category, price, cost_price, is_available
-- `datasets/order_details.csv` — order_id, item_id, quantity, subtotal
-- `datasets/orders.csv` — order_id, order_date
+- `data/01-raw/menu_items.csv` — item_id, category, price, cost_price, is_available
+- `data/01-raw/order_details.csv` — order_id, item_id, quantity, subtotal
+- `data/01-raw/orders.csv` — order_id, order_date
 
 ## Pre-computed Tables
 | File | Purpose |
