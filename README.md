@@ -25,11 +25,11 @@ sedukopi-sales/
 │   ├── agents/            # 5 agent definitions (openspec + 4 domain agents)
 │   └── package.json       # Plugin dependency declaration
 │
-├── adr/                   # Architecture Decision Records
+├── adr/                   # Architecture Decision Records (numbered agent subfolders)
 │   ├── AGENTS.md          # ADR conventions and template
-│   ├── ADR-001-dataset-analysis-methodology.md
-│   ├── docs-agent/        # ADR-001, ADR-002 (system analysis, data model)
-│   └── profile-generator/ # ADR-003 (profile synthesis)
+│   ├── 01-business-context-analyzer/  # ADR-001 (dataset analysis methodology)
+│   ├── 02-docs-agent/     # ADR-001, ADR-002, ADR-004 (system analysis, data model, customer)
+│   └── 03-profile-generator/  # ADR-003 (profile synthesis)
 │
 ├── blueprints/            # Reusable bootstrap & generation scripts
 │   ├── openspec-blueprint/openspec-blueprint.md  # OpenSpec scaffold manifest
@@ -96,7 +96,7 @@ data/01-raw/ (5 raw CSVs + customer copies)
 05-business-questions/ ─► 06-sql/ ─► 08-dashboard/ ─► menu-performance-dashboard.html + Tableau
 ```
 
-Each domain agent writes an Architecture Decision Record (`adr/<agent>/ADR-NNN-*.md`) and is governed by a canonical spec in `openspec/specs/`. Domain agents never create OpenSpec change proposals — that is `openspec-agent`'s role.
+Each domain agent writes an Architecture Decision Record (`adr/{NN}-<agent>/ADR-NNN-*.md`) and is governed by a canonical spec in `openspec/specs/`. Domain agents never create OpenSpec change proposals — that is `openspec-agent`'s role.
 
 ## System Analysis Document (SAD)
 

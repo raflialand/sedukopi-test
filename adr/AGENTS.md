@@ -7,10 +7,12 @@ Define conventions for Architecture Decision Records (ADRs) in this repository.
 ## Naming Convention
 
 ```
-adr/ADR-{NNN}-{slug}.md
+adr/{NN}-{agent-name}/ADR-{NNN}-{slug}.md
 ```
 
-- `{NNN}`: zero-padded sequential number (e.g. `001`, `012`) scoped globally across all ADRs in the `adr/` directory. Each new ADR uses the next available number after the highest existing number.
+- `{NN}`: zero-padded folder order (e.g. `01`, `02`) reflecting the agent subfolder creation order. Each domain agent that produces ADRs has a numbered subfolder under `adr/` (e.g. `adr/01-business-context-analyzer/`, `adr/02-docs-agent/`, `adr/03-profile-generator/`).
+- `{agent-name}`: the agent that created the ADR, matching its `.opencode/agents/` filename (e.g. `docs-agent`).
+- `{NNN}`: zero-padded sequential number (e.g. `001`, `012`) scoped globally across all ADRs in the `adr/` directory, including agent subfolders. Each new ADR uses the next available number after the highest existing number across all subfolders.
 - `{slug}`: lowercase kebab-case description (e.g. `adopt-postgres-for-persistence`)
 
 ## Template
@@ -51,3 +53,4 @@ Superseded by [ADR-{NNN}](ADR-{NNN}-{slug}.md)
 ## Related
 
 - `openspec/AGENTS.md` — Full methodology (canonical/delta formats, lifecycle, archive safety)
+- `openspec/specs/adr/spec.md` — Canonical spec for the ADR naming convention

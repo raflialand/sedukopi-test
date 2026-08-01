@@ -183,22 +183,22 @@ The system SHALL generate an ADR documenting analytical and architectural decisi
 
 - GIVEN the agent has completed system analysis
 - WHEN the agent produces output
-- THEN an ADR SHALL be written to `adr/docs-agent/ADR-{NNN}-{slug}.md`
+- THEN an ADR SHALL be written to `adr/02-docs-agent/ADR-{NNN}-{slug}.md`
 - AND the ADR SHALL follow the template defined in `adr/AGENTS.md` (Status, Context, Decision, Consequences)
 - AND the ADR SHALL reference the datasets analyzed, business context used, and key architectural decisions
 
 #### Scenario: ADR numbering
 
-- GIVEN previous ADRs exist in `adr/docs-agent/`
+- GIVEN previous ADRs exist in `adr/02-docs-agent/`
 - WHEN the agent generates a new ADR
 - THEN the new ADR SHALL use the next sequential number (zero-padded to three digits)
 - AND the slug SHALL be a lowercase kebab-case description of the analysis
 
 #### Scenario: First ADR generation
 
-- GIVEN the `adr/docs-agent/` directory does not exist
+- GIVEN the `adr/02-docs-agent/` directory does not exist
 - WHEN the agent generates the first ADR
-- THEN the agent SHALL create `adr/docs-agent/` directory
+- THEN the agent SHALL create `adr/02-docs-agent/` directory
 - AND the first ADR SHALL be numbered ADR-001
 
 ### Requirement: Handle Large Files by Sampling
@@ -235,7 +235,7 @@ The spec SHALL define behavioral outcomes and SHALL NOT include implementation d
 - Generating sequence diagrams in Mermaid format for time-ordered interactions
 - Generating entity relationship diagrams (ERDs) in Mermaid format
 - Producing structured system analysis documentation in `docs/02-system-analysis-document/`
-- Generating Architecture Decision Records in `adr/docs-agent/` per `adr/AGENTS.md` conventions
+- Generating Architecture Decision Records in `adr/02-docs-agent/` per `adr/AGENTS.md` conventions
 
 ### Out of scope
 

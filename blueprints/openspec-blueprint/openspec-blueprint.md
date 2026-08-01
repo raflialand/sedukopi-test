@@ -339,11 +339,12 @@ Define conventions for Architecture Decision Records (ADRs) in this repository.
 ## Naming Convention
 
 ```
-adr/{agent-name}/ADR-{NNN}-{slug}.md
+adr/{NN}-{agent-name}/ADR-{NNN}-{slug}.md
 ```
 
+- `{NN}`: zero-padded folder order (e.g. `01`, `02`) reflecting the agent subfolder creation order
 - `{agent-name}`: the name of the agent that created the ADR, matching its `.opencode/agents/` filename (e.g. `my-agent`)
-- `{NNN}`: zero-padded sequential number scoped to the agent directory (e.g. `001`, `012`). Each agent maintains its own sequence.
+- `{NNN}`: zero-padded sequential number (e.g. `001`, `012`) scoped globally across all ADRs in the `adr/` directory, including agent subfolders. Each new ADR uses the next available number after the highest existing number across all subfolders.
 - `{slug}`: lowercase kebab-case description (e.g. `adopt-postgres-for-persistence`)
 
 ## Template

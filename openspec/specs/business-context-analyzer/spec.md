@@ -95,13 +95,13 @@ The system SHALL generate an ADR documenting analytical decisions made during th
 
 - GIVEN the agent has completed dataset analysis
 - WHEN the agent produces output
-- THEN an ADR SHALL be written to `adr/ADR-{NNN}-{slug}.md`
+- THEN an ADR SHALL be written to `adr/01-business-context-analyzer/ADR-{NNN}-{slug}.md`
 - AND the ADR SHALL follow the template defined in `adr/AGENTS.md` (Status, Context, Decision, Consequences)
 - AND the ADR SHALL reference the datasets analyzed and key analytical decisions
 
 #### Scenario: ADR numbering
 
-- GIVEN previous ADRs exist in `adr/`
+- GIVEN previous ADRs exist in `adr/01-business-context-analyzer/`
 - WHEN the agent generates a new ADR
 - THEN the new ADR SHALL use the next sequential number (zero-padded to three digits) within the global `adr/` namespace
 - AND the slug SHALL be a lowercase kebab-case description of the analysis
@@ -137,7 +137,7 @@ The spec SHALL define behavioral outcomes and SHALL NOT include implementation d
 - Inferring column semantics and detecting data quality issues
 - Identifying relationships between datasets and inferring cardinality
 - Producing structured business context documentation in `docs/01-business-context/`
-- Generating Architecture Decision Records in `adr/`
+- Generating Architecture Decision Records in `adr/01-business-context-analyzer/`
 
 ### Out of scope
 

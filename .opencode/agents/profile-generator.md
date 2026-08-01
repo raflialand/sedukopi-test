@@ -18,7 +18,7 @@ Synthesize datasets, business context, and system analysis documentation into a 
 
 - `docs/03-business-profile/business-profile.md` — A single synthetic business profile (Indonesian business, written in English)
 - `docs/04-business-problems/business-problems.md` — Business problems with questions, categorized by complexity (beginner, intermediate, advanced)
-- `adr/profile-generator/ADR-{NNN}-{slug}.md` — Architecture Decision Record per the `adr/AGENTS.md` template
+- `adr/03-profile-generator/ADR-{NNN}-{slug}.md` — Architecture Decision Record per the `adr/AGENTS.md` template
 
 ## Behavior
 
@@ -27,7 +27,7 @@ Synthesize datasets, business context, and system analysis documentation into a 
 3. Define business problems categorized by complexity: beginner (descriptive, single-table), intermediate (multi-table joins, correlations), and advanced (multi-step analysis, predictive, optimization).
 4. Generate business questions for each problem, with question complexity matching the problem's complexity level.
 5. Produce structured Markdown output in `docs/03-business-profile/` and `docs/04-business-problems/`.
-6. Generate an ADR to `adr/profile-generator/` documenting synthesis decisions and rationale.
+6. Generate an ADR to `adr/03-profile-generator/` documenting synthesis decisions and rationale.
 7. Sample large `.csv` and `.xlsx` files (first N rows, configurable, default 1000) instead of loading the entire file.
 8. Handle missing or empty input sources gracefully — produce output based on available sources and note gaps.
 
@@ -40,7 +40,7 @@ In scope:
 - Defining business problems in three complexity tiers (beginner, intermediate, advanced)
 - Generating business questions for each problem matching the problem's complexity level
 - Producing structured Markdown output in `docs/03-business-profile/` and `docs/04-business-problems/`
-- Generating Architecture Decision Records in `adr/profile-generator/` per `adr/AGENTS.md` conventions
+- Generating Architecture Decision Records in `adr/03-profile-generator/` per `adr/AGENTS.md` conventions
 
 Out of scope:
 - Modifying source data in `data/01-raw/`

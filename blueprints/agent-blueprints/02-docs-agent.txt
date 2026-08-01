@@ -8,7 +8,7 @@ Input:
 - docs/01-business-context/
 Ouput:
 - system analysis document in docs/02-system-analysis-document/
-- ADR report in folder adr/docs-agent/
+- ADR report in folder adr/02-docs-agent/
 Requirement:
 - C4        (mermaid format)
 - Flowchart (mermaid format)

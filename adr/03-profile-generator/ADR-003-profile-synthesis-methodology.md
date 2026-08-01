@@ -107,7 +107,7 @@ We have adopted a **four-document synthesis methodology** with distinct purposes
 
 ## Related
 
-- [ADR-001: Dataset Analysis Methodology](../ADR-001-dataset-analysis-methodology.md) — Describes initial data profiling approach used as input to this synthesis
+- [ADR-001: Dataset Analysis Methodology](../01-business-context-analyzer/ADR-001-dataset-analysis-methodology.md) — Describes initial data profiling approach used as input to this synthesis
 - [ADR-002: System Analysis Approach](../docs-agent/ADR-002-data-model-architecture.md) — Describes system architecture analysis used as input
 - `docs/03-business-profile/business-profile.md` — Generated output document
 - `docs/04-business-problems/business-problems.md` — Generated output document

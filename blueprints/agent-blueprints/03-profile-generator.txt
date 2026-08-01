@@ -13,7 +13,7 @@ Output:
 - business problems in docs/04-business-problems/
 - business questions in docs/05-business-questions/
 - stakeholder analysis in docs/03-business-profile/
-- ADR report in folder adr/profile-generator/
+- ADR report in folder adr/03-profile-generator/
 
 Requirement:
 - This agent generates a fake business profile based on data/01-raw/, docs/01-business-context/, and docs/02-system-analysis-document/ (Indonesian business, written in english). *Just generate one business profile

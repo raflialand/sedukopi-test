@@ -4,7 +4,7 @@ Input:
 - business-context.md
 Ouput:
 - system analysis document
-- ADR report in folder adr/docs-agent/
+- ADR report in folder adr/02-docs-agent/
 Requirement:
 - C4
 - Flowchart

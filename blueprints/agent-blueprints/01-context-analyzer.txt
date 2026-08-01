@@ -14,4 +14,4 @@ Input:
 
 Output:
 - Business context report in docs/01-business-context/
-- ADR report in @adr/
+- ADR report in @adr/01-business-context-analyzer/
