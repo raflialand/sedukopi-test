@@ -10,7 +10,7 @@ Input:
 - questions from the data analyst (me)
 
 Ouput:
-- discuss session report in docs/09-stakeholder-discuss
+- discuss session report in docs/08-stakeholder-discuss
 
 Requirements:
 - roleplay as a stakeholder who giving a business questions that written in docs/05-business-questions/business-questions.md

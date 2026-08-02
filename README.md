@@ -50,10 +50,9 @@ sedukopi-sales/
 │   ├── 04-business-problems/      # 19 problem catalog with severity/root cause
 │   ├── 05-business-questions/     # 32 questions (descriptive→prescriptive) + SQL
 │   ├── 06-sql/                    # Data cleaning, marts, and business-question queries
-│   ├── 07-bi-tool/                # Tableau workbook (.twb) + dashboard plan
-│   ├── 08-dashboard/              # Pre-computed CSVs + menu-performance-dashboard.html
-│   ├── 09-stakeholder-discuss/    # Roleplayed discussion session reports
-│   └── 10-notes/                  # Working notes
+│   ├── 07-dashboard/              # Tableau workbook (.twb) + dashboard plan
+│   ├── 08-stakeholder-discuss/    # Roleplayed discussion session reports
+│   └── 09-notes/                  # Working notes
 │
 ├── .vscode/               # Editor config (local MySQL connection for SQLTools)
 │
@@ -91,9 +90,9 @@ data/01-raw/ (5 raw CSVs + customer copies)
 01-business-context/ ───► docs-agent ────► 02-system-analysis-document/ (Mermaid diagrams)
    │  profile-generator        ▲
    ▼                           │
-03-business-profile/ ───► stakeholder-agent ────► 09-stakeholder-discuss/ (requirements)
+03-business-profile/ ───► stakeholder-agent ────► 08-stakeholder-discuss/ (requirements)
 04-business-problems/
-05-business-questions/ ─► 06-sql/ ─► 08-dashboard/ ─► menu-performance-dashboard.html + Tableau
+05-business-questions/ ─► 06-sql/ ─► 07-dashboard/ ─► Tableau
 ```
 
 Each domain agent writes an Architecture Decision Record (`adr/{NN}-<agent>/ADR-NNN-*.md`) and is governed by a canonical spec in `openspec/specs/`. Domain agents never create OpenSpec change proposals — that is `openspec-agent`'s role.
@@ -251,15 +250,15 @@ All canonical specs and deltas must follow `spec-format`:
 - **System Analysis Document** — `docs/02-system-analysis-document/sedukopi-system-analysis.md`
 - **Business Profile** — `docs/03-business-profile/business-profile.md` (also `stakeholder-analysis.md`)
 - **Problem & Question Catalogs** — `docs/04-business-problems/` and `docs/05-business-questions/`
-- **Stakeholder Sessions** — `docs/09-stakeholder-discuss/` (e.g. `2026-07-28-dashboard-priorities-discussion.md`)
+- **Stakeholder Sessions** — `docs/08-stakeholder-discuss/` (e.g. `2026-07-28-dashboard-priorities-discussion.md`)
 - **SQL Workbench** — `docs/06-sql/` (data cleaning, marts, revenue trend, Q&A queries)
-- **Menu Performance Dashboard** — `docs/08-dashboard/menu-performance-dashboard.html` + pre-computed CSVs; Tableau plan/workbook under `docs/07-bi-tool/`
+- **Menu Performance Dashboard** — Tableau workbook (`sedukopi-visualization.twb`) + dashboard plan under `docs/07-dashboard/`
 
 ## How to Use
 
 1. **Planning:** Invoke `@openspec-agent` to formalize a change — it reads `openspec/changes/AGENTS.md` and generates a new change directory with proposal, design, tasks, and delta specs.
 2. **Execution:** Invoke the named domain agent (`@business-context-analyzer`, `@docs-agent`, `@profile-generator`, `@stakeholder-agent`) to regenerate or extend a documentation artifact.
-3. **Dashboards:** Re-run `blueprints/generate-dashboard-data.py` to recompute `docs/08-dashboard/*.csv`, then refresh `menu-performance-dashboard.html` or the Tableau workbook.
+3. **Dashboards:** Re-run `blueprints/generate-dashboard-data.py` to recompute `docs/07-dashboard/*.csv`, then refresh the Tableau workbook.
 4. **Regenerate cleaned datasets:** Apply `docs/06-sql/data-cleaning.sql` against the MySQL `sedukopi_shop` schema (see `.vscode/settings.json`).
 
 ## Notes

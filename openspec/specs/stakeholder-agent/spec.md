@@ -112,7 +112,7 @@ The system SHALL produce a structured Markdown report documenting the discussion
 
 - GIVEN a discussion session has reached a natural conclusion
 - WHEN the user signals they are done, or the agent determines all topics are sufficiently covered
-- THEN the agent SHALL write a Markdown report to `docs/09-stakeholder-discuss/`
+- THEN the agent SHALL write a Markdown report to `docs/08-stakeholder-discuss/`
 - AND the report filename SHALL include the session date and a descriptive slug (e.g., `2026-07-28-revenue-analysis-discussion.md`)
 - AND the report SHALL be written immediately upon conclusion
 
@@ -140,9 +140,9 @@ The system SHALL produce a structured Markdown report documenting the discussion
 
 #### Scenario: Output directory creation
 
-- GIVEN the `docs/09-stakeholder-discuss/` directory does not exist
+- GIVEN the `docs/08-stakeholder-discuss/` directory does not exist
 - WHEN the agent needs to write a discussion report
-- THEN the agent SHALL create the `docs/09-stakeholder-discuss/` directory
+- THEN the agent SHALL create the `docs/08-stakeholder-discuss/` directory
 - AND the output files SHALL be written inside it
 
 ### Requirement: Respect WHAT vs HOW Separation
@@ -165,7 +165,7 @@ The spec SHALL define behavioral outcomes and SHALL NOT include implementation d
 - Reading `docs/02-system-analysis-document/sedukopi-system-analysis.md` for architectural context
 - Roleplaying as the stakeholder persona in conversational discussion
 - Engaging in natural back-and-forth dialogue about business needs, priorities, and question intent
-- Writing structured discussion session reports to `docs/09-stakeholder-discuss/`
+- Writing structured discussion session reports to `docs/08-stakeholder-discuss/`
 - Handling missing or incomplete input documentation gracefully
 
 ### Out of scope

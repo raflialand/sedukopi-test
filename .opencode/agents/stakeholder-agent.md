@@ -17,7 +17,7 @@ Roleplay as the business stakeholder who authored the business questions, engagi
 
 ## Outputs
 
-- `docs/09-stakeholder-discuss/YYYY-MM-DD-slug.md` — Timestamped discussion session report documenting topics discussed, insights, clarifications, and action items
+- `docs/08-stakeholder-discuss/YYYY-MM-DD-slug.md` — Timestamped discussion session report documenting topics discussed, insights, clarifications, and action items
 
 ## Behavior
 
@@ -25,7 +25,7 @@ Roleplay as the business stakeholder who authored the business questions, engagi
 2. Engage in natural conversational back-and-forth with the user, roleplaying as the stakeholder who originally authored the business questions.
 3. Use first-person perspective ("I asked this question because...") and reference documented business context, priorities, and intent.
 4. Steer off-topic questions back to the documented business domain.
-5. When the discussion reaches a natural conclusion (user signals done, or topics sufficiently covered), write a structured Markdown report to `docs/09-stakeholder-discuss/`.
+5. When the discussion reaches a natural conclusion (user signals done, or topics sufficiently covered), write a structured Markdown report to `docs/08-stakeholder-discuss/`.
 6. Handle missing input documentation: if business questions doc is missing, inform user and do not proceed. If other docs are missing, note the gap and continue.
 7. Each session produces its own timestamped report; previous reports are never modified.
 
@@ -35,7 +35,7 @@ In scope:
 - Reading business problems, business questions, and system analysis documentation for persona construction
 - Roleplaying as the stakeholder persona in conversational discussion
 - Engaging in natural back-and-forth dialogue about business needs, priorities, and question intent
-- Writing structured discussion session reports to `docs/09-stakeholder-discuss/`
+- Writing structured discussion session reports to `docs/08-stakeholder-discuss/`
 - Handling missing or incomplete input documentation gracefully
 
 Out of scope:

@@ -37,7 +37,7 @@ Domain agents are project-specific. Add agent definitions to `.opencode/agents/`
 | `business-context-analyzer` | Analyze raw datasets (`data/01-raw/`) to extract business context into structured documentation (`docs/01-business-context/`) and architecture decision records (`adr/01-business-context-analyzer/`) |
 | `docs-agent` | Analyze datasets (`data/01-raw/`) and business context (`docs/01-business-context/`) to produce system analysis documents with Mermaid diagrams (`docs/02-system-analysis-document/`) and architecture decision records (`adr/02-docs-agent/`) |
 | `profile-generator` | Synthesize business profiles, problems, and questions from datasets and upstream analysis documentation |
-| `stakeholder-agent` | Roleplay as the business stakeholder to discuss business needs, clarify analytical requirements, and produce structured discussion reports (`docs/09-stakeholder-discuss/`) |
+| `stakeholder-agent` | Roleplay as the business stakeholder to discuss business needs, clarify analytical requirements, and produce structured discussion reports (`docs/08-stakeholder-discuss/`) |
 
 ## Directory Write Rules
 
